@@ -25,6 +25,21 @@ export default function PaymentPage() {
   const [loading, setLoading] = useState(true);
   const [timeLeft, setTimeLeft] = useState(0);
 
+    // ✅ FIRE PIXEL ON PAGE REACH (once per session)
+    useEffect(() => {
+      if (typeof window !== 'undefined' && window.fbq) {
+        const alreadyFired = sessionStorage.getItem('fbq_payment_seen');
+        if (!alreadyFired) {
+          window.fbq('track', 'InitiateCheckout', {
+            content_category: 'keto-meal',
+            plan: plan || 'unknown',
+          });
+          window.fbq('trackCustom', 'ReachedPayment', { plan: plan || 'unknown' });
+          sessionStorage.setItem('fbq_payment_seen', '1');
+        }
+      }
+    }, [plan]);
+
   useEffect(() => {
     const fetchSubscriptionIntent = async () => {
       const email = sessionStorage.getItem('email');
@@ -97,6 +112,13 @@ function CheckoutForm() {
     setLoading(true);
 
     if (!stripe || !elements) return;
+
+    // ✅ FIRE PIXEL ON PAY CLICK
+    if (typeof window !== 'undefined' && window.fbq) {
+      const params = new URLSearchParams(window.location.search);
+      const planParam = params.get('plan') || 'unknown';
+      window.fbq('track', 'AddPaymentInfo', { plan: planParam });
+    }
 
     const { error } = await stripe.confirmPayment({
       elements,
