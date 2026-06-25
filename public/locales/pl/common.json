@@ -1,47 +1,50 @@
 {
+  "brand": "Sacred Gifts",
   "hero": {
-    "titleLine1": "Z natury",
-    "titleLine2": "Do zdrowego życia",
-    "description": "Spersonalizujemy Twoją strategię zdrowotną",
-    "description2": "Wybierz swoją płeć:",
-    "cta": "Rozpocznij quiz wellness",
-    "disclaimer": "Rozpocznij quiz z naszym przyjaznym regulaminem!",
-    "trusted": "Nasze plany są opracowywane w oparciu o wiedzę zarówno z tradycyjnych, jak i potwierdzonych naukowo strategii wellness.",
-    "quick": "✓ Książka PDF stworzona na podstawie Twoich odpowiedzi w quizie",
-    "personalized": "✓ Tygodniowy poradnik z naturalnymi składnikami",
-    "noSignup": "✓ Miesięczne porady dotyczące energii i równowagi ciała",
-    "onlyPrice": "✓ Tylko 5,99 €/miesiąc, oferta specjalna",
-    "moneyBack": "✓ 30-dniowa gwarancja zwrotu pieniędzy, anuluj w dowolnym momencie",
-    "rating": "Na podstawie ponad 1200 recenzji"
+    "titleLine1": "Odkryj",
+    "titleLine2": "duchowy dar, który dał ci Bóg",
+    "description": "Wykonaj ten bezpłatny 3-minutowy test i odkryj dany przez Boga dar, który od zawsze kształtuje twoje życie.",
+    "subdescription": "Zaufało nam ponad 40 000 chrześcijanek i chrześcijan",
+    "startPrompt": "Na początek powiedz nam, kim jesteś:",
+    "cta": "Rozpocznij bezpłatny test",
+    "personalized": "✓ Dopasowane do twoich odpowiedzi",
+    "noSignup": "✓ Bez rejestracji, by zacząć",
+    "rating": "Oceniony na 4,9 / 5 przez ponad 12 000 wierzących",
+    "disclaimer": "Oparte na darach duchowych opisanych w Rzymian 12, 1 Koryntian 12 i Efezjan 4."
   },
-  "gender": {
-    "female": "Kobieta",
-    "male": "Mężczyzna"
+  "gender": { "female": "Kobieta", "male": "Mężczyzna" },
+  "discover": {
+    "title": "Co odkryjesz",
+    "items": [
+      "Swój główny dar duchowy — jasno wyjaśniony",
+      "Wyjątkowe mocne strony, które Bóg w tobie umieścił",
+      "Słabe punkty, na które warto uważać",
+      "Prosty 7-dniowy plan, by zacząć żyć swoim darem"
+    ]
   },
   "reviews": {
-    "title": "Co mówią nasi użytkownicy",
+    "title": "Co mówią inni",
     "list": [
-      "Po 2 tygodniach czuję się bardziej energiczna i mniej wzdęta. Te naturalne porady naprawdę działają! — Maria, 52 lata, Austria ⭐⭐⭐⭐⭐",
-      "Lepiej śpię i czuję się lżej każdego ranka. Ten plan zmienił moją codzienną rutynę. — Elena, 45 lat, Niemcy ⭐⭐⭐⭐⭐",
-      "Prosta rada, całkowicie naturalna i realne rezultaty. Mój poziom energii wrócił! — Iwona, 57 lat, Polska ⭐⭐⭐⭐⭐"
+      { "name": "Rachel", "age": 34, "text": "Wreszcie rozumiem, dlaczego zawsze ciągnęło mnie do troski o ludzi. To ujęło w słowa całe moje życie." },
+      { "name": "David", "age": 41, "text": "Trafne i budujące. Pokazało mi, gdzie Bóg chce, bym służył — poczułem się naprawdę dostrzeżony." },
+      { "name": "Anna", "age": 49, "text": "Robiłam już takie testy, ale ten naprawdę wyjaśnił, jak używać swojego daru. Wart każdego grosza." }
     ]
-  },
-  "carousel": {
-    "title": "🌿 Naturalne transformacje"
   },
   "whyUs": {
-    "title": "Dlaczego warto wybrać naszą aplikację?",
+    "title": "Dlaczego warto zrobić ten test?",
     "points": [
-      "Wspomaga energię, trawienie i równowagę hormonalną",
-      "Zaprojektowane dla kobiet i mężczyzn",
-      "Tradycyjne wskazówki dotyczące żywności i suplementów"
+      "Zakorzeniony w Piśmie, nie w przelotnych modach",
+      "Szczery, budujący i łatwy do zrozumienia",
+      "Stworzony dla prawdziwego życia i prawdziwej służby",
+      "Twój wynik staje się przewodnikiem, który zachowasz i wykorzystasz"
     ]
   },
+  "finalCta": "Odkryj swój dar teraz",
   "footer": {
-    "privacy": "Polityka prywatności",
-    "terms": "Warunki",
-    "cookies": "Polityka plików cookie",
-    "refunds": "Polityka zwrotów",
-    "rights": "Wszelkie prawa zastrzeżone."
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "privacy": "Prywatność",
+    "terms": "Regulamin",
+    "cookies": "Pliki cookie",
+    "refunds": "Zwroty"
   }
 }

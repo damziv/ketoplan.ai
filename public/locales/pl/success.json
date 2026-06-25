@@ -1,43 +1,234 @@
 {
-      "title": "Sukces",
-      "renewalTitle": "Odnowienie planu",
-      "pageTitle": "Twój spersonalizowany plan NaturalFix",
-      "tagline": "Proste rutyny oparte na żywności dla stabilniejszej energii, spokojniejszego stresu i lepszego trawienia.",
-      "downloadBtn": "Pobierz PDF",
-      "planEmailNote": "Wysłaliśmy również kopię na Twój adres e-mail.",
-      "backHome": "Powrót do strony głównej",
-      "generating": "Tworzenie Twojego spersonalizowanego planu...",
-      "warning": "To może potrwać do minuty. Proszę, nie zamykaj tej karty.",
-      "error": "Nie mogliśmy znaleźć Twojego adresu e-mail. Proszę, wróć i spróbuj ponownie.",
-      "genericError": "Coś poszło nie tak",
-      "alreadyGenerated": "✅ W tym miesiącu już wygenerowałeś swój plan. Wróć za {{daysLeft}} dzień/dni.",
-      "canGenerateIn": "⏳ Możesz wygenerować nowy plan za {{daysLeft}} dzień/dni.",
-      "finalizingPayment": "Finalizujemy Twoją płatność. Poczekaj kilka sekund.",
-      "steps": [
-        "Analiza Twoich odpowiedzi",
-        "Ustalanie celów żywieniowych i rutyn",
-        "Dodawanie wsparcia dla stresu i snu",
-        "Ostatnie poprawki"
+  "pageTitle": "Twój dar duchowy, odsłonięty",
+  "tagline": "Na podstawie twoich odpowiedzi — oto dar, który Bóg w tobie złożył, i jak nim żyć.",
+  "primaryHeading": "Twój główny dar duchowy",
+  "secondaryHeading": "Twój drugi dar",
+  "scoreTitle": "Twój profil darów",
+  "downloadBtn": "Pobierz mój przewodnik (PDF)",
+  "planEmailNote": "Wysłaliśmy ci ten przewodnik również e-mailem jako PDF — sprawdź skrzynkę (a na wszelki wypadek także spam).",
+  "backHome": "Powrót do strony głównej",
+  "generating": "Przygotowujemy twój osobisty przewodnik…",
+  "warning": "To zajmie tylko chwilę. Nie zamykaj tej karty.",
+  "error": "Nie mogliśmy znaleźć twojego wyniku. Wróć i spróbuj ponownie.",
+  "genericError": "Coś poszło nie tak",
+  "finalizingPayment": "Finalizujemy twoją płatność. Poczekaj kilka sekund i odśwież stronę.",
+  "steps": [
+    "Czytamy twoje odpowiedzi",
+    "Ważymy twoje dary",
+    "Przygotowujemy twój osobisty przewodnik",
+    "Ostatnie poprawki"
+  ],
+  "sections": {
+    "scripture": "Twój werset-kotwica",
+    "summary": "Co to oznacza",
+    "strengths": "Twoje dane od Boga mocne strony",
+    "growthEdges": "Obszary wzrostu, na które warto uważać",
+    "howToUse": "Jak używać swojego daru",
+    "sevenDayPlan": "Twój 7-dniowy plan kroków",
+    "verses": "Wersety do rozważania",
+    "blessing": "Słowo nad tobą",
+    "secondary": "Twój dar wzmacnia drugie powołanie"
+  },
+  "gifts": {
+    "shepherd": {
+      "name": "Pasterz",
+      "subtitle": "Nosisz serce opiekuna — łagodny, obecny i głęboko wyczulony na ludzi w bólu.",
+      "scripture": "„Pan jest moim pasterzem… pokrzepia moją duszę.” — Psalm 23,1.3",
+      "summary": "Jesteś stworzony, by dostrzegać cierpiącego i pozostawać blisko. Gdy inni idą dalej, ty siedzisz z ludźmi w ich najtrudniejszych chwilach. To dar pasterstwa i miłosierdzia — cicha, wierna miłość, która sprawia, że inni czują się bezpieczni, dostrzeżeni i nigdy samotni. Ludzie wokół ciebie są cicho podtrzymywani przez serca takie jak twoje, nawet gdy nikt tego nie widzi.",
+      "strengths": [
+        "Sprawiasz, że ludzie czują się dość bezpiecznie, by być szczerymi.",
+        "Dostrzegasz pomijanych i sprawdzasz ich, gdy inni zapominają.",
+        "Jesteś cierpliwy wobec ludzi w długich, trudnych okresach.",
+        "Twoje współczucie jest stałe, a nie tylko przelotnym uczuciem.",
+        "Ludzie zdrowieją w twojej obecności."
       ],
-      "sections": {
-        "profile": "Podsumowanie profilu",
-        "nutrition": "Cele żywieniowe",
-        "dailyTargets": "Codzienne cele",
-        "emphasize": "Wskazane produkty",
-        "limit": "Ogranicz/Unikaj",
-        "routine": "Codzienna rutyna",
-        "morning": "Rano",
-        "daytime": "W ciągu dnia",
-        "evening": "Wieczorem",
-        "supplements": "Suplementy (opcjonalne)",
-        "supplementsNote": "Ta sekcja ma charakter edukacyjny; przed rozpoczęciem stosowania jakichkolwiek suplementów skonsultuj się z lekarzem.",
-        "movement": "Plan aktywności fizycznej",
-        "weeklyStructure": "Struktura tygodniowa",
-        "extras": "Proste dodatki",
-        "stressSleep": "Wsparcie dla stresu i snu",
-        "stressTools": "Narzędzia do zarządzania stresem",
-        "sleepHygiene": "Higiena snu",
-        "microHabits": "7-dniowe mikro-nawyki",
-        "checklist": "Tygodniowa lista kontrolna"
-      }
+      "growthEdges": [
+        "Możesz nosić cudzy ból, aż się opróżnisz — strzeż własnej duszy.",
+        "Możesz unikać trudnych prawd, by zachować spokój; miłość czasem musi konfrontować.",
+        "Naucz się mówić nie, inaczej będziesz ciągnięty na wszystkie strony naraz."
+      ],
+      "howToUse": [
+        "Bądź stałą obecnością dla kogoś, kto przechodzi przez żałobę lub trudny czas.",
+        "Bądź tym, kto sprawdza, gdy tłum już rozszedł się do domu.",
+        "Strzeż tygodniowego rytmu odpoczynku, by twoje źródło pozostało pełne.",
+        "Połącz się z Nauczycielem lub Liderem, by troska przerodziła się w trwały wzrost.",
+        "Pytaj Boga każdego ranka: „Kogo chcesz, bym dziś dostrzegł?”"
+      ],
+      "sevenDayPlan": [
+        { "day": "Dzień 1", "focus": "Poproś Boga, by przywołał ci na myśl jedną cierpiącą osobę. Odezwij się do niej dziś." },
+        { "day": "Dzień 2", "focus": "Napisz krótkie słowo pocieszenia komuś w trudnym czasie." },
+        { "day": "Dzień 3", "focus": "Spędź 15 minut, po prostu słuchając kogoś — bez rad." },
+        { "day": "Dzień 4", "focus": "Zadbaj o siebie: odpocznij, módl się, napełnij się. Z pustego nie nalejesz." },
+        { "day": "Dzień 5", "focus": "Odezwij się do kogoś, o kim reszta świata zapomniała." },
+        { "day": "Dzień 6", "focus": "Zaproponuj jednej osobie praktyczną pomoc — posiłek, transport, swój czas." },
+        { "day": "Dzień 7", "focus": "Podziękuj Bogu za serce, które ci dał, i módl się za tych, których nosisz." }
+      ],
+      "verses": [
+        "„Jedni drugich brzemiona noście, a tak wypełnicie prawo Chrystusowe.” — Galacjan 6,2",
+        "„Bądźcie dla siebie nawzajem dobrzy i miłosierni.” — Efezjan 4,32",
+        "„Jak pasterz pasie swoją trzodę.” — Izajasza 40,11"
+      ],
+      "callToAction": "Twoja czułość nie jest słabością — to samo serce Chrystusa. Chodź w niej śmiało."
+    },
+    "teacher": {
+      "name": "Nauczyciel",
+      "subtitle": "Jesteś stworzony, by głęboko rozumieć prawdę — i wyjaśniać ją tak jasno, by inni wreszcie ją „pojęli”.",
+      "scripture": "„Staraj się usilnie o to, abyś stanął przed Bogiem jako wypróbowany… który dobrze rozkłada słowo prawdy.” — 2 Tymoteusza 2,15",
+      "summary": "Lubisz drążyć, aż rzeczy nabiorą sensu, i nie spoczniesz, dopóki nie wyjaśnisz ich prosto. To dar nauczania i poznania — przemiana zamętu w jasność, a jasności w wiarę. Chronisz ludzi przed zamętem i dajesz im korzenie, których burze nie zachwieją.",
+      "strengths": [
+        "Trudne prawdy czynisz prostymi i łatwymi do zapamiętania.",
+        "Lubisz studiować i rzadko zadowalasz się płytkimi odpowiedziami.",
+        "Dostrzegasz błąd i delikatnie go poprawiasz.",
+        "Dajesz ludziom wiarę zbudowaną na solidnym fundamencie.",
+        "Wnosisz porządek i głębię do rozmów."
+      ],
+      "growthEdges": [
+        "Poznanie może nadymać — niech miłość prowadzi twoją prawdę.",
+        "Nie każdemu potrzebne są wszystkie szczegóły; wyczuwaj sytuację.",
+        "Nie pozwól, by studiowanie zastąpiło proste posłuszeństwo i modlitwę."
+      ],
+      "howToUse": [
+        "Rozpocznij proste studium lub szczerą rozmowę z kilkoma osobami, które chcą wzrastać.",
+        "Twórz proste wyjaśnienia, notatki lub rozważania, z których skorzystają inni.",
+        "Przeprowadź jedną osobę przez coś, co sam zrozumiałeś o wierze lub życiu.",
+        "Połącz się z osobą dodającą otuchy, by prawda docierała z ciepłem.",
+        "Zawsze pytaj: „Jak to pomaga komuś naprawdę żyć?”"
+      ],
+      "sevenDayPlan": [
+        { "day": "Dzień 1", "focus": "Przestudiuj jeden fragment dogłębnie i zapisz w jednym zdaniu, co znaczy." },
+        { "day": "Dzień 2", "focus": "Wyjaśnij tę prawdę komuś prostymi, codziennymi słowami." },
+        { "day": "Dzień 3", "focus": "Zapytaj kogoś, co go dezorientuje — i pomóż mu zobaczyć jasno." },
+        { "day": "Dzień 4", "focus": "Módl się, by twoje poznanie zawsze służyło miłości, nigdy pysze." },
+        { "day": "Dzień 5", "focus": "Zaproponuj, że przeprowadzisz kogoś przez coś, co dobrze rozumiesz." },
+        { "day": "Dzień 6", "focus": "Zamień coś, czego się nauczyłeś, w notatkę, którą ktoś inny zachowa." },
+        { "day": "Dzień 7", "focus": "Podziękuj Bogu za umysł, który Go szuka, i odpocznij w tym, co wiesz." }
+      ],
+      "verses": [
+        "„Nauka mądrego jest źródłem życia.” — Przysłów 13,14",
+        "„Słowo Chrystusa niech mieszka w was obficie, gdy nauczacie.” — Kolosan 3,16",
+        "„Poznanie nadyma, ale miłość buduje.” — 1 Koryntian 8,1"
+      ],
+      "callToAction": "Oświetlasz innym drogę. Nauczaj prawdą — i zawsze z miłością."
+    },
+    "encourager": {
+      "name": "Zachęcający",
+      "subtitle": "Widzisz w ludziach złoto, którego oni sami nie dostrzegają — i je wydobywasz.",
+      "scripture": "„Zachęcajcie się nawzajem i budujcie jedni drugich.” — 1 Tesaloniczan 5,11",
+      "summary": "Masz dar tchnienia życia w zniechęcone serca. Tam, gdzie inni widzą ślepy zaułek, ty widzisz powrót. To dar zachęty i wiary — święta zdolność wzbudzania nadziei, odwagi i ruchu w ludziach, którzy byli gotowi się poddać. Twoje słowa mogą zmienić bieg czyjegoś życia.",
+      "strengths": [
+        "Znajdujesz właściwe słowa, gdy inni milczą.",
+        "Wierzysz w ludzi, zanim oni uwierzą w siebie.",
+        "Zamieniasz porażki w paliwo i nadzieję.",
+        "Twoja obecność podnosi cały pokój.",
+        "Wydobywasz potencjał i patrzysz, jak ożywa."
+      ],
+      "growthEdges": [
+        "Zadbaj, by twoja zachęta była szczera, a nie tylko miła.",
+        "Nie poganiaj ludzi przez ból — czasem nadzieja oznacza najpierw w nim usiąść.",
+        "Strzeż własnego serca; zachęcający często wylewają i zapominają się napełnić."
+      ],
+      "howToUse": [
+        "Prowadź kogoś zniechęconego lub dopiero zaczynającego.",
+        "Wysyłaj codziennie jedną konkretną, pełną wiary wiadomość.",
+        "Zabieraj głos w grupach — twoja nadzieja zmienia atmosferę.",
+        "Połącz się z Pasterzem, by zachęta była zakorzeniona w prawdziwej trosce.",
+        "Prowadź listę osób, które Bóg kładzie ci na serce, byś je budował."
+      ],
+      "sevenDayPlan": [
+        { "day": "Dzień 1", "focus": "Powiedz jednej osobie dokładnie, co widzisz, że Bóg w niej czyni." },
+        { "day": "Dzień 2", "focus": "Odezwij się do kogoś, kto jest bliski poddania się." },
+        { "day": "Dzień 3", "focus": "Wypowiedz nadzieję w pokoju, gdzie wszyscy są zniechęceni." },
+        { "day": "Dzień 4", "focus": "Pozwól, by ktoś również ciebie zachęcił — przyjmij to." },
+        { "day": "Dzień 5", "focus": "Sprawdź kogoś, kto jest na wcześniejszym etapie swojej drogi niż ty." },
+        { "day": "Dzień 6", "focus": "Zapisz trzy osoby, które Bóg chce, byś budował w tym miesiącu." },
+        { "day": "Dzień 7", "focus": "Podziękuj Bogu za swój dar nadziei i proś, by zachował go szczerym." }
+      ],
+      "verses": [
+        "„Dlatego zachęcajcie się nawzajem i budujcie jedni drugich.” — 1 Tesaloniczan 5,11",
+        "„Słowo wypowiedziane we właściwym czasie jest jak złote jabłka na srebrnych tacach.” — Przysłów 25,11",
+        "„Troszczmy się o siebie nawzajem, by się pobudzać do miłości i dobrych uczynków.” — Hebrajczyków 10,24"
+      ],
+      "callToAction": "Twoje słowa mają wagę. Używaj ich, by podnosić, budować i wydobywać złoto w innych."
+    },
+    "servantLeader": {
+      "name": "Sługa-lider",
+      "subtitle": "Doprowadzasz sprawy do końca — organizujesz ludzi i środki, by Boże dzieło szło naprzód.",
+      "scripture": "„Kto by chciał być wielki między wami, niech będzie sługą waszym.” — Mateusza 20,26",
+      "summary": "Widzisz, co trzeba zrobić, i sprawiasz, że to się dzieje. Potrafisz uporządkować chaos, poderwać ludzi i hojnie dać swój czas i środki — nie dla blasku reflektorów, lecz by służyć. Łączy to przywództwo, zarządzanie i serce sługi. Dobre sprawy potrzebują nie tylko wizji; potrzebują kogoś, kto wizję zamienia w czyn. To ty.",
+      "strengths": [
+        "Pomysły zamieniasz w plany, a plany w czyny.",
+        "Widzisz, czego trzeba, i działasz, zanim ktoś poprosi.",
+        "Ludzie idą za tobą, bo najpierw służysz.",
+        "Jesteś hojny z czasem, energią i środkami.",
+        "Wnosisz porządek, rozpęd i doprowadzanie do końca."
+      ],
+      "growthEdges": [
+        "Prowadź jak Jezus — służ, nie panuj.",
+        "Nie mierz swojej wartości tym, co osiągasz.",
+        "Zostaw przestrzeń na odpoczynek i pozwól innym nieść ciężar."
+      ],
+      "howToUse": [
+        "Weź odpowiedzialność za projekt lub sprawę, która potrzebuje struktury.",
+        "Zorganizuj zespół, wydarzenie lub akcję dawania.",
+        "Prowadź innych, oddając odpowiedzialność, a nie gromadząc ją.",
+        "Połącz się z Orędownikiem, by działanie pozostało zakorzenione w modlitwie.",
+        "Prowadź z tyłu — wzmacniaj ludzi i świętuj ich zwycięstwa."
+      ],
+      "sevenDayPlan": [
+        { "day": "Dzień 1", "focus": "Wskaż jedną potrzebę wokół siebie, którą mógłbyś pomóc zorganizować, i zgłoś się." },
+        { "day": "Dzień 2", "focus": "Wykonaj jeden cichy akt służby, którego nikt nie zobaczy." },
+        { "day": "Dzień 3", "focus": "Oddaj komuś innemu odpowiedzialność i dopinguj go." },
+        { "day": "Dzień 4", "focus": "Módl się, zanim zaplanujesz — zaproś Boga do swojej listy zadań." },
+        { "day": "Dzień 5", "focus": "Hojnie ofiaruj swój czas lub środki jednej osobie." },
+        { "day": "Dzień 6", "focus": "Zbuduj coś małego, co będzie służyć dalej po tobie." },
+        { "day": "Dzień 7", "focus": "Odpocznij. Podziękuj Bogu, że twoja wartość to nie twoje wyniki." }
+      ],
+      "verses": [
+        "„Każdy niech służy drugim tym darem, który otrzymał.” — 1 Piotra 4,10",
+        "„Cokolwiek czynicie, z serca czyńcie jak dla Pana.” — Kolosan 3,23",
+        "„Największy z was niech będzie waszym sługą.” — Mateusza 23,11"
+      ],
+      "callToAction": "Pchasz Boże dzieło naprzód. Prowadź, służąc, i buduj to, co trwa."
+    },
+    "intercessor": {
+      "name": "Orędownik",
+      "subtitle": "Jesteś duchowo wrażliwy i pociągany do modlitwy — wyczuwasz to, co inni pomijają, i stajesz w wyłomie.",
+      "scripture": "„Wiele może usilna modlitwa sprawiedliwego.” — Jakuba 5,16",
+      "summary": "Wyczuwasz niewidzialne. Czujesz, gdy coś jest „nie tak”, a twoim odruchem jest modlitwa. To dar orędownictwa, rozeznania i wiary — ukryta praca, która cicho podtrzymuje wszystko inne. Świat rzadko ją widzi, ale niebo widzi. Twoje modlitwy poruszają to, czego żaden ludzki wysiłek nie może.",
+      "strengths": [
+        "Wyczuwasz duchowe rzeczywistości, które inni pomijają.",
+        "Modlitwa przychodzi ci naturalnie — tam czujesz się najbardziej żywy.",
+        "Rozróżniasz prawdę od błędu, pokój od niepokoju.",
+        "Wiernie nosisz ludzi i sytuacje przed Boga.",
+        "Masz głęboką wiarę, że Bóg słyszy i działa."
+      ],
+      "growthEdges": [
+        "Nie noś każdego ciężaru sam — mądrze dziel się tym, co Bóg ci pokazuje.",
+        "Sprawdzaj swoje wrażenia w świetle Pisma i zaufanej rady.",
+        "Niech twoje życie modlitewne prowadzi do działania, nie tylko do uczucia."
+      ],
+      "howToUse": [
+        "Utwórz mały krąg modlitewny — choćby ty i jeden przyjaciel.",
+        "Prowadź listę modlitw i zapisuj wysłuchane modlitwy.",
+        "Zaproponuj modlitwę z ludźmi od razu, nie dopiero później.",
+        "Połącz się ze Sługą-liderem, by modlitwa napędzała prawdziwe działanie.",
+        "Wygospodaruj regularny, niespieszny czas, by po prostu słuchać Boga."
+      ],
+      "sevenDayPlan": [
+        { "day": "Dzień 1", "focus": "Zapytaj Boga, za kogo lub za co chce, byś się modlił, i zacznij." },
+        { "day": "Dzień 2", "focus": "Pomódl się z kimś na głos, w chwili gdy dzieli się potrzebą." },
+        { "day": "Dzień 3", "focus": "Usiądź w ciszy na 10 minut i po prostu słuchaj." },
+        { "day": "Dzień 4", "focus": "Zapisz wrażenie, które wyczuwasz — i sprawdź je w świetle Pisma." },
+        { "day": "Dzień 5", "focus": "Módl się za tych, którzy przewodzą, i za sprawy, które są ci bliskie." },
+        { "day": "Dzień 6", "focus": "Zapisz jedną wysłuchaną modlitwę i podziękuj za nią Bogu." },
+        { "day": "Dzień 7", "focus": "Odpocznij w Jego obecności. Niech napełni to, co wylałeś." }
+      ],
+      "verses": [
+        "„Nieustannie się módlcie.” — 1 Tesaloniczan 5,17",
+        "„Duch wspiera nas w naszej słabości… i wstawia się za nami w niewysłowionych westchnieniach.” — Rzymian 8,26",
+        "„Wołaj do mnie, a odpowiem ci i oznajmię ci rzeczy wielkie i niezgłębione.” — Jeremiasza 33,3"
+      ],
+      "callToAction": "Twoje modlitwy nigdy nie są daremne. Stój dalej w wyłomie — niebo słucha."
     }
+  }
+}

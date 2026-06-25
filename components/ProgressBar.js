@@ -1,24 +1,12 @@
-// Updated ProgressBar with Tailwind
+// Clean progress bar (step counter is shown separately by the caller)
 export default function ProgressBar({ currentStep, totalSteps }) {
-  const percentage = (currentStep / totalSteps) * 100;
+  const percentage = Math.min(100, Math.max(0, (currentStep / totalSteps) * 100));
   return (
-    <div className="w-full bg-gray-200 h-3 rounded-md my-5 relative">
+    <div className="w-full bg-stone-200 h-2.5 rounded-full overflow-hidden">
       <div
-        className="bg-blue-500 h-full rounded-md"
+        className="bg-indigo-600 h-full rounded-full transition-all duration-300"
         style={{ width: `${percentage}%` }}
-      ></div>
-      <div className="absolute inset-0 flex justify-between items-center text-xs px-2">
-        {Array.from({ length: totalSteps }, (_, i) => (
-          <span
-            key={i}
-            className={`${
-              i + 1 === currentStep ? 'text-blue-600 font-bold' : 'text-gray-500'
-            }`}
-          >
-            {i + 1}
-          </span>
-        ))}
-      </div>
+      />
     </div>
   );
 }

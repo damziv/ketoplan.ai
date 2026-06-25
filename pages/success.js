@@ -6,153 +6,98 @@ import html2canvas from "html2canvas";
 import jsPDF from "jspdf";
 import { useTranslation } from "next-i18next";
 import { serverSideTranslations } from "next-i18next/serverSideTranslations";
+import { scoreGifts, PRICE } from "../lib/spiritualGifts";
 
 export default function SuccessPage() {
   const { t } = useTranslation("success");
   const router = useRouter();
 
-  const [planData, setPlanData] = useState(null); // NEW: NaturalFix plan holder
+  const [result, setResult] = useState(null); // { ranked, primary, secondary }
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [email, setEmail] = useState("");
-  const [allowed, setAllowed] = useState(true);
   const [progress, setProgress] = useState(0);
-  const [animationsComplete, setAnimationsComplete] = useState(false);
+  const [ready, setReady] = useState(false);
 
   const steps = t("steps", { returnObjects: true });
-  const isFromRenewal = router.query.fromRenewal === "true";
   const pdfRef = useRef(null);
 
   useEffect(() => {
     const storedEmail = sessionStorage.getItem("email") || router.query.email;
     if (storedEmail) setEmail(storedEmail);
-    else setError(t("error"));
-  }, [router, t]);
+    else if (router.isReady) setError(t("error"));
+  }, [router.isReady, router.query.email, t]);
 
   useEffect(() => {
     if (!email) return;
+    let cancelled = false;
 
-    const fetchPlan = async () => {
+    const fetchResult = async (attempt = 0) => {
       try {
-        // 1) Get session & cooldown (unchanged)
         const res = await fetch("/api/get-latest-session", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ email }),
         });
-
         const data = await res.json();
-        if (!res.ok) throw new Error(data.error || "Failed to get session");
 
-        const lastGenerated = data.last_meal_plan_at;
-        const isSubscriber = data.is_subscriber;
-
-        if (isSubscriber && lastGenerated) {
-          const last = new Date(lastGenerated);
-          const now = new Date();
-          const daysDiff = Math.floor((now - last) / (1000 * 60 * 60 * 24));
-
-          if (daysDiff < 30) {
-            setAllowed(false);
-            const daysLeft = 30 - daysDiff;
-            const message = router.query.fromRenewal
-               ? t("alreadyGenerated", { daysLeft })
-               : t("canGenerateIn", { daysLeft });
-            setError(message);
-            setLoading(false);
-            return;
-          }
+        // Webhook may not have marked the session paid yet — retry a few times.
+        if (res.status === 403 && attempt < 4) {
+          setError(t("finalizingPayment"));
+          setTimeout(() => !cancelled && fetchResult(attempt + 1), 2500);
+          return;
         }
+        if (!res.ok) throw new Error(data.error || t("genericError"));
 
-        // 2) Generate NaturalFix plan (same endpoint name)
-        const resp = await fetch("/api/generate-meal-plan", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            email,
-            quiz_answers: data.quiz_answers,
-            locale: router.locale,
-          }),
-        });
-
-        if (!resp.ok) {
-          const errData = await resp.json().catch(() => ({}));
-          throw new Error(errData.error || "Plan generation failed");
+        let answers = data.quiz_answers;
+        if (!answers || Object.keys(answers).length === 0) {
+          try { answers = JSON.parse(sessionStorage.getItem("quizAnswers")); } catch {}
         }
+        if (!answers) throw new Error(t("error"));
 
-        const reader = resp.body.getReader();
-        const decoder = new TextDecoder("utf-8");
-        let jsonBuffer = "";
-        let streamFinished = false;
-
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
-
-          const chunk = decoder.decode(value);
-          const lines = chunk.split("\n");
-
-          for (const line of lines) {
-            if (!line.startsWith("data: ")) continue;
-            const json = line.slice("data: ".length).trim();
-            if (json === "[DONE]") {
-              streamFinished = true;
-            } else {
-              const parsed = JSON.parse(json);
-
-              // As soon as we see content tokens, clear any stale error
-              if (!parsed?.choices?.[0]?.delta?.content) continue;
-              if (error) setError("");
-
-              jsonBuffer += parsed.choices?.[0]?.delta?.content || "";
-            }
-          }
-        }
-
-        if (!streamFinished) throw new Error("Stream ended unexpectedly");
-
-        // NaturalFix JSON shape: { "plan": { ... } }
-        const full = JSON.parse(jsonBuffer);
-
-        if (!full?.plan) {
-          throw new Error("Invalid plan format");
-        }
-
-        setPlanData(full);
-
-        // Optional: Save to DB (update your API to accept { plan } OR keep disabled)
-         await fetch("/api/save-meal-plan", {
-           method: "POST",
-          headers: { "Content-Type": "application/json" },
-           body: JSON.stringify({ email, plan: full.plan, locale: router.locale || "en" })
-         });
+        const scored = scoreGifts(answers);
+        if (cancelled) return;
+        setError("");
+        setResult(scored);
 
         if (typeof window !== "undefined" && window.fbq) {
-          window.fbq("track", "Purchase", { value: 8.99, currency: "EUR" });
+          const paid = Number(sessionStorage.getItem("purchaseValue")) || PRICE.value;
+          // Share the Stripe PaymentIntent id as event_id so Meta de-dups this
+          // browser event against the server-side (Conversions API) one.
+          const eventId = router.query.payment_intent;
+          window.fbq(
+            "track",
+            "Purchase",
+            { value: paid, currency: "EUR" },
+            eventId ? { eventID: eventId } : undefined
+          );
         }
 
-        setTimeout(() => {
-          setAnimationsComplete(true);
-          setError("");
-        }, 1200);
+        // Email the guide (PDF) once per browser session.
+        if (!sessionStorage.getItem("guideSent")) {
+          sessionStorage.setItem("guideSent", "1");
+          fetch("/api/send-guide", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email, locale: router.locale }),
+          }).catch(() => {});
+        }
+
+        setTimeout(() => !cancelled && setReady(true), 1200);
       } catch (err) {
-        console.error("❌", err);
-        setError(err.message || "Something went wrong");
+        if (!cancelled) setError(err.message || t("genericError"));
       } finally {
-        setLoading(false);
+        if (!cancelled) setLoading(false);
       }
     };
 
-    fetchPlan();
-
-    const interval = setInterval(() => {
-      setProgress((prev) => (prev < 100 ? prev + 25 : 100));
-    }, 1000);
-    return () => clearInterval(interval);
-  }, [email, router, error]);
+    fetchResult();
+    const interval = setInterval(() => setProgress((p) => (p < 100 ? p + 25 : 100)), 900);
+    return () => { cancelled = true; clearInterval(interval); };
+  }, [email, t]);
 
   const downloadPDF = async () => {
-    const input = pdfRef.current || document.getElementById("naturalfix-plan");
+    const input = pdfRef.current;
     if (!input) return;
     const canvas = await html2canvas(input, { scale: 2, useCORS: true });
     const imgData = canvas.toDataURL("image/png");
@@ -162,259 +107,161 @@ export default function SuccessPage() {
     const imgHeight = (canvas.height * imgWidth) / canvas.width;
     let heightLeft = imgHeight;
     let position = 0;
-
     pdf.addImage(imgData, "PNG", 0, position, imgWidth, imgHeight);
     heightLeft -= pageHeight;
-
     while (heightLeft > 0) {
       position -= pageHeight;
       pdf.addPage();
       pdf.addImage(imgData, "PNG", 0, position, imgWidth, imgHeight);
       heightLeft -= pageHeight;
     }
-
-    pdf.save("NaturalFix-Personalized-Plan.pdf");
+    pdf.save("My-Spiritual-Gift-Guide.pdf");
   };
 
   const Section = ({ title, children }) => (
     <div className="mb-6 p-5 bg-white rounded-2xl shadow-sm text-left">
-      <h3 className="text-xl font-semibold text-emerald-700 mb-2">{title}</h3>
-      <div className="text-gray-700">{children}</div>
+      <h3 className="text-xl font-semibold text-indigo-800 mb-3">{title}</h3>
+      <div className="text-stone-700">{children}</div>
     </div>
   );
 
+  const gift = result ? t(`gifts.${result.primary}`, { returnObjects: true }) : null;
+
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-emerald-50 p-5">
-      <div className="bg-white p-6 rounded-2xl shadow-md w-full max-w-4xl">
-        <h2 className="text-2xl font-bold mb-2 text-center">
-         {isFromRenewal ? t("renewalTitle") : t("pageTitle")}
-        </h2>
-        <p className="text-gray-600 text-center mb-4">
-          {t("tagline")}
-        </p>
-
-        {error && (
-          <p className="text-red-500 text-lg font-semibold mb-4 text-center">{error}</p>
+    <div className="min-h-screen flex flex-col items-center bg-gradient-to-b from-indigo-50 to-white p-5 pb-16">
+      <div className="bg-white p-6 rounded-2xl shadow-md w-full max-w-3xl mt-6">
+        {error && !result && (
+          <p className="text-amber-700 text-base font-medium my-4 text-center">{error}</p>
         )}
 
-        {!allowed && (
-          <div className="text-center">
-            <button
-              className="mt-2 bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700"
-              onClick={() => router.push("/")}
-            >
-              {t("backHome")}
-            </button>
-          </div>
-        )}
-
-        {loading && !error && (
+        {loading && !error && !ready && (
           <div className="mt-2">
-            <p className="text-gray-800 text-lg font-semibold mb-1 text-center">{t("generating")}</p>
-            <p className="text-sm text-gray-500 mb-4 text-center">{t("warning")}</p>
-
+            <p className="text-stone-800 text-lg font-semibold mb-1 text-center">{t("generating")}</p>
+            <p className="text-sm text-stone-500 mb-6 text-center">{t("warning")}</p>
             {steps.map((step, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: progress >= (index + 1) * 25 ? 1 : 0.3, x: 0 }}
-                transition={{ duration: 1 }}
+                transition={{ duration: 0.8 }}
                 className="mb-4"
               >
-                <p className="font-medium text-gray-700 mb-1">{step}</p>
-                <div className="w-full h-2 bg-gray-200 rounded-full overflow-hidden">
+                <p className="font-medium text-stone-700 mb-1">{step}</p>
+                <div className="w-full h-2 bg-stone-200 rounded-full overflow-hidden">
                   <motion.div
-                    className="h-full bg-emerald-500"
+                    className="h-full bg-indigo-500"
                     animate={{ width: progress >= (index + 1) * 25 ? "100%" : "0%" }}
-                    transition={{ duration: 1.2 }}
+                    transition={{ duration: 1 }}
                   />
                 </div>
               </motion.div>
             ))}
-
-            <div className="flex justify-center mt-4">
-              <motion.div
-                animate={{ rotate: 360 }}
-                transition={{ repeat: Infinity, duration: 1 }}
-                className="w-8 h-8 border-4 border-t-emerald-500 border-gray-300 rounded-full"
-              />
-            </div>
           </div>
         )}
 
-        {planData && allowed && animationsComplete && (
+        {result && gift && ready && (
           <>
-            <div className="flex flex-col items-center gap-3 mt-4">
+            <div className="text-center mb-2">
+              <p className="text-sm uppercase tracking-wide text-indigo-500 font-semibold">{t("primaryHeading")}</p>
+              <h1 className="text-4xl font-extrabold text-indigo-900 mt-1">{gift.name}</h1>
+              <p className="text-stone-600 mt-2 max-w-xl mx-auto">{gift.subtitle}</p>
+            </div>
+
+            <div className="flex flex-col items-center gap-2 my-5">
               <button
                 onClick={downloadPDF}
-                className="bg-emerald-600 text-white py-2 px-4 rounded-xl hover:bg-emerald-700"
+                className="bg-indigo-600 text-white py-3 px-6 rounded-xl font-semibold hover:bg-indigo-700 transition"
               >
                 {t("downloadBtn")}
               </button>
-              <p className="text-gray-500 text-xs">
-                {t("planEmailNote")}
-              </p>
+              <p className="text-stone-400 text-xs">{t("planEmailNote")}</p>
             </div>
 
-            <div id="naturalfix-plan" ref={pdfRef} className="mt-6 bg-gray-50 p-4 rounded-xl">
-              {/* Profile Summary */}
-              <Section title={t("sections.profile")}>
-                <ul className="flex flex-wrap gap-2 mb-3">
-                  {(planData.plan.profile?.focusAreas || []).map((tag, i) => (
-                    <li key={i} className="px-3 py-1 bg-emerald-100 text-emerald-800 rounded-full text-sm">
-                      {tag}
-                    </li>
+            <div ref={pdfRef} className="bg-gradient-to-b from-indigo-50/40 to-white p-4 rounded-xl">
+              {/* Gift profile bars */}
+              <Section title={t("scoreTitle")}>
+                <div className="space-y-3">
+                  {result.ranked.map((r) => (
+                    <div key={r.gift}>
+                      <div className="flex justify-between text-sm mb-1">
+                        <span className={r.gift === result.primary ? "font-bold text-indigo-800" : "text-stone-600"}>
+                          {t(`gifts.${r.gift}.name`)}
+                        </span>
+                        <span className="text-stone-500 tabular-nums">{r.pct}%</span>
+                      </div>
+                      <div className="w-full h-2.5 bg-stone-200 rounded-full overflow-hidden">
+                        <div
+                          className={`h-full rounded-full ${r.gift === result.primary ? "bg-indigo-600" : "bg-indigo-300"}`}
+                          style={{ width: `${r.pct}%` }}
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </Section>
+
+              <Section title={t("sections.scripture")}>
+                <p className="italic text-stone-700">{gift.scripture}</p>
+              </Section>
+
+              <Section title={t("sections.summary")}>
+                <p>{gift.summary}</p>
+              </Section>
+
+              <Section title={t("sections.strengths")}>
+                <ul className="space-y-2">
+                  {gift.strengths.map((s, i) => (
+                    <li key={i} className="flex items-start gap-2"><span className="text-indigo-500">✓</span><span>{s}</span></li>
                   ))}
                 </ul>
-                {planData.plan.profile?.summary && <p className="mb-2">{planData.plan.profile.summary}</p>}
-                {planData.plan.profile?.calorieHint && (
-                  <p className="text-gray-600 text-sm">{planData.plan.profile.calorieHint}</p>
-                )}
-                {planData.plan.profile?.hormoneSupportNote && (
-                  <p className="text-gray-600 text-sm">{planData.plan.profile.hormoneSupportNote}</p>
-                )}
               </Section>
 
-              {/* Nutrition Targets */}
-              <Section title={t("sections.nutrition")}>
-                  <div className="grid md:grid-cols-2 gap-4">
-                  <div className="p-4 rounded-xl bg-emerald-50">
-                    <h4 className="font-semibold mb-2">{t("sections.dailyTargets")}</h4>
-                    <ul className="list-disc ml-5">
-                      {Object.entries(planData.plan.nutrition?.targets || {}).map(([k, v]) => (
-                        <li key={k}>
-                          <span className="font-medium">{labelize(k)}:</span> {v}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="grid gap-4">
-                    <div className="p-4 rounded-xl bg-emerald-50">
-                     <h4 className="font-semibold mb-2">{t("sections.emphasize")}</h4>
-                      <p className="text-sm text-gray-700">
-                        {(planData.plan.nutrition?.emphasize || []).join(", ")}
-                      </p>
-                    </div>
-                    <div className="p-4 rounded-xl bg-emerald-50">
-                     <h4 className="font-semibold mb-2">{t("sections.limit")}</h4>
-                      <p className="text-sm text-gray-700">
-                        {(planData.plan.nutrition?.avoidOrLimit || []).join(", ")}
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </Section>
-
-              {/* Routine */}
-              <Section title={t("sections.routine")}>
-                <div className="grid md:grid-cols-3 gap-4">
-                  {["morning", "daytime", "evening"].map((part) => (
-                    <div key={part} className="p-4 rounded-xl bg-white border">
-                      <h4 className="font-semibold capitalize mb-2">
-                        {t(`sections.${part}`)}
-                       </h4>
-                      <ul className="list-disc ml-5 text-sm">
-                        {(planData.plan.routine?.[part] || []).map((item, i) => (
-                          <li key={i}>{item}</li>
-                        ))}
-                      </ul>
-                    </div>
+              <Section title={t("sections.growthEdges")}>
+                <ul className="space-y-2">
+                  {gift.growthEdges.map((s, i) => (
+                    <li key={i} className="flex items-start gap-2"><span className="text-amber-500">!</span><span>{s}</span></li>
                   ))}
-                </div>
-              </Section>
-
-              {/* Supplements */}
-              <Section title={t("sections.supplements")}>
-                <div className="grid md:grid-cols-2 gap-4">
-                  {(planData.plan.supplements || []).map((s, i) => (
-                    <div key={i} className="p-4 rounded-xl bg-white border">
-                      <p className="font-semibold">{s.name}</p>
-                      <p className="text-sm text-gray-700">{s.dose}</p>
-                      {s.note && <p className="text-sm text-gray-600 mt-1">{s.note}</p>}
-                    </div>
-                  ))}
-                </div>
-                <p className="text-xs text-gray-500 mt-3">
-                 {t("sections.supplementsNote")}
-                </p>
-              </Section>
-
-              {/* Movement */}
-              <Section title={t("sections.movement")}>
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div className="p-4 rounded-xl bg-emerald-50">
-                    <h4 className="font-semibold mb-2">{t("sections.weeklyStructure")}</h4>
-                    <ul className="list-disc ml-5">
-                      {(planData.plan.movement?.weeklyPlan || []).map((x, i) => <li key={i}>{x}</li>)}
-                    </ul>
-                  </div>
-                  <div className="p-4 rounded-xl bg-emerald-50">
-                    <h4 className="font-semibold mb-2">{t("sections.extras")}</h4>
-                    <ul className="list-disc ml-5">
-                      {(planData.plan.movement?.extras || []).map((x, i) => <li key={i}>{x}</li>)}
-                    </ul>
-                  </div>
-                </div>
-              </Section>
-
-              {/* Stress & Sleep */}
-              <Section title={t("sections.stressSleep")}>
-                <div className="grid md:grid-cols-2 gap-4">
-                  <div className="p-4 rounded-xl bg-white border">
-                    <h4 className="font-semibold mb-2">{t("sections.stressTools")}</h4>
-                    <ul className="list-disc ml-5">
-                      {(planData.plan.stressSleep?.stressTools || []).map((x, i) => <li key={i}>{x}</li>)}
-                    </ul>
-                  </div>
-                  <div className="p-4 rounded-xl bg-white border">
-                    <h4 className="font-semibold mb-2">{t("sections.sleepHygiene")}</h4>
-                    <ul className="list-disc ml-5">
-                      {(planData.plan.stressSleep?.sleepHygiene || []).map((x, i) => <li key={i}>{x}</li>)}
-                    </ul>
-                  </div>
-                </div>
-              </Section>
-
-              {/* 7-Day Micro-Habits */}
-              <Section title={t("sections.microHabits")}>
-                <div className="grid md:grid-cols-2 gap-4">
-                  {(planData.plan.microHabits7Day || []).map((h, i) => (
-                    <div key={i} className="p-4 rounded-xl bg-emerald-50">
-                      <p className="font-semibold">{h.day}</p>
-                      <p className="text-gray-700">{h.habit}</p>
-                    </div>
-                  ))}
-                </div>
-              </Section>
-
-              {/* Weekly Checklist */}
-              <Section title={t("sections.microHabits")}>
-                <ul className="list-disc ml-5">
-                  {(planData.plan.weeklyChecklist || []).map((x, i) => <li key={i}>{x}</li>)}
                 </ul>
               </Section>
 
-              {/* Disclaimers */}
-              {Array.isArray(planData.plan.disclaimers) && planData.plan.disclaimers.length > 0 && (
-                <div className="text-xs text-gray-500">
-                  {planData.plan.disclaimers.map((d, i) => (
-                    <p key={i}>• {d}</p>
+              <Section title={t("sections.howToUse")}>
+                <ul className="list-disc ml-5 space-y-1">
+                  {gift.howToUse.map((s, i) => <li key={i}>{s}</li>)}
+                </ul>
+              </Section>
+
+              <Section title={t("sections.sevenDayPlan")}>
+                <div className="grid md:grid-cols-2 gap-3">
+                  {gift.sevenDayPlan.map((d, i) => (
+                    <div key={i} className="p-3 rounded-xl bg-indigo-50">
+                      <p className="font-semibold text-indigo-800">{d.day}</p>
+                      <p className="text-stone-700 text-sm">{d.focus}</p>
+                    </div>
                   ))}
                 </div>
-              )}
+              </Section>
+
+              <Section title={t("sections.verses")}>
+                <ul className="space-y-2">
+                  {gift.verses.map((v, i) => <li key={i} className="italic text-stone-700">{v}</li>)}
+                </ul>
+              </Section>
+
+              {/* Secondary gift */}
+              <Section title={t("sections.secondary")}>
+                <p className="font-semibold text-indigo-800">{t(`gifts.${result.secondary}.name`)}</p>
+                <p className="text-sm text-stone-600 mt-1">{t(`gifts.${result.secondary}.subtitle`)}</p>
+              </Section>
+
+              <div className="text-center p-5 bg-indigo-900 text-white rounded-2xl">
+                <p className="text-lg font-medium">{gift.callToAction}</p>
+              </div>
             </div>
           </>
         )}
       </div>
     </div>
   );
-}
-
-function labelize(key) {
-  return key
-    .replace(/([A-Z])/g, " $1")
-    .replace(/_/g, " ")
-    .replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
 export async function getStaticProps({ locale }) {

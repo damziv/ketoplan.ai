@@ -1,0 +1,45 @@
+{
+  "countdownMessage": "⏰ Tvoj popust istječe za {{time}}",
+  "getMyGuide": "Nabavi moj vodič",
+  "discountHeadline": "Tvoj osobni vodič o duhovnom daru je spreman",
+  "discountSubtext": "Izrađen u potpunosti na temelju tvojih odgovora — otključaj cjeloviti vodič i počni već danas živjeti svoj poziv.",
+  "whatsIncludedTitle": "Što je unutar tvog vodiča",
+  "whatsIncludedSubtext": "Sve što ti treba da razumiješ i koristiš dar koji ti je Bog dao.",
+  "whatsIncludedItems": [
+    "Tvoj primarni duhovni dar, potpuno objašnjen",
+    "Biblijski temelj tvog dara",
+    "Tvoje glavne snage i kako ih koristiti",
+    "Slijepe točke i područja rasta na koja treba paziti",
+    "Jednostavan 7-dnevni plan da počneš živjeti svoj dar",
+    "Biblijski reci odabrani za tvoj specifični poziv",
+    "Tvoj sekundarni dar i kako njih dva surađuju"
+  ],
+  "priceCard": {
+    "title": "Cjeloviti vodič o duhovnom daru",
+    "tagline": "Tvoj zauvijek",
+    "perks": [
+      "Trenutačan pristup nakon plaćanja",
+      "Prilagođen tvojim točnim odgovorima",
+      "Preuzimanje u PDF formatu",
+      "Jednokratno plaćanje — bez pretplate"
+    ],
+    "cta": "Otključaj moj vodič",
+    "secure": "Sigurno jednokratno plaćanje · Bez pretplate"
+  },
+  "testimonialsTitle": "Od ljudi poput tebe",
+  "testimonials": [
+    { "name": "Rachel", "age": "34", "text": "„Ovaj je vodič konačno dao riječi onome što osjećam cijeli život. Plakala sam dok sam ga čitala.”" },
+    { "name": "David", "age": "41", "text": "„Jasno, biblijski i ohrabrujuće. Sada točno znam gdje služiti.”" },
+    { "name": "Anna", "age": "49", "text": "„7-dnevni plan natjerao me da stvarno koristim svoj dar, a ne samo čitam o njemu.”" }
+  ],
+  "faqTitle": "Pitanja i odgovori",
+  "faqItems": [
+    { "question": "Je li ovo jednokratno plaćanje?", "answer": "Da. Platiš jednom i vodič je tvoj zauvijek. Nema pretplate." },
+    { "question": "Kako se izračunava moj rezultat?", "answer": "Tvoj se vodič izrađuje izravno iz tvojih odgovora pomoću biblijski utemeljenog bodovanja pet darova — bez nagađanja." },
+    { "question": "Što dobivam nakon plaćanja?", "answer": "Trenutačan pristup svom cjelovitom, osobnom vodiču o duhovnom daru, koji možeš i preuzeti kao PDF." },
+    { "question": "Što ako mi ne odgovara?", "answer": "Nudimo jamstvo povrata novca u 7 dana. Samo nam pošalji email i vraćamo ti novac." }
+  ],
+  "guaranteeTitle": "Jamstvo povrata novca u 7 dana",
+  "guaranteeText": "Ako te tvoj vodič ne blagoslovi i ne pomogne ti, pošalji nam email u roku od 7 dana za potpuni povrat novca.",
+  "trustBadgeNote": "Sigurna naplata · 256-bitna enkripcija · Sigurno plaćanje"
+}

@@ -1,0 +1,23 @@
+{
+  "topTitle": "Test duhovnih darova",
+  "title": "Analiziramo tvoje odgovore…",
+  "progress": {
+    "analyzing": "Čitamo tvoje odgovore",
+    "generating": "Otkrivamo tvoj primarni dar"
+  },
+  "tips": [
+    {
+      "title": "Svaki je dar važan",
+      "text": "Nema većih ni manjih darova — samo onaj koji je Bog izabrao za tebe. Tijelu Crkve treba upravo ono što je stavio u tebe."
+    },
+    {
+      "title": "Tvoj je dar za druge",
+      "text": "„Neka svatko, prema daru koji je primio, služi drugima.” — 1. Petrova 4,10"
+    },
+    {
+      "title": "Jasnoća donosi slobodu",
+      "text": "Kad znaš svoj dar, prestaješ se uspoređivati i počinješ cvjetati na mjestu koje ti je Bog pripremio."
+    }
+  ],
+  "note": "Skoro gotovo — tvoj se osobni rezultat priprema."
+}

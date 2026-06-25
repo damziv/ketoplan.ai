@@ -1,47 +1,50 @@
 {
+  "brand": "Sacred Gifts",
   "hero": {
-    "titleLine1": "From nature",
-    "titleLine2": "to healthy life",
-    "description": "We’ll personalize your health strategy",
-    "description2": "Select your gender:",
-    "cta": "Start Your Wellness Quiz",
-    "disclaimer": "Start your quiz with our friendly Terms!",
-    "trusted": "Our plans are developed with insights from both traditional and science-backed wellness strategies.",
-    "quick": "✓ PDF book created from your quiz answers",
-    "personalized": "✓ Weekly guide with natural ingredients",
-    "noSignup": "✓ Monthly tips for energy and body balance",
-    "onlyPrice": "✓ Only 5,99 €/Month, special offer",
-    "moneyBack": "✓ 30-Day Money-Back Guarantee, cancel anytime",
-    "rating": "Based on 1,200+ reviews"
+    "titleLine1": "Discover the",
+    "titleLine2": "Spiritual Gift God Gave You",
+    "description": "Take this free 3-minute test and uncover the God-given gift that has been shaping your life all along.",
+    "subdescription": "Trusted by over 40,000 Christian men & women",
+    "startPrompt": "To begin, tell us who you are:",
+    "cta": "Start the free test",
+    "personalized": "✓ Personalized to your answers",
+    "noSignup": "✓ No sign-up needed to start",
+    "rating": "Rated 4.9 / 5 by 12,000+ believers",
+    "disclaimer": "Based on the spiritual gifts described in Romans 12, 1 Corinthians 12 & Ephesians 4."
   },
-  "gender": {
-    "female": "Female",
-    "male": "Male"
+  "gender": { "female": "Woman", "male": "Man" },
+  "discover": {
+    "title": "What you'll discover",
+    "items": [
+      "Your primary spiritual gift — clearly explained",
+      "The unique strengths God built into you",
+      "The blind spots to watch for",
+      "A simple 7-day plan to start walking in your gift"
+    ]
   },
   "reviews": {
-    "title": "What Our Users Say",
+    "title": "What others are saying",
     "list": [
-      "After 2 weeks, I feel more energized and less bloated. The natural tips really work! — Maria, 52, Austria ⭐⭐⭐⭐⭐",
-      "I sleep better and feel lighter every morning. This plan changed my daily routine. - Elena, 45, Germany ⭐⭐⭐⭐⭐",
-      "Simple advice, all natural, and real results. My energy levels are back! - Ivana, 57, Poland ⭐⭐⭐⭐⭐"
+      { "name": "Rachel", "age": 34, "text": "I finally understand why I've always been drawn to care for people. This put words to my whole life." },
+      { "name": "David", "age": 41, "text": "Accurate and encouraging. It showed me where God wants me to serve — I felt truly seen." },
+      { "name": "Anna", "age": 49, "text": "I've taken tests like this before, but this one actually explained how to use my gift. Worth every cent." }
     ]
-  },
-  "carousel": {
-    "title": "🌿 Natural Transformations"
   },
   "whyUs": {
-    "title": "Why Choose Our Natural Health App?",
+    "title": "Why take this test?",
     "points": [
-      "Supports energy, digestion & hormone balance ",
-      "Designed for women & men",
-      "Tradition food & supplement guidance "
+      "Rooted in Scripture, not personality fads",
+      "Honest, encouraging, and easy to understand",
+      "Built for real life and real ministry",
+      "Your result becomes a guide you can keep and use"
     ]
   },
+  "finalCta": "Discover your gift now",
   "footer": {
-    "privacy": "Privacy Policy",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
     "terms": "Terms",
-    "cookies": "Cookie Policy",
-    "refunds": "Refund Policy",
-    "rights": "All rights reserved."
+    "cookies": "Cookies",
+    "refunds": "Refunds"
   }
 }

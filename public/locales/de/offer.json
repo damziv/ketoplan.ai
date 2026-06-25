@@ -1,0 +1,45 @@
+{
+  "countdownMessage": "⏰ Dein Rabatt läuft ab in {{time}}",
+  "getMyGuide": "Meinen Leitfaden holen",
+  "discountHeadline": "Dein persönlicher Leitfaden zur geistlichen Gabe ist fertig",
+  "discountSubtext": "Vollständig aus deinen Antworten erstellt — schalte den kompletten Leitfaden frei und beginne noch heute, deine Berufung zu leben.",
+  "whatsIncludedTitle": "Was in deinem Leitfaden steckt",
+  "whatsIncludedSubtext": "Alles, was du brauchst, um die Gabe zu verstehen und zu nutzen, die Gott dir gab.",
+  "whatsIncludedItems": [
+    "Deine wichtigste geistliche Gabe, vollständig erklärt",
+    "Die biblische Grundlage deiner Gabe",
+    "Deine größten Stärken und wie du sie nutzt",
+    "Die blinden Flecken und Wachstumsfelder, auf die du achten solltest",
+    "Ein einfacher 7-Tage-Plan, um deine Gabe zu leben",
+    "Für deine Berufung ausgewählte Bibelstellen",
+    "Deine zweite Gabe und wie beide zusammenwirken"
+  ],
+  "priceCard": {
+    "title": "Vollständiger Leitfaden zur geistlichen Gabe",
+    "tagline": "Für immer deiner",
+    "perks": [
+      "Sofortiger Zugang nach der Zahlung",
+      "Auf deine genauen Antworten zugeschnitten",
+      "Als PDF herunterladbar",
+      "Einmalige Zahlung — kein Abo"
+    ],
+    "cta": "Meinen Leitfaden freischalten",
+    "secure": "Sichere einmalige Zahlung · Kein Abo"
+  },
+  "testimonialsTitle": "Von Menschen wie dir",
+  "testimonials": [
+    { "name": "Rachel", "age": "34", "text": "„Dieser Leitfaden gab endlich Worte für das, was ich mein ganzes Leben fühlte. Ich weinte beim Lesen.“" },
+    { "name": "David", "age": "41", "text": "„Klar, biblisch und ermutigend. Jetzt weiß ich genau, wo ich dienen soll.“" },
+    { "name": "Anna", "age": "49", "text": "„Der 7-Tage-Plan brachte mich dazu, meine Gabe wirklich zu nutzen, statt nur darüber zu lesen.“" }
+  ],
+  "faqTitle": "Fragen & Antworten",
+  "faqItems": [
+    { "question": "Ist das eine einmalige Zahlung?", "answer": "Ja. Du zahlst einmal und der Leitfaden gehört dir. Es gibt kein Abo." },
+    { "question": "Wie wird mein Ergebnis berechnet?", "answer": "Dein Leitfaden wird direkt aus deinen Antworten erstellt, mit einer schriftbasierten Bewertung der fünf Gaben — ohne Raten." },
+    { "question": "Was bekomme ich nach der Zahlung?", "answer": "Sofortigen Zugang zu deinem vollständigen, persönlichen Leitfaden zur geistlichen Gabe, den du auch als PDF herunterladen kannst." },
+    { "question": "Was, wenn er nichts für mich ist?", "answer": "Wir bieten eine 7-Tage-Geld-zurück-Garantie. Schreib uns einfach und wir erstatten den Betrag." }
+  ],
+  "guaranteeTitle": "7-Tage-Geld-zurück-Garantie",
+  "guaranteeText": "Wenn dein Leitfaden dich nicht segnet und dir nicht hilft, schreib uns innerhalb von 7 Tagen für eine volle Rückerstattung.",
+  "trustBadgeNote": "Sichere Kasse · 256-Bit-Verschlüsselung · Sichere Zahlung"
+}

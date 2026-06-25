@@ -1,6 +1,8 @@
 import { buffer } from 'micro';
 import { createClient } from '@supabase/supabase-js';
 import Stripe from 'stripe';
+import crypto from 'crypto';
+import { BRAND } from '../../lib/brand';
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 
@@ -8,6 +10,53 @@ const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
 );
+
+const sha256 = (s) => crypto.createHash('sha256').update(String(s).trim().toLowerCase()).digest('hex');
+
+// Server-side (Conversions API) Purchase event, matched to the browser pixel
+// via event_id = PaymentIntent id. No-op if CAPI isn't configured.
+async function sendMetaPurchase(intent) {
+  const token = process.env.META_CONVERSIONS_API_TOKEN;
+  const pixelId = process.env.META_PIXEL_ID || BRAND.pixelId;
+  if (!token || !pixelId) return;
+
+  const md = intent.metadata || {};
+  const userData = {};
+  if (md.email) userData.em = [sha256(md.email)];
+  if (md.fbp) userData.fbp = md.fbp;
+  if (md.fbc) userData.fbc = md.fbc;
+
+  const baseUrl = (process.env.NEXT_PUBLIC_BASE_URL || `https://${BRAND.domain}`).replace(/\/+$/, '');
+  const body = {
+    data: [
+      {
+        event_name: 'Purchase',
+        event_time: Math.floor(Date.now() / 1000),
+        event_id: intent.id,
+        action_source: 'website',
+        event_source_url: `${baseUrl}/success`,
+        user_data: userData,
+        custom_data: {
+          currency: (intent.currency || 'eur').toUpperCase(),
+          value: (intent.amount || 0) / 100,
+        },
+      },
+    ],
+  };
+  if (process.env.META_TEST_EVENT_CODE) body.test_event_code = process.env.META_TEST_EVENT_CODE;
+
+  try {
+    const resp = await fetch(`https://graph.facebook.com/v21.0/${pixelId}/events?access_token=${token}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+    if (!resp.ok) console.error('Meta CAPI error:', resp.status, await resp.text().catch(() => ''));
+    else console.log('✅ Meta CAPI Purchase sent', intent.id);
+  } catch (e) {
+    console.error('Meta CAPI send failed:', e?.message || e);
+  }
+}
 
 export const config = {
   api: {
@@ -115,6 +164,10 @@ export default async function handler(req, res) {
         .eq('id', sessionId);
 
       console.log(`✅ One-time payment updated session ${sessionId}`);
+
+      // Server-side Purchase to Meta (deduped with the browser pixel by event_id).
+      await sendMetaPurchase(intent);
+
       return res.status(200).send('One-time payment updated');
     } catch (err) {
       console.error('❌ Webhook error:', err.message);

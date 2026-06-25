@@ -1,16 +1,19 @@
-
 {
-  "topTitle": "Secret - Traditional health",
-  "title": "Join thousands embracing natural health!",
-  "whatNote": "Tailored for all diets, including vegetarian or vegan preferences.",
-  "getNowButton": "Start Your Plan Now",
-  "paymentTitle": "Select a secure payment method",
-  "paymentSubtitle": "Heal your body with natural foods and supplements.",
-  "price": "Start Your Journey Now",
-  "loadingPayment": "Loading payment...",
-  "payNow": "Pay Now",
-  "processing": "Processing...",
-  "paymentNote": "30-Day Money-Back Guarantee • Cancel Anytime • GDPR-compliant",
-  "cardOption":"— or pay by card —"
+  "topTitle": "Secure Checkout",
+  "paymentTitle": "Unlock your Spiritual Gift Guide",
+  "paymentSubtitle": "One-time payment for instant, lifetime access to your personalized guide.",
+  "price": "Today only: {{price}}",
+  "anchorNote": "Regular price {{anchor}}",
+  "loadingPayment": "Loading secure payment…",
+  "payNow": "Pay {{price}} & unlock my guide",
+  "processing": "Processing…",
+  "paymentNote": "7-Day Money-Back Guarantee · Secure payment · GDPR-compliant",
+  "chooseAmount": "Choose what this guide is worth to you",
+  "chooseSubtitle": "Pay what feels right — most people choose €6.99.",
+  "customLabel": "Other amount (€)",
+  "minNote": "Minimum {{min}}.",
+  "continueBtn": "Continue",
+  "suggestedBadge": "Most popular",
+  "changeAmount": "Change amount",
+  "youArePaying": "You're paying {{price}}"
 }
-

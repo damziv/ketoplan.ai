@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react'
 import { useRouter } from 'next/router'
 import { useTranslation } from 'next-i18next'
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
+import { BRAND } from '../lib/brand'
 
 export default function LandingOffer() {
   const router = useRouter()
@@ -65,14 +66,11 @@ export default function LandingOffer() {
       <section className="px-4 py-12 md:py-16 max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-start">
         {/* Left: Social proof + image */}
         <div className="flex flex-col">
-          <Image
-            src="/images/acne-before-after.png"
-            alt={t('images.beforeAfterAlt')}
-            width={700}
-            height={840}
-            className="rounded-xl shadow-lg object-cover w-full h-auto"
-            priority
-          />
+          <div className="rounded-xl shadow-lg bg-gradient-to-b from-indigo-900 to-indigo-700 text-white p-12 text-center">
+            <span className="text-7xl">✝️</span>
+            <p className="mt-5 text-2xl font-bold">{BRAND.product}</p>
+            <p className="mt-2 text-indigo-100">{t('left.subtitle')}</p>
+          </div>
 
           <div className="mt-8 bg-gray-50 border border-gray-200 rounded-xl p-6 shadow">
             <h1 className="text-3xl font-bold">{t('left.title')}</h1>
@@ -82,7 +80,7 @@ export default function LandingOffer() {
             <ul className="space-y-3 mt-4">
               {bulletsLeft.map((b, i) => (
                 <li key={i} className="flex items-start">
-                  <span className="text-green-600 mr-2">✔</span>
+                  <span className="text-indigo-600 mr-2">✔</span>
                   <span>{b}</span>
                 </li>
               ))}
@@ -96,9 +94,9 @@ export default function LandingOffer() {
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-6 flex flex-col md:flex-row items-center gap-6 shadow mt-2">
             <div className="flex-1">
               <p className="text-lg font-medium leading-relaxed text-gray-700">
-                <span className="font-bold text-green-700">{t('right.reached.prefix')} </span>
-                <span className="text-2xl font-bold text-green-700">{t('right.reached.number')}</span>
-                <span className="font-bold text-green-700"> {t('right.reached.suffix')}</span>
+                <span className="font-bold text-indigo-700">{t('right.reached.prefix')} </span>
+                <span className="text-2xl font-bold text-indigo-700">{t('right.reached.number')}</span>
+                <span className="font-bold text-indigo-700"> {t('right.reached.suffix')}</span>
               </p>
             </div>
             <div className="flex-shrink-0 w-full md:w-1/3">
@@ -113,14 +111,14 @@ export default function LandingOffer() {
           </div>
 
           {/* What you’ll get */}
-          <div className="bg-green-50 border border-green-100 p-6 rounded-xl shadow-md space-y-4">
+          <div className="bg-indigo-50 border border-indigo-100 p-6 rounded-xl shadow-md space-y-4">
             <h3 className="text-xl font-bold text-center">🎯 {t('right.get.title')}</h3>
             {getBullets.map((item, idx) => (
               <div
                 key={idx}
-                className="flex items-start bg-white border-l-4 border-green-500 p-3 rounded-md shadow-sm"
+                className="flex items-start bg-white border-l-4 border-indigo-500 p-3 rounded-md shadow-sm"
               >
-                <span className="text-green-600 mr-2">✓</span>
+                <span className="text-indigo-600 mr-2">✓</span>
                 <p className="text-gray-700 text-sm">{item}</p>
               </div>
             ))}
@@ -145,7 +143,7 @@ export default function LandingOffer() {
             </label>
             <input
               type="email"
-              className="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500"
+              className="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500"
               placeholder={t('form.placeholder')}
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -160,7 +158,7 @@ export default function LandingOffer() {
               type="submit"
               disabled={loading}
               className={`w-full rounded-full px-6 py-3 font-semibold text-white transition ${
-                loading ? 'bg-gray-400 cursor-not-allowed' : 'bg-green-600 hover:bg-green-700'
+                loading ? 'bg-gray-400 cursor-not-allowed' : 'bg-indigo-600 hover:bg-indigo-700'
               }`}
             >
               {loading ? t('form.loading') : t('form.cta')}

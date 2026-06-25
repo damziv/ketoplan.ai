@@ -1,58 +1,57 @@
 {
-    "images": {
-      "beforeAfterAlt": "Vorher und Nachher",
-      "peopleReachedAlt": "Erreichte Personen"
+  "images": {
+    "beforeAfterAlt": "Leitfaden zur geistlichen Gabe",
+    "peopleReachedAlt": "Erreichte Menschen"
+  },
+  "left": {
+    "title": "Der vollständige Leitfaden zur geistlichen Gabe",
+    "subtitle": "Schließe dich Tausenden Gläubigen an, die entdecken, wie Gott sie zum Dienen geschaffen hat.",
+    "bullets": [
+      "Alle 5 geistlichen Gaben erklärt, mit ihrer biblischen Grundlage.",
+      "Deine Stärken, blinden Flecken und wie du in jeder Gabe wächst.",
+      "Ein einfacher 7-Tage-Plan, um deine Gabe zu leben.",
+      "Bibelstellen zum Nachdenken für deine Berufung."
+    ]
+  },
+  "right": {
+    "reached": {
+      "prefix": "Vertraut von",
+      "number": "40.000+",
+      "suffix": "christlichen Frauen & Männern"
     },
-    "left": {
-      "title": "4-Wochen Gesundheitsguide für Hormonbalance",
-      "subtitle": "Schließen Sie sich Tausenden an, die Energie, Stimmung & Gewicht natürlich ausgleichen.",
+    "get": {
+      "title": "Das bekommst du",
       "bullets": [
-        "Wöchentlicher Schritt-für-Schritt-Plan (Essen, Gewohnheiten, sanfte Bewegung).",
-        "Stress- & Schlafroutinen für einen besseren Cortisolrhythmus.",
-        "Ergänzungs- & Einkaufstipps für Frauen 35+.",
-        "Schnelle Rezepte und einfache Vorbereitung für volle Tage."
-      ]
+        "Einen klaren, ermutigenden Leitfaden, verwurzelt in der Schrift.",
+        "Praktische Schritte, um deine Gabe im Alltag und Dienst zu nutzen.",
+        "Für immer deiner — als PDF herunterladbar.",
+        "Sofortiger Zugang nach dem Kauf."
+      ],
+      "note": "Sofortiger Zugang nach dem Kauf. Dein Leitfaden kommt auch per E-Mail."
     },
-    "right": {
-      "reached": {
-        "prefix": "Vertraut von",
-        "number": "120.000+",
-        "suffix": "Frauen weltweit"
-      },
-      "get": {
-        "title": "Das erhalten Sie",
-        "bullets": [
-          "Klare Wochenstruktur – nie wieder raten, was als Nächstes kommt.",
-          "Lebensmitteltauschs, die Gelüste beruhigen und Hormone unterstützen.",
-          "Morgen-/Abendroutinen für stabile Energie und Stimmung.",
-          "Realistische, nachhaltige Schritte – keine Extremdiäten."
-        ],
-        "note": "Sofortiger Zugang nach dem Kauf. Ihr Guide kommt auch per E-Mail."
-      },
-      "price": {
-        "headline": "Schalten Sie den kompletten 4-Wochen-Guide frei",
-        "subline": "Einmalzahlung • Kein Abo",
-        "badge": "Nur 5,99 €"
-      }
-    },
-    "form": {
-      "label": "E-Mail eingeben, um den Guide zu erhalten:",
-      "placeholder": "sie@beispiel.de",
-      "cta": "Guide für 5,99 € erhalten",
-      "loading": "Checkout wird gestartet…",
-      "secureNote": "Sichere Zahlung über Stripe. Einmalkauf. Kein Abonnement."
-    },
-    "guarantee": {
-      "title": "7-Tage-Geld-zurück-Garantie",
-      "text": "Wenn es nicht passt, schreiben Sie uns – wir erstatten."
-    },
-    "footer": {
-      "backHome": "Zur Startseite"
-    },
-    "errors": {
-      "invalidEmail": "Bitte geben Sie eine gültige E-Mail ein.",
-      "checkoutStartFailed": "Checkout konnte nicht gestartet werden.",
-      "generic": "Etwas ist schiefgelaufen."
+    "price": {
+      "headline": "Schalte den vollständigen Leitfaden frei",
+      "subline": "Einmalige Zahlung • Kein Abo",
+      "badge": "Nur 6,99 €"
     }
+  },
+  "form": {
+    "label": "Gib deine E-Mail ein, um den Leitfaden zu erhalten:",
+    "placeholder": "du@beispiel.de",
+    "cta": "Leitfaden für 6,99 € holen",
+    "loading": "Kasse wird gestartet…",
+    "secureNote": "Sichere Zahlung über Stripe. Einmaliger Kauf. Kein Abo."
+  },
+  "guarantee": {
+    "title": "7-Tage-Geld-zurück-Garantie",
+    "text": "Wenn es nicht passt, schreib uns und wir erstatten den Betrag."
+  },
+  "footer": {
+    "backHome": "Zurück zur Startseite"
+  },
+  "errors": {
+    "invalidEmail": "Bitte gib eine gültige E-Mail-Adresse ein.",
+    "checkoutStartFailed": "Kasse konnte nicht gestartet werden.",
+    "generic": "Etwas ist schiefgelaufen."
   }
-  
+}

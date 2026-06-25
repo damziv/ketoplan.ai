@@ -2,6 +2,7 @@
 
 import { createClient } from '@supabase/supabase-js';
 import Stripe from 'stripe';
+import { PRICE } from '../../lib/spiritualGifts';
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 const supabase = createClient(
@@ -14,7 +15,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Only POST requests allowed' });
   }
 
-  const { email, sessionId, plan } = req.body;
+  const { email, sessionId, plan, amount, fbp, fbc } = req.body;
 
   if (!email || !sessionId || !plan) {
     return res.status(400).json({ error: 'Missing email, sessionId or plan' });
@@ -47,11 +48,22 @@ export default async function handler(req, res) {
 
     if (plan === 'one-time') {
       // ✅ Create one-time payment intent
+      // Name-your-price: validate + clamp the chosen amount server-side.
+      let amt = Math.round(Number(amount));
+      if (!Number.isFinite(amt)) amt = PRICE.defaultCents;
+      amt = Math.max(PRICE.minCents, Math.min(amt, PRICE.maxCents));
+
+      // Store Meta cookies in metadata so the webhook can send a matched
+      // server-side (Conversions API) Purchase event.
+      const metadata = { email, sessionId, plan, amount: String(amt) };
+      if (fbp) metadata.fbp = String(fbp).slice(0, 200);
+      if (fbc) metadata.fbc = String(fbc).slice(0, 200);
+
       const paymentIntent = await stripe.paymentIntents.create({
-        amount: 599, // €5.99 in cents
-        currency: 'eur',
+        amount: amt,
+        currency: PRICE.currency,
         customer: customer.id,
-        metadata: { email, sessionId, plan },
+        metadata,
       });
       clientSecret = paymentIntent.client_secret;
     } else {

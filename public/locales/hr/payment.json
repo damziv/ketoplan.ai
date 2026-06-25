@@ -1,25 +1,19 @@
 {
-    "title": "Pridruži se tisućama ljudi koji su započeli transformaciju!",
-    "reviewsTitle": "Što naši korisnici kažu:",
-    "reviews": [
-      "Najbolji plan prehrane ikad! ⭐⭐⭐⭐⭐",
-      "Izgubio/la sam 5kg u 4 tjedna! ⭐⭐⭐⭐⭐",
-      "Tako jednostavno za pratiti! ⭐⭐⭐⭐⭐"
-    ],
-    "whyTitle": "Zašto odabrati ovu aplikaciju?",
-    "why": [
-      "Nema skrivenih troškova – Prekini kad god poželiš!",
-      "Personalizirani keto recepti na temelju tvojih odgovora!",
-      "Jednostavno planiranje obroka za zdraviji život!"
-    ],
-    "discountTitle": "Posebna Ponuda – 50% Popust!",
-    "discountSubtitle": "Keto jelovnik prema Vašim potrebama samo za:",
-    "discountOffer": "Ponuda prestaje vrijediti za:",
-    "paymentTitle": "Sigurno plaćanje",
-    "paymentSubtitle": "Smršavite - Nabavite plan prehrane sada",
-    "price": "ISKORISTI PROMO AKCIJU",
-    "loadingPayment": "Učitavanje plaćanja...",
-    "payNow": "Plati sada",
-    "processing": "Obrađivanje..."
-  }
-  
+  "topTitle": "Sigurna naplata",
+  "paymentTitle": "Otključaj svoj vodič o duhovnom daru",
+  "paymentSubtitle": "Jednokratno plaćanje za trenutačan, doživotan pristup tvom osobnom vodiču.",
+  "price": "Samo danas: {{price}}",
+  "anchorNote": "Redovna cijena {{anchor}}",
+  "loadingPayment": "Učitavanje sigurnog plaćanja…",
+  "payNow": "Plati {{price}} i otključaj moj vodič",
+  "processing": "Obrada…",
+  "paymentNote": "Jamstvo povrata novca u 7 dana · Sigurno plaćanje · U skladu s GDPR-om",
+  "chooseAmount": "Odaberi koliko ti ovaj vodič vrijedi",
+  "chooseSubtitle": "Plati koliko ti se čini ispravnim — većina odabere €6.99.",
+  "customLabel": "Drugi iznos (€)",
+  "minNote": "Najmanje {{min}}.",
+  "continueBtn": "Nastavi",
+  "suggestedBadge": "Najpopularnije",
+  "changeAmount": "Promijeni iznos",
+  "youArePaying": "Plaćaš {{price}}"
+}

@@ -1,65 +1,19 @@
-
 {
-  "topTitle": "Individueller Gesundheitsplan",
-  "title": "Schließen Sie sich Tausenden an, die sich für natürliche Gesundheit einsetzen!",
-  "whatTitle": "Was Sie bekommen",
-  "what": [
-    "Buch mit natürlichen Rezepten, abgestimmt auf deine Quiz-Antworten",
-    "Wöchentliche Rezepte für mehr Energie und bessere Verdauung",
-    "Monatliche Tipps für Hormonhaushalt und Wohlbefinden",
-    "Individuelle Nahrungsergänzungsempfehlungen (z. B. Magnesium, Omega-3)"
-  ],
-  "whatNote": "Maßgeschneidert für alle Ernährungsweisen, einschließlich vegetarischer oder veganer Vorlieben.",
-  "getNowButton": "Starten Sie jetzt Ihren Plan",
-  "reviewsTitle": "Was unsere Kunden sagen",
-  "reviews": [
-    {
-      "text": "Ich habe mehr Energie und das Blähgefühl ist verschwunden!",
-      "author": "Anna, 42, Deutschland ⭐⭐⭐⭐⭐"
-    },
-    {
-      "text": "Ich liebe die natürlichen Rezepte und Tipps!",
-      "author": "Nermin, 48, Austria ⭐⭐⭐⭐⭐"
-    },
-    {
-      "text": "So einfach zu befolgen, ich fühle mich großartig!",
-      "author": "Ioana, 29, Romania ⭐⭐⭐⭐⭐"
-    }
-  ],
-  "whyTitle": "Warum NaturalFix Secrets wählen?",
-  "why": [
-    "Wissenschaftlich fundiert durch zertifizierte Ernährungswissenschaftler",
-    "Keine versteckten Kosten – jederzeit kündbar!",
-    "Personalisierte natürliche Rezepte und Nahrungsergänzungsmittel",
-    "Mühelose Heilung mit den besten Zutaten der Natur"
-  ],
-  "discountTitle": "Sonderangebot – Sparen Sie 50 %!",
-  "discountSubtitle": "Ihr persönlicher Gesundheitsplan für nur:",
-  "discountOffer": "Angebot läuft ab in:",
-  "discountWeek": "pro Monat",
-  "discountMonth": "11,99 €/Monat",
-  "discountBonus": "Bonus: Kostenlose 7-Tage-Lebensmittelliste mit Bio-Lebensmitteln!",
-  "getDiscountButton": "Jetzt für 5,99 € sichern",
-  "paymentTitle": "30-Tage Geld zurück Garantie",
-  "paymentSubtitle": "💬 Sicher & ohne Risiko: Dein persönlicher Plan ist fertig – starte jetzt sofort.",
-  "price": "Fixpreis: 5,99 € – keine Preissteigerung, jederzeit kündbar.",
-  "loadingPayment": "Zahlung wird geladen...",
-  "payNow": "sichern & herunterladen",
-  "processing": "Verarbeitung...",
-  "paymentNote": "30-Tage-Geld-zurück-Garantie • Jederzeit kündbar • DSGVO-konform",
-  "faqTitle": "Warum nur 5,99€?",
-  "faqText1": "Es handelt sich um ein zeitlich begrenztes digitales Angebot, um natürliche Gesundheit zugänglich zu machen.",
-  "faqText2": "Wir halten die Kosten niedrig, da keine Versand- oder Lagergebühren anfallen.",
-  "faqText3": "Wir hoffen, dass Ihnen Ihr Plan gefällt und Sie ihn mit anderen teilen! 💚",
-  "recipeHead": "Unsere zufriedenen Kunden",
-  "recipeTitle1": "Maria, 52, Polen",
-  "recipeIngredients1": " Ich habe mehr Energie und das Blähgefühl ist verschwunden!",
-  "recipeInstructions1": "Hilft mir bei meiner täglichen Essensplanung. Es ist benutzerfreundlich und leicht zu lesen. Nichts Ausgefallenes und Direktes.",
-  "recipeTitle2": "Nermin, 48, Austria",
-  "recipeIngredients2": " So einfach zu befolgen, ich fühle mich großartig!",
-  "recipeInstructions2": "Das Programm ist meiner Meinung nach gut konzipiert und hat bei mir gut funktioniert. Ich habe in einer Woche 3 kg abgenommen. Auch das Lernen neuer Rezepte",
-  "recipeTitle3": "Anna, 61, Deutschland",
-  "recipeIngredients3": "Ich liebe die natürlichen Rezepte und Ergänzungstipps!",
-  "recipeInstructions3": "Ich gebe zu, ich war anfangs skeptisch, aber das ist mit Abstand die effektivste und günstigste Gesundheitsanleitung, die ich je gefunden habe. Danke.",
-  "cardOption":"— oder mit Karte bezahlen —"
+  "topTitle": "Sichere Kasse",
+  "paymentTitle": "Schalte deinen Leitfaden zur geistlichen Gabe frei",
+  "paymentSubtitle": "Einmalige Zahlung für sofortigen, lebenslangen Zugang zu deinem persönlichen Leitfaden.",
+  "price": "Nur heute: {{price}}",
+  "anchorNote": "Regulärer Preis {{anchor}}",
+  "loadingPayment": "Sichere Zahlung wird geladen…",
+  "payNow": "{{price}} zahlen & Leitfaden freischalten",
+  "processing": "Wird verarbeitet…",
+  "paymentNote": "7-Tage-Geld-zurück-Garantie · Sichere Zahlung · DSGVO-konform",
+  "chooseAmount": "Wähle, was dir dieser Leitfaden wert ist",
+  "chooseSubtitle": "Zahle, was sich richtig anfühlt — die meisten wählen €6.99.",
+  "customLabel": "Anderer Betrag (€)",
+  "minNote": "Mindestens {{min}}.",
+  "continueBtn": "Weiter",
+  "suggestedBadge": "Am beliebtesten",
+  "changeAmount": "Betrag ändern",
+  "youArePaying": "Du zahlst {{price}}"
 }

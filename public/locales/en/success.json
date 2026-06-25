@@ -1,43 +1,234 @@
 {
-  "title": "Success",
-  "renewalTitle": "Plan Renewal",
-  "pageTitle": "Your NaturalFix Personalized Plan",
-  "tagline": "Simple, food-first routines for steadier energy, calmer stress, and better digestion.",
-  "downloadBtn": "Download PDF",
-  "planEmailNote": "We also emailed a copy to you.",
+  "pageTitle": "Your Spiritual Gift, Revealed",
+  "tagline": "Based on your answers, here is the gift God has placed in you — and how to walk in it.",
+  "primaryHeading": "Your Primary Spiritual Gift",
+  "secondaryHeading": "Your Secondary Gift",
+  "scoreTitle": "Your Gift Profile",
+  "downloadBtn": "Download my guide (PDF)",
+  "planEmailNote": "We've also emailed this guide to you as a PDF — check your inbox (and spam, just in case).",
   "backHome": "Back to Home",
-  "generating": "Building your personalized plan...",
-  "warning": "This can take up to a minute. Please keep this tab open.",
-  "error": "We couldn't find your email. Please go back and try again.",
+  "generating": "Preparing your personal guide…",
+  "warning": "This will only take a moment. Please keep this tab open.",
+  "error": "We couldn't find your result. Please go back and try again.",
   "genericError": "Something went wrong",
-  "alreadyGenerated": "✅ You already generated your plan this month. Please come back in {{daysLeft}} day(s).",
-  "canGenerateIn": "⏳ You can generate a new plan in {{daysLeft}} day(s).",
-  "finalizingPayment": "We’re finalizing your payment. Please wait a few seconds and refresh this page.",
+  "finalizingPayment": "We're finalizing your payment. Please wait a few seconds and refresh this page.",
   "steps": [
-    "Analyzing your answers",
-    "Setting nutrition & routines",
-    "Adding stress & sleep support",
+    "Reading your answers",
+    "Weighing your gifts",
+    "Preparing your personal guide",
     "Final touches"
   ],
   "sections": {
-    "profile": "Profile Summary",
-    "nutrition": "Nutrition Targets",
-    "dailyTargets": "Daily Targets",
-    "emphasize": "Emphasize",
-    "limit": "Limit/Avoid",
-    "routine": "Daily Routine",
-    "morning": "Morning",
-    "daytime": "Daytime",
-    "evening": "Evening",
-    "supplements": "Supplements (Optional)",
-    "supplementsNote": "This section is educational; consult your healthcare provider before starting any supplement.",
-    "movement": "Movement Plan",
-    "weeklyStructure": "Weekly Structure",
-    "extras": "Simple Extras",
-    "stressSleep": "Stress & Sleep Support",
-    "stressTools": "Stress Tools",
-    "sleepHygiene": "Sleep Hygiene",
-    "microHabits": "7‑Day Micro‑Habits",
-    "checklist": "Weekly Checklist"
+    "scripture": "Your Anchor Verse",
+    "summary": "What This Means",
+    "strengths": "Your God-Given Strengths",
+    "growthEdges": "Growth Edges to Watch",
+    "howToUse": "How to Use Your Gift",
+    "sevenDayPlan": "Your 7-Day Step Plan",
+    "verses": "Scriptures to Meditate On",
+    "blessing": "A Word Over You",
+    "secondary": "Your gift is strengthened by a secondary calling"
+  },
+  "gifts": {
+    "shepherd": {
+      "name": "The Shepherd",
+      "subtitle": "You carry the heart of a caregiver — gentle, present, and deeply attuned to people in pain.",
+      "scripture": "“The Lord is my shepherd… He restores my soul.” — Psalm 23:1,3",
+      "summary": "You're wired to notice the person who's hurting and to stay close. While others move on, you sit with people in their hardest moments. This is the gift of shepherding and mercy — the quiet, faithful love that makes others feel safe, seen, and never alone. The people around you are quietly held together by hearts like yours, even when no one sees it.",
+      "strengths": [
+        "You make people feel safe enough to be honest.",
+        "You notice the overlooked and follow up when others forget.",
+        "You're patient with people in long, hard seasons.",
+        "Your compassion is steady, not just a passing feeling.",
+        "People heal in your presence."
+      ],
+      "growthEdges": [
+        "You can carry others' pain until you're empty — guard your own soul.",
+        "You may avoid hard truths to keep the peace; love sometimes confronts.",
+        "Learn to say no, or you'll be pulled in every direction at once."
+      ],
+      "howToUse": [
+        "Be the steady presence for someone walking through grief or a hard season.",
+        "Be the one who follows up after the crowd has gone home.",
+        "Protect a weekly rhythm of rest so your well stays full.",
+        "Pair with a Teacher or Leader so care turns into lasting growth.",
+        "Ask God each morning, 'Who do You want me to notice today?'"
+      ],
+      "sevenDayPlan": [
+        { "day": "Day 1", "focus": "Ask God to bring one hurting person to mind. Reach out today." },
+        { "day": "Day 2", "focus": "Write a short note of comfort to someone in a hard season." },
+        { "day": "Day 3", "focus": "Spend 15 minutes simply listening to someone — no advice." },
+        { "day": "Day 4", "focus": "Care for yourself: rest, pray, refill. You can't pour from empty." },
+        { "day": "Day 5", "focus": "Follow up with someone the rest of the world has forgotten." },
+        { "day": "Day 6", "focus": "Offer practical help to one person — a meal, a ride, your time." },
+        { "day": "Day 7", "focus": "Thank God for the heart He gave you, and pray for those you carry." }
+      ],
+      "verses": [
+        "“Carry each other's burdens, and in this way you will fulfill the law of Christ.” — Galatians 6:2",
+        "“Be kind and compassionate to one another.” — Ephesians 4:32",
+        "“He tends his flock like a shepherd.” — Isaiah 40:11"
+      ],
+      "callToAction": "Your tenderness is not weakness — it's the very heart of Christ. Walk in it boldly."
+    },
+    "teacher": {
+      "name": "The Teacher",
+      "subtitle": "You're built to understand truth deeply — and to make it clear enough that others finally 'get it.'",
+      "scripture": "“Do your best to present yourself to God as one approved… who correctly handles the word of truth.” — 2 Timothy 2:15",
+      "summary": "You love to dig until things make sense, and you can't rest until you can explain them simply. This is the gift of teaching and knowledge — turning confusion into clarity, and clarity into faith. You protect people from confusion and give them roots that storms can't shake.",
+      "strengths": [
+        "You make hard truths simple and memorable.",
+        "You love to study and rarely settle for shallow answers.",
+        "You spot error and gently correct it.",
+        "You give people a faith built on solid ground.",
+        "You bring order and depth to conversations."
+      ],
+      "growthEdges": [
+        "Knowledge can puff up — let love lead your truth.",
+        "Not everyone needs all the detail; read the room.",
+        "Don't let study replace simple obedience and prayer."
+      ],
+      "howToUse": [
+        "Start a simple study or honest conversation with a few people who want to grow.",
+        "Create simple explainers, notes, or devotionals others can use.",
+        "Walk one person through something you've come to understand about faith or life.",
+        "Pair with an Encourager so truth lands with warmth.",
+        "Always ask, 'How does this help someone actually live?'"
+      ],
+      "sevenDayPlan": [
+        { "day": "Day 1", "focus": "Study one passage deeply and write what it means in one sentence." },
+        { "day": "Day 2", "focus": "Explain that truth to someone in plain, everyday words." },
+        { "day": "Day 3", "focus": "Ask someone what they're confused about — and help them see clearly." },
+        { "day": "Day 4", "focus": "Pray that your knowledge would always serve love, never pride." },
+        { "day": "Day 5", "focus": "Offer to walk someone through something you understand well." },
+        { "day": "Day 6", "focus": "Turn something you've learned into a note someone else can keep." },
+        { "day": "Day 7", "focus": "Thank God for a mind that seeks Him, and rest in what you know." }
+      ],
+      "verses": [
+        "“The teaching of the wise is a fountain of life.” — Proverbs 13:14",
+        "“Let the message of Christ dwell among you richly as you teach.” — Colossians 3:16",
+        "“Knowledge puffs up while love builds up.” — 1 Corinthians 8:1"
+      ],
+      "callToAction": "You light the path for others. Teach with truth — and always with love."
+    },
+    "encourager": {
+      "name": "The Encourager",
+      "subtitle": "You see the gold in people they can't see in themselves — and you call it out.",
+      "scripture": "“Encourage one another and build each other up.” — 1 Thessalonians 5:11",
+      "summary": "You have a gift for breathing life back into discouraged hearts. Where others see a dead end, you see a comeback. This is the gift of exhortation and faith — the holy ability to stir up hope, courage, and movement in people who were ready to quit. Your words can change the course of someone's life.",
+      "strengths": [
+        "You find the right words when others stay silent.",
+        "You believe in people before they believe in themselves.",
+        "You turn setbacks into fuel and hope.",
+        "Your presence lifts the whole room.",
+        "You call out potential and watch it come alive."
+      ],
+      "growthEdges": [
+        "Make sure your encouragement is honest, not just nice.",
+        "Don't rush people past pain — sometimes hope means sitting in it first.",
+        "Guard your own heart; encouragers often pour out and forget to refill."
+      ],
+      "howToUse": [
+        "Mentor someone who's discouraged or just starting out.",
+        "Send one specific, faith-filled message to someone each day.",
+        "Speak up in groups — your hope shifts the atmosphere.",
+        "Pair with a Shepherd so encouragement is grounded in real care.",
+        "Keep a list of people God puts on your heart to build up."
+      ],
+      "sevenDayPlan": [
+        { "day": "Day 1", "focus": "Tell one person exactly what you see God doing in them." },
+        { "day": "Day 2", "focus": "Reach out to someone who's about to give up." },
+        { "day": "Day 3", "focus": "Speak hope in a room where everyone else is discouraged." },
+        { "day": "Day 4", "focus": "Let someone encourage you, too — receive it." },
+        { "day": "Day 5", "focus": "Check in on someone who's earlier in their journey than you." },
+        { "day": "Day 6", "focus": "Write down three people God wants you to build up this month." },
+        { "day": "Day 7", "focus": "Thank God for your gift of hope, and ask Him to keep it honest." }
+      ],
+      "verses": [
+        "“So encourage each other and build each other up.” — 1 Thessalonians 5:11",
+        "“A word fitly spoken is like apples of gold in settings of silver.” — Proverbs 25:11",
+        "“Let us consider how we may spur one another on toward love and good deeds.” — Hebrews 10:24"
+      ],
+      "callToAction": "Your words carry weight. Use them to lift, to build, and to call out the gold in others."
+    },
+    "servantLeader": {
+      "name": "The Servant-Leader",
+      "subtitle": "You get things done — organizing people and resources to move God's work forward.",
+      "scripture": "“Whoever wants to be great among you must be your servant.” — Matthew 20:26",
+      "summary": "You see what needs doing and you make it happen. You can organize chaos, mobilize people, and give generously of your time and resources — not for the spotlight, but to serve. This blends leadership, administration, and a servant's heart. Good causes don't just need vision; they need someone who turns vision into action. That's you.",
+      "strengths": [
+        "You turn ideas into plans and plans into action.",
+        "You see what's needed and step up without being asked.",
+        "People follow you because you serve first.",
+        "You're generous with time, energy, and resources.",
+        "You bring order, momentum, and follow-through."
+      ],
+      "growthEdges": [
+        "Lead like Jesus — serve, don't dominate.",
+        "Don't measure your worth by what you accomplish.",
+        "Make space to rest and to let others carry the load."
+      ],
+      "howToUse": [
+        "Take ownership of a project or cause that needs structure.",
+        "Organize a team, an event, or a giving effort.",
+        "Mentor others by handing off responsibility, not hoarding it.",
+        "Pair with an Intercessor so action stays rooted in prayer.",
+        "Lead from the back — empower people and celebrate their wins."
+      ],
+      "sevenDayPlan": [
+        { "day": "Day 1", "focus": "Name one need around you that you could help organize, and offer." },
+        { "day": "Day 2", "focus": "Do one quiet act of service no one will see." },
+        { "day": "Day 3", "focus": "Hand a responsibility to someone else and cheer them on." },
+        { "day": "Day 4", "focus": "Pray before you plan — invite God into your to-do list." },
+        { "day": "Day 5", "focus": "Give generously of your time or resources to one person." },
+        { "day": "Day 6", "focus": "Build something small that will keep serving after you." },
+        { "day": "Day 7", "focus": "Rest. Thank God that your worth isn't your output." }
+      ],
+      "verses": [
+        "“Each of you should use whatever gift you have received to serve others.” — 1 Peter 4:10",
+        "“Whatever you do, work at it with all your heart, as working for the Lord.” — Colossians 3:23",
+        "“The greatest among you will be your servant.” — Matthew 23:11"
+      ],
+      "callToAction": "You move God's work forward. Lead by serving, and build what lasts."
+    },
+    "intercessor": {
+      "name": "The Intercessor",
+      "subtitle": "You're spiritually sensitive and drawn to prayer — you sense what others miss and stand in the gap.",
+      "scripture": "“The prayer of a righteous person is powerful and effective.” — James 5:16",
+      "summary": "You feel the unseen. You sense when something is 'off,' and your instinct is to pray. This is the gift of intercession, discernment, and faith — the hidden work that quietly holds everything else up. The world rarely sees this work, but heaven does. Your prayers move things no human effort can.",
+      "strengths": [
+        "You sense spiritual realities others overlook.",
+        "Prayer comes naturally — it's where you feel most alive.",
+        "You discern truth from error, peace from unease.",
+        "You carry people and situations faithfully to God.",
+        "You have deep faith that God hears and acts."
+      ],
+      "growthEdges": [
+        "Don't carry every burden alone — share what God shows you wisely.",
+        "Test your impressions against Scripture and trusted counsel.",
+        "Let your prayer life lead to action, not just feeling."
+      ],
+      "howToUse": [
+        "Join or form a small prayer circle — even just you and one friend.",
+        "Keep a prayer list and a record of answered prayers.",
+        "Offer to pray with people in the moment, not just later.",
+        "Pair with a Servant-Leader so prayer fuels real action.",
+        "Set aside regular, unhurried time to simply listen to God."
+      ],
+      "sevenDayPlan": [
+        { "day": "Day 1", "focus": "Ask God who or what He wants you to pray for, and begin." },
+        { "day": "Day 2", "focus": "Pray with someone out loud, in the moment they share a need." },
+        { "day": "Day 3", "focus": "Sit in silence for 10 minutes and simply listen." },
+        { "day": "Day 4", "focus": "Write down an impression you sense — then test it against Scripture." },
+        { "day": "Day 5", "focus": "Pray for the people who lead and the causes you care about." },
+        { "day": "Day 6", "focus": "Record one answered prayer and thank God for it." },
+        { "day": "Day 7", "focus": "Rest in His presence. Let Him refill what you've poured out." }
+      ],
+      "verses": [
+        "“Pray continually.” — 1 Thessalonians 5:17",
+        "“The Spirit helps us in our weakness… interceding for us through wordless groans.” — Romans 8:26",
+        "“Call to me and I will answer you and tell you great and unsearchable things.” — Jeremiah 33:3"
+      ],
+      "callToAction": "Your prayers are never wasted. Keep standing in the gap — heaven is listening."
+    }
   }
 }

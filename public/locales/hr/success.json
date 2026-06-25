@@ -1,43 +1,234 @@
 {
-  "title": "Uspjeh",
-  "renewalTitle": "Obnova plana",
-  "pageTitle": "Vaš personalizirani NaturalFix plan",
-  "tagline": "Jednostavne rutine temeljene na hrani za stabilniju energiju, smireniji stres i bolju probavu.",
-  "downloadBtn": "Preuzmi PDF",
-  "planEmailNote": "Također smo poslali kopiju na vašu e-mail adresu.",
-  "backHome": "Povratak na početnu stranicu",
-  "generating": "Izrada vašeg personaliziranog plana...",
-  "warning": "Ovo može potrajati do minute. Molimo, držite ovu karticu otvorenom.",
-  "error": "Nismo mogli pronaći vašu e-mail adresu. Molimo, vratite se i pokušajte ponovno.",
+  "pageTitle": "Tvoj duhovni dar, otkriven",
+  "tagline": "Na temelju tvojih odgovora, evo dara koji je Bog stavio u tebe — i kako u njemu hodati.",
+  "primaryHeading": "Tvoj primarni duhovni dar",
+  "secondaryHeading": "Tvoj sekundarni dar",
+  "scoreTitle": "Tvoj profil darova",
+  "downloadBtn": "Preuzmi moj vodič (PDF)",
+  "planEmailNote": "Ovaj smo ti vodič poslali i na email kao PDF — provjeri sandučić (i neželjenu poštu, za svaki slučaj).",
+  "backHome": "Natrag na početnu",
+  "generating": "Pripremamo tvoj osobni vodič…",
+  "warning": "Ovo će potrajati samo trenutak. Molimo ne zatvaraj ovu karticu.",
+  "error": "Nismo mogli pronaći tvoj rezultat. Molimo vrati se i pokušaj ponovno.",
   "genericError": "Nešto je pošlo po zlu",
-  "alreadyGenerated": "✅ Već ste generirali svoj plan ovog mjeseca. Vratite se za {{daysLeft}} dan(a).",
-  "canGenerateIn": "⏳ Novi plan možete generirati za {{daysLeft}} dan(a).",
-  "finalizingPayment": "Završavamo vašu uplatu. Pričekajte nekoliko sekundi.",
+  "finalizingPayment": "Dovršavamo tvoje plaćanje. Pričekaj nekoliko sekundi i osvježi stranicu.",
   "steps": [
-    "Analiza vaših odgovora",
-    "Postavljanje ciljeva prehrane i rutina",
-    "Dodavanje podrške za stres i san",
+    "Čitamo tvoje odgovore",
+    "Vagamo tvoje darove",
+    "Pripremamo tvoj osobni vodič",
     "Završni dodiri"
   ],
   "sections": {
-    "profile": "Sažetak profila",
-    "nutrition": "Ciljevi prehrane",
-    "dailyTargets": "Dnevni ciljevi",
-    "emphasize": "Preporučena hrana",
-    "limit": "Ograniči/Izbjegavaj",
-    "routine": "Dnevna rutina",
-    "morning": "Jutro",
-    "daytime": "Tijekom dana",
-    "evening": "Večer",
-    "supplements": "Dodaci prehrani (opcionalno)",
-    "supplementsNote": "Ovaj odjeljak je edukativnog karaktera; posavjetujte se s liječnikom prije uzimanja bilo kakvih dodataka prehrani.",
-    "movement": "Plan tjelesne aktivnosti",
-    "weeklyStructure": "Tjedna struktura",
-    "extras": "Jednostavni dodaci",
-    "stressSleep": "Podrška za stres i san",
-    "stressTools": "Alati za upravljanje stresom",
-    "sleepHygiene": "Higijena sna",
-    "microHabits": "7-dnevne mikro-navike",
-    "checklist": "Tjedna kontrolna lista"
+    "scripture": "Tvoj sidreni redak",
+    "summary": "Što ovo znači",
+    "strengths": "Tvoje bogomdane snage",
+    "growthEdges": "Područja rasta na koja treba paziti",
+    "howToUse": "Kako koristiti svoj dar",
+    "sevenDayPlan": "Tvoj 7-dnevni plan koraka",
+    "verses": "Reci za razmatranje",
+    "blessing": "Riječ nad tobom",
+    "secondary": "Tvoj dar jača sekundarni poziv"
+  },
+  "gifts": {
+    "shepherd": {
+      "name": "Pastir",
+      "subtitle": "Nosiš srce njegovatelja — nježan, prisutan i duboko osjetljiv za ljude u boli.",
+      "scripture": "„Gospodin je pastir moj… on krijepi dušu moju.” — Psalam 23,1.3",
+      "summary": "Stvoren si da primijetiš onoga tko pati i da ostaneš blizu. Dok drugi nastavljaju dalje, ti sjediš s ljudima u njihovim najtežim trenucima. To je dar pastirstva i milosrđa — tiha, vjerna ljubav koja čini da se drugi osjećaju sigurnima, viđenima i nikad sami. Ljudi oko tebe tiho su oslonjeni na srca poput tvoga, čak i kad to nitko ne vidi.",
+      "strengths": [
+        "Činiš da se ljudi osjećaju dovoljno sigurnima da budu iskreni.",
+        "Primjećuješ zanemarene i provjeravaš ih kad ih drugi zaborave.",
+        "Strpljiv si s ljudima u dugim, teškim razdobljima.",
+        "Tvoje je suosjećanje postojano, a ne tek prolazni osjećaj.",
+        "Ljudi ozdravljaju u tvojoj prisutnosti."
+      ],
+      "growthEdges": [
+        "Možeš nositi tuđu bol dok se ne isprazniš — čuvaj vlastitu dušu.",
+        "Možda izbjegavaš teške istine da sačuvaš mir; ljubav ponekad mora suočiti.",
+        "Nauči reći ne, inače će te vući na sve strane odjednom."
+      ],
+      "howToUse": [
+        "Budi postojana prisutnost nekome tko prolazi kroz tugu ili teško razdoblje.",
+        "Budi onaj tko se javi nakon što mnoštvo ode kući.",
+        "Čuvaj tjedni ritam odmora da ti izvor ostane pun.",
+        "Udruži se s Učiteljem ili Voditeljem da briga preraste u trajni rast.",
+        "Pitaj Boga svako jutro: „Koga želiš da danas primijetim?”"
+      ],
+      "sevenDayPlan": [
+        { "day": "Dan 1", "focus": "Zamoli Boga da ti na um dovede jednu osobu u boli. Javi joj se danas." },
+        { "day": "Dan 2", "focus": "Napiši kratku poruku utjehe nekome u teškom razdoblju." },
+        { "day": "Dan 3", "focus": "Provedi 15 minuta samo slušajući nekoga — bez savjeta." },
+        { "day": "Dan 4", "focus": "Pobrini se za sebe: odmori se, moli, napuni se. Ne možeš izlijevati iz praznoga." },
+        { "day": "Dan 5", "focus": "Javi se nekome koga je ostatak svijeta zaboravio." },
+        { "day": "Dan 6", "focus": "Ponudi praktičnu pomoć jednoj osobi — obrok, prijevoz, svoje vrijeme." },
+        { "day": "Dan 7", "focus": "Zahvali Bogu na srcu koje ti je dao i moli za one koje nosiš." }
+      ],
+      "verses": [
+        "„Nosite jedni bremena drugih i tako ćete ispuniti Kristov zakon.” — Galaćanima 6,2",
+        "„Budite jedni prema drugima dobrostivi i milosrdni.” — Efežanima 4,32",
+        "„Poput pastira pase stado svoje.” — Izaija 40,11"
+      ],
+      "callToAction": "Tvoja nježnost nije slabost — to je samo srce Kristovo. Hodaj u njoj hrabro."
+    },
+    "teacher": {
+      "name": "Učitelj",
+      "subtitle": "Stvoren si da duboko razumiješ istinu — i da je objasniš dovoljno jasno da je drugi konačno „shvate”.",
+      "scripture": "„Daj sve od sebe da se pokažeš pred Bogom prokušanim… koji ispravno upravlja riječju istine.” — 2. Timoteju 2,15",
+      "summary": "Voliš kopati dok stvari ne dobiju smisao i ne možeš mirovati dok ih ne objasniš jednostavno. To je dar poučavanja i znanja — pretvaranje zbunjenosti u jasnoću, a jasnoće u vjeru. Štitiš ljude od zbunjenosti i daješ im korijenje koje oluje ne mogu uzdrmati.",
+      "strengths": [
+        "Teške istine činiš jednostavnima i pamtljivima.",
+        "Voliš proučavati i rijetko se zadovoljavaš plitkim odgovorima.",
+        "Uočavaš zabludu i nježno je ispravljaš.",
+        "Daješ ljudima vjeru izgrađenu na čvrstom temelju.",
+        "Unosiš red i dubinu u razgovore."
+      ],
+      "growthEdges": [
+        "Znanje može naduti — neka ljubav vodi tvoju istinu.",
+        "Ne treba svima sav detalj; osjeti situaciju.",
+        "Ne dopusti da proučavanje zamijeni jednostavnu poslušnost i molitvu."
+      ],
+      "howToUse": [
+        "Pokreni jednostavno proučavanje ili iskren razgovor s nekoliko ljudi koji žele rasti.",
+        "Stvaraj jednostavna pojašnjenja, bilješke ili razmišljanja koja drugi mogu koristiti.",
+        "Provedi jednu osobu kroz nešto što si i sam shvatio o vjeri ili životu.",
+        "Udruži se s Ohrabriteljem da istina dopre s toplinom.",
+        "Uvijek pitaj: „Kako ovo pomaže nekome da stvarno živi?”"
+      ],
+      "sevenDayPlan": [
+        { "day": "Dan 1", "focus": "Prouči jedan odlomak duboko i napiši što znači u jednoj rečenici." },
+        { "day": "Dan 2", "focus": "Objasni tu istinu nekome jednostavnim, svakodnevnim riječima." },
+        { "day": "Dan 3", "focus": "Pitaj nekoga što ga zbunjuje — i pomozi mu da jasno vidi." },
+        { "day": "Dan 4", "focus": "Moli da tvoje znanje uvijek služi ljubavi, nikad ponosu." },
+        { "day": "Dan 5", "focus": "Ponudi da nekoga provedeš kroz nešto što dobro razumiješ." },
+        { "day": "Dan 6", "focus": "Pretvori nešto što si naučio u bilješku koju netko drugi može sačuvati." },
+        { "day": "Dan 7", "focus": "Zahvali Bogu na umu koji Ga traži i počivaj u onome što znaš." }
+      ],
+      "verses": [
+        "„Pouka je mudraca izvor života.” — Mudre izreke 13,14",
+        "„Riječ Kristova neka u punini prebiva u vama dok poučavate.” — Kološanima 3,16",
+        "„Znanje naduhne, a ljubav izgrađuje.” — 1. Korinćanima 8,1"
+      ],
+      "callToAction": "Ti osvjetljavaš put drugima. Poučavaj istinom — i uvijek s ljubavlju."
+    },
+    "encourager": {
+      "name": "Ohrabritelj",
+      "subtitle": "Vidiš zlato u ljudima koje oni sami ne vide — i prozivaš ga.",
+      "scripture": "„Ohrabrujte jedni druge i izgrađujte jedan drugoga.” — 1. Solunjanima 5,11",
+      "summary": "Imaš dar da udahneš život u obeshrabrena srca. Gdje drugi vide slijepu ulicu, ti vidiš povratak. To je dar bodrenja i vjere — sveta sposobnost da potakneš nadu, hrabrost i pokret u ljudima koji su bili spremni odustati. Tvoje riječi mogu promijeniti smjer nečijeg života.",
+      "strengths": [
+        "Nalaziš prave riječi kad drugi šute.",
+        "Vjeruješ u ljude prije nego što oni vjeruju u sebe.",
+        "Pretvaraš neuspjehe u gorivo i nadu.",
+        "Tvoja prisutnost podiže cijelu prostoriju.",
+        "Prozivaš potencijal i gledaš kako oživljava."
+      ],
+      "growthEdges": [
+        "Pobrini se da tvoje ohrabrenje bude iskreno, a ne tek ljubazno.",
+        "Ne požuruj ljude kroz bol — ponekad nada znači prvo sjediti u njoj.",
+        "Čuvaj vlastito srce; ohrabritelji se često izlijevaju i zaborave napuniti."
+      ],
+      "howToUse": [
+        "Mentoriraj nekoga tko je obeshrabren ili tek počinje.",
+        "Pošalji svaki dan jednu konkretnu poruku punu vjere.",
+        "Progovori u grupama — tvoja nada mijenja ozračje.",
+        "Udruži se s Pastirom da ohrabrenje bude utemeljeno u stvarnoj brizi.",
+        "Vodi popis ljudi koje ti Bog stavlja na srce da ih izgrađuješ."
+      ],
+      "sevenDayPlan": [
+        { "day": "Dan 1", "focus": "Reci jednoj osobi točno što vidiš da Bog čini u njoj." },
+        { "day": "Dan 2", "focus": "Javi se nekome tko je na rubu odustajanja." },
+        { "day": "Dan 3", "focus": "Progovori nadu u prostoriji gdje su svi obeshrabreni." },
+        { "day": "Dan 4", "focus": "Pusti da i tebe netko ohrabri — primi to." },
+        { "day": "Dan 5", "focus": "Provjeri nekoga tko je na ranijem dijelu svog puta od tebe." },
+        { "day": "Dan 6", "focus": "Zapiši tri osobe koje Bog želi da izgrađuješ ovaj mjesec." },
+        { "day": "Dan 7", "focus": "Zahvali Bogu na svom daru nade i zamoli Ga da ostane iskren." }
+      ],
+      "verses": [
+        "„Zato ohrabrujte jedni druge i izgrađujte jedan drugoga.” — 1. Solunjanima 5,11",
+        "„Riječ izrečena u pravi čas zlatne su jabuke u srebrnim posudama.” — Mudre izreke 25,11",
+        "„Pazimo jedni na druge da se potičemo na ljubav i dobra djela.” — Hebrejima 10,24"
+      ],
+      "callToAction": "Tvoje riječi imaju težinu. Koristi ih da podižeš, gradiš i prozivaš zlato u drugima."
+    },
+    "servantLeader": {
+      "name": "Sluga-vođa",
+      "subtitle": "Stvari dovodiš do kraja — organiziraš ljude i sredstva da Božje djelo ide naprijed.",
+      "scripture": "„Tko hoće da bude velik među vama, neka vam bude poslužitelj.” — Matej 20,26",
+      "summary": "Vidiš što treba učiniti i učiniš da se dogodi. Možeš organizirati kaos, pokrenuti ljude i velikodušno dati svoje vrijeme i sredstva — ne radi reflektora, nego da služiš. To spaja vodstvo, upravljanje i slugino srce. Dobrim ciljevima ne treba samo vizija; treba im netko tko viziju pretvara u djelo. To si ti.",
+      "strengths": [
+        "Ideje pretvaraš u planove, a planove u djela.",
+        "Vidiš što je potrebno i istupiš bez da te se pita.",
+        "Ljudi te slijede jer prvo služiš.",
+        "Velikodušan si s vremenom, energijom i sredstvima.",
+        "Donosiš red, zamah i dovršenje."
+      ],
+      "growthEdges": [
+        "Vodi kao Isus — služi, ne dominiraj.",
+        "Ne mjeri svoju vrijednost onime što postigneš.",
+        "Ostavi prostora za odmor i da drugi nose teret."
+      ],
+      "howToUse": [
+        "Preuzmi odgovornost za projekt ili cilj kojem treba struktura.",
+        "Organiziraj tim, događaj ili akciju darivanja.",
+        "Mentoriraj druge predajući odgovornost, a ne gomilajući je.",
+        "Udruži se s Posrednikom da djelo ostane ukorijenjeno u molitvi.",
+        "Vodi iz pozadine — osnaži ljude i slavi njihove pobjede."
+      ],
+      "sevenDayPlan": [
+        { "day": "Dan 1", "focus": "Imenuj jednu potrebu oko sebe koju bi mogao pomoći organizirati i ponudi se." },
+        { "day": "Dan 2", "focus": "Učini jedno tiho djelo služenja koje nitko neće vidjeti." },
+        { "day": "Dan 3", "focus": "Predaj odgovornost nekome drugom i bodri ga." },
+        { "day": "Dan 4", "focus": "Moli prije nego što planiraš — pozovi Boga u svoj popis obaveza." },
+        { "day": "Dan 5", "focus": "Velikodušno daruj svoje vrijeme ili sredstva jednoj osobi." },
+        { "day": "Dan 6", "focus": "Izgradi nešto malo što će nastaviti služiti i nakon tebe." },
+        { "day": "Dan 7", "focus": "Odmori se. Zahvali Bogu što tvoja vrijednost nije tvoj učinak." }
+      ],
+      "verses": [
+        "„Neka svatko, prema daru koji je primio, služi drugima.” — 1. Petrova 4,10",
+        "„Što god činite, činite od srca, kao Gospodinu.” — Kološanima 3,23",
+        "„Najveći među vama neka vam bude poslužitelj.” — Matej 23,11"
+      ],
+      "callToAction": "Ti pokrećeš Božje djelo naprijed. Vodi služeći i gradi ono što traje."
+    },
+    "intercessor": {
+      "name": "Posrednik",
+      "subtitle": "Duhovno si osjetljiv i privučen molitvi — osjećaš ono što drugi propuste i staješ u procjep.",
+      "scripture": "„Mnogo može usrdna molitva pravednika.” — Jakovljeva 5,16",
+      "summary": "Osjećaš nevidljivo. Osjetiš kad nešto „nije u redu” i tvoj je nagon moliti. To je dar posredovanja, razlučivanja i vjere — skriveni rad koji tiho drži sve drugo uspravnim. Svijet to rijetko vidi, ali nebo vidi. Tvoje molitve pokreću ono što nikakav ljudski napor ne može.",
+      "strengths": [
+        "Osjećaš duhovne stvarnosti koje drugi previde.",
+        "Molitva ti dolazi prirodno — ondje se osjećaš najživljim.",
+        "Razlučuješ istinu od zablude, mir od nemira.",
+        "Vjerno nosiš ljude i situacije pred Boga.",
+        "Imaš duboku vjeru da Bog čuje i djeluje."
+      ],
+      "growthEdges": [
+        "Ne nosi svaki teret sam — mudro dijeli ono što ti Bog pokaže.",
+        "Provjeravaj svoje dojmove uz Pismo i pouzdane savjetnike.",
+        "Neka tvoj molitveni život vodi u djelovanje, a ne tek u osjećaj."
+      ],
+      "howToUse": [
+        "Pridruži se ili oblikuj mali molitveni krug — makar samo ti i jedan prijatelj.",
+        "Vodi popis molitvi i bilježi uslišane molitve.",
+        "Ponudi da moliš s ljudima u trenutku, a ne tek poslije.",
+        "Udruži se sa Slugom-vođom da molitva potakne stvarno djelovanje.",
+        "Odvoji redovito, nepožurno vrijeme da samo slušaš Boga."
+      ],
+      "sevenDayPlan": [
+        { "day": "Dan 1", "focus": "Pitaj Boga za koga ili što želi da moliš i počni." },
+        { "day": "Dan 2", "focus": "Moli s nekim naglas, u trenutku kad podijeli potrebu." },
+        { "day": "Dan 3", "focus": "Sjedni u tišini 10 minuta i samo slušaj." },
+        { "day": "Dan 4", "focus": "Zapiši dojam koji osjećaš — pa ga provjeri uz Pismo." },
+        { "day": "Dan 5", "focus": "Moli za one koji vode i za ciljeve do kojih ti je stalo." },
+        { "day": "Dan 6", "focus": "Zabilježi jednu uslišanu molitvu i zahvali Bogu na njoj." },
+        { "day": "Dan 7", "focus": "Počivaj u Njegovoj prisutnosti. Neka napuni ono što si izlio." }
+      ],
+      "verses": [
+        "„Molite bez prestanka.” — 1. Solunjanima 5,17",
+        "„Duh nam pomaže u našoj slabosti… zauzima se za nas neizrecivim uzdasima.” — Rimljanima 8,26",
+        "„Zazovi me i odazvat ću ti se i objavit ću ti velike i nedokučive stvari.” — Jeremija 33,3"
+      ],
+      "callToAction": "Tvoje molitve nikad nisu uzaludne. Nastavi stajati u procjepu — nebo sluša."
+    }
   }
 }

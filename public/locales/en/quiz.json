@@ -1,75 +1,197 @@
 {
-    "questions": [
-      {
-        "question": "What is your main health goal?",
-        "options": ["Boost energy and focus", "Strengthen immunity and digestion", "Lose excess weight naturally", "Reduce stress-related fatigue"]
-      },
-      {
-        "question": "How many meals do you eat per day?",
-        "options": ["1 meal per day", "2 meals per day", "3 meal per day", "More then 3 meals per day"]
-      },
-      {
-
-        "question": "How would you describe your current lifestyle?",
-        "options": ["Active", "Balanced", "Stressed", "Lazy"]
-      },
-      {
-        "question": "Choose the meat you eat often",
-        "options": ["Chicken", "Pork", "Beef", "Bacon", "Salmon", "Tuna", "Lamb", "None"]
-      },
-      {
-        "question": "Choose the vegetables you eat often",
-        "options": ["Broccoli", "Spinach", "Lettuce", "Cauliflower", "Cabbage", "Zucchini", "Asparagus", "Eggplant", "None"]
-      },
-      {
-        "question": "When was the last time you were satisfied with your body weight?",
-        "options": ["Less than a year ago", "1 - 3 years ago", "More than 3 years ago", "Never"]
-      },
-      {
-        "question": "How would you describe your current energy levels?",
-        "options": ["I feel tired most of the time", "I get energy crashes in the afternoon", "My energy is okay, but could be better"]
-      },
-      {
-        "question": "Do you experience stress or mood changes?",
-        "options": ["High stress or anxiety", "Mood swings or irritability", "Low mood or fatigue", "None, I feel balanced"]
-      },
-      {
-        "question": "Do you have any allergies?",
-        "options": ["Nuts", "Dairy", "Soy", "None"]
-      },
-      {
-        "question": "How do you usually feel after eating?",
-        "options": ["Bloated after carbs", "Sleepy or low energy", "Satisfied and clear-headed", "I don’t pay much attention"]
-      }
-    ],
-    "topTitle": "Quiz - Traditional health",
-    "selectYourPreference": "Select your preference",
-    "next": "Next",
-    "back": "Back",
-    "trustBlock1": {
-      "title": "What is NaturalFix?",
-      "body1": "NaturalFix is your personal guide to restoring balance, energy, and vitality through proven natural strategies. We focus on supporting women and men with easy-to-follow plans built around healing foods, natural supplements, and holistic routines.",
-      "body2": "Our personalized wellness plans are based on your lifestyle, mood, and health goals — combining nature-backed nutrition, daily habits, and hormone-friendly tips to help you feel your best without extreme diets or medications.",
-      "benefitsTitle": "What You’ll Gain with NaturalFix:",
-      "benefit_1": "More consistent energy and focus throughout the day",
-      "benefit_2": "Improved digestion and reduced bloating using food-based solutions",
-      "benefit_3": "Better mood balance and reduced stress-related fatigue",
-      "benefit_4": "Gentle weight loss through supportive lifestyle changes",
-      "benefit_5": "Natural support for hormonal health",
-      "linkText": "Click here to explore the research behind NaturalFix methods"
+  "topTitle": "Spiritual Gifts Test",
+  "selectYourPreference": "Choose the answer that feels most like you",
+  "scaleHint": "How true is this of you?",
+  "next": "Next",
+  "back": "Back",
+  "scaleOptions": ["That's me", "Often true", "Sometimes", "Rarely"],
+  "questions": [
+    {
+      "question": "When someone you love is going through a painful time, what do you do first?",
+      "options": [
+        "Drop everything and just be with them",
+        "Pray for them, even if quietly",
+        "Remind them it will get better and lift their spirits",
+        "Sort out something practical to ease their load"
+      ]
     },
-    "preEmailWarmup": {
-      "title": "You are going to do great!",
-      "subtitle": "Our book have already helped more then 8000 people to feel and live better! Let’s achieve your dream body as well!"
+    {
+      "question": "What stirs something deep inside you?",
+      "options": [
+        "Finally understanding why life works the way it does",
+        "Seeing someone find the courage to keep going",
+        "Being there for someone who's hurting",
+        "A quiet moment that feels bigger than yourself"
+      ]
     },
-    "beforeFinalPush": {
-      "title": "You're already much closer to your balance and vitality!",
-      "bodyText1": "Hormonal balance is crucial for overall health and well-being. It influences various bodily functions and affects physical, emotional, and cognitive state.",
-      "symptomsTitle": "Symptoms of Hormone Imbalances:",
-      "symptom_1": "Weight gain",
-      "symptom_2": "Night sweats, hot flashes, or excessive sweating",
-      "symptom_3": "Anxiety or intense stress",
-      "symptom_4": "Depression",
-      "symptom_5": "Reduced sex drive"
-      }
+    {
+      "question": "I often sense things about people or situations before there's any proof.",
+      "options": ["That's me", "Often true", "Sometimes", "Rarely"]
+    },
+    {
+      "question": "People who really know you would say you're the one who…",
+      "options": [
+        "Always knows what to say to lift someone up",
+        "Explains things until they finally make sense",
+        "Quietly gets things done without being asked",
+        "Notices the person everyone else overlooks"
+      ]
+    },
+    {
+      "question": "If you gave your time to a cause you believed in, you'd naturally…",
+      "options": [
+        "Take charge and make it actually happen",
+        "Help people learn and understand it",
+        "Care for the people it's meant to help",
+        "Hold it up in prayer"
+      ]
+    },
+    {
+      "question": "I love digging into the big questions about life, faith and meaning — and helping others understand them.",
+      "options": ["That's me", "Often true", "Sometimes", "Rarely"]
+    },
+    {
+      "question": "When you hear that someone is suffering, you feel pulled to…",
+      "options": [
+        "Be near them so they're not alone",
+        "Pray for them from the heart",
+        "Rally people and resources to help",
+        "Speak hope and remind them they're not abandoned"
+      ]
+    },
+    {
+      "question": "Your ideal quiet hour to reconnect with God looks like…",
+      "options": [
+        "Praying and listening in the stillness",
+        "Reading something that opens your mind",
+        "Writing down what you're grateful and hopeful for",
+        "Doing one good thing for someone"
+      ]
+    },
+    {
+      "question": "People come to me feeling low and tend to leave lighter and more hopeful.",
+      "options": ["That's me", "Often true", "Sometimes", "Rarely"]
+    },
+    {
+      "question": "In any group, you're usually the one who…",
+      "options": [
+        "Keeps everyone organized and moving",
+        "Makes sure no one feels left out",
+        "Asks the question no one else thought to ask",
+        "Senses what's really going on under the surface"
+      ]
+    },
+    {
+      "question": "Which words would mean the most to hear?",
+      "options": [
+        "“You helped me finally make sense of it all.”",
+        "“You believed in me when I couldn't.”",
+        "“You were there when I had no one.”",
+        "“Your prayers carried me through.”"
+      ]
+    },
+    {
+      "question": "I feel a deep, protective pull toward people who are struggling.",
+      "options": ["That's me", "Often true", "Sometimes", "Rarely"]
+    },
+    {
+      "question": "When something goes wrong around you, your first move is to…",
+      "options": [
+        "Make a plan and get people moving",
+        "Pray for wisdom and a way through",
+        "Step back, understand it, and explain it",
+        "Check on whoever's hurting most"
+      ]
+    },
+    {
+      "question": "What lights you up the most?",
+      "options": [
+        "Watching someone believe in themselves again",
+        "Building something that lasts and works",
+        "A moment when a prayer is clearly answered",
+        "The instant something finally “clicks” for someone"
+      ]
+    },
+    {
+      "question": "I love bringing people and resources together to make good things happen.",
+      "options": ["That's me", "Often true", "Sometimes", "Rarely"]
+    },
+    {
+      "question": "If you set out to help others, the role that fits you most naturally is…",
+      "options": [
+        "Helping people understand and grow",
+        "Caring for someone going through pain",
+        "Praying for and quietly holding people up",
+        "Mentoring and cheering people on"
+      ]
+    },
+    {
+      "question": "When you face a big decision, you most trust…",
+      "options": [
+        "Careful thought and what you know is true",
+        "A deep inner sense of where you're being led",
+        "What's best for the people it affects",
+        "What will actually get it done"
+      ]
+    },
+    {
+      "question": "People most often come to you to…",
+      "options": [
+        "Ask you to pray for them",
+        "Help them make sense of something",
+        "Be encouraged through a hard stretch",
+        "Get real, practical help"
+      ]
+    },
+    {
+      "question": "What breaks your heart the most?",
+      "options": [
+        "Someone suffering completely alone",
+        "Someone about to give up on themselves",
+        "People with no one praying for them",
+        "Something good falling apart because no one led"
+      ]
+    },
+    {
+      "question": "The mark you'd most want to leave on the world:",
+      "options": [
+        "People who understand truth and live wiser",
+        "People who felt truly loved and cared for",
+        "People who never gave up because you believed in them",
+        "Something good that outlives you"
+      ]
+    }
+  ],
+  "info": {
+    "trust": {
+      "title": "There are no wrong answers here",
+      "body1": "This isn't a test you can fail — it's a mirror. Answer honestly, the way you really are, and you'll uncover the spiritual gift that has quietly shaped your whole life.",
+      "body2": "Over 40,000 people have used this to finally put words to who they really are.",
+      "verseTitle": "Why this matters:",
+      "verse": "“We have different gifts, according to the grace given to each of us.” — Romans 12:6",
+      "points": [
+        "Discover the spiritual gift that's been shaping your life all along",
+        "Understand why you feel and react the way you do",
+        "Stop comparing yourself to everyone else",
+        "Finally put words to who you really are"
+      ]
+    },
+    "encourage": {
+      "title": "You're doing beautifully",
+      "subtitle": "Most people go their whole life without ever asking how they're truly wired. You're already more than halfway to your answer — keep going.",
+      "verse": "“Each of you should use whatever gift you have received to serve others.” — 1 Peter 4:10"
+    },
+    "finalPush": {
+      "title": "Your result is almost ready",
+      "bodyText1": "Just a few more honest answers and your spiritual gift will be revealed — along with what it means for your life and exactly how to step into it.",
+      "listTitle": "In a moment you'll discover:",
+      "points": [
+        "Your primary spiritual gift, finally named",
+        "The strengths you were born with",
+        "The blind spots holding you back",
+        "A simple 7-day plan to start living it",
+        "The words written for your specific calling"
+      ]
+    }
+  }
 }

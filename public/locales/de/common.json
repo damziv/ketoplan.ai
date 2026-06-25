@@ -1,44 +1,50 @@
 {
+  "brand": "Sacred Gifts",
   "hero": {
-    "titleLine1": "Gesundheit",
-    "titleLine2": "aus der Natur",
-    "description": "Personalisieren Sie Ihre Gesundheitsstrategie",
-    "description2": "Wählen Sie Ihr Geschlecht:",
-    "cta": "Starten Sie Ihr Wellness-Quiz",
-    "disclaimer": "Beginnen Sie Ihr Quiz mit unseren freundlichen Nutzungsbedingungen!",
-    "trusted": "Unsere Pläne basieren auf Erkenntnissen aus traditionellen und wissenschaftlich fundierten Wellness-Strategien.",
-    "personalized": "✓ Wöchentlicher Ratgeber mit natürlichen Inhaltsstoffen",
-    "noSignup": "✓ Monatliche Tipps für Energie und Körperbalance",
-    "rating": "Basierend auf über 1.200 Bewertungen"
+    "titleLine1": "Entdecke",
+    "titleLine2": "die geistliche Gabe, die Gott dir gab",
+    "description": "Mach diesen kostenlosen 3-Minuten-Test und entdecke die gottgegebene Gabe, die dein Leben schon immer geprägt hat.",
+    "subdescription": "Vertraut von über 40.000 christlichen Frauen & Männern",
+    "startPrompt": "Sag uns zum Start, wer du bist:",
+    "cta": "Kostenlosen Test starten",
+    "personalized": "✓ Auf deine Antworten zugeschnitten",
+    "noSignup": "✓ Keine Anmeldung zum Starten nötig",
+    "rating": "Bewertet mit 4,9 / 5 von über 12.000 Gläubigen",
+    "disclaimer": "Basierend auf den geistlichen Gaben aus Römer 12, 1. Korinther 12 & Epheser 4."
   },
-  "gender": {
-    "female": "Weiblich",
-    "male": "Männlich"
+  "gender": { "female": "Frau", "male": "Mann" },
+  "discover": {
+    "title": "Was du entdecken wirst",
+    "items": [
+      "Deine wichtigste geistliche Gabe — klar erklärt",
+      "Die einzigartigen Stärken, die Gott in dich gelegt hat",
+      "Die blinden Flecken, auf die du achten solltest",
+      "Einen einfachen 7-Tage-Plan, um deine Gabe zu leben"
+    ]
   },
   "reviews": {
-    "title": "Was unsere Benutzer sagen",
+    "title": "Was andere sagen",
     "list": [
-      "Nach zwei Wochen fühle ich mich energiegeladener und weniger aufgebläht. Die natürlichen Tipps wirken wirklich! – Maria, 52, Österreich ⭐⭐⭐⭐⭐",
-      "Ich schlafe besser und fühle mich jeden Morgen leichter. Dieser Plan hat meinen Alltag verändert.“ – Elena, 45, Deutschland ⭐⭐⭐⭐⭐",
-      "Einfache Tipps, ganz natürlich und echte Ergebnisse. Meine Energie ist zurück! – Ivana, 57, Polen ⭐⭐⭐⭐⭐"
+      { "name": "Rachel", "age": 34, "text": "Endlich verstehe ich, warum es mich immer zu den Menschen zog. Das hat mein ganzes Leben in Worte gefasst." },
+      { "name": "David", "age": 41, "text": "Treffend und ermutigend. Es zeigte mir, wo Gott mich dienen lässt — ich fühlte mich wirklich gesehen." },
+      { "name": "Anna", "age": 49, "text": "Ich habe solche Tests schon gemacht, aber dieser erklärte wirklich, wie ich meine Gabe nutze. Jeden Cent wert." }
     ]
-  },
-  "carousel": {
-    "title": "🌿 Natürliche Transformationen"
   },
   "whyUs": {
-    "title": "Warum solltest du mit dem Quiz beginnen?",
+    "title": "Warum diesen Test machen?",
     "points": [
-      "Energie, Verdauung und Hormonhaushalt",
-      "Entwickelt für Frauen und Männer über 40",
-      "Tradition & Wissenschaft"
+      "In der Schrift verwurzelt, nicht in Modetrends",
+      "Ehrlich, ermutigend und leicht verständlich",
+      "Für das echte Leben und echten Dienst gemacht",
+      "Dein Ergebnis wird zu einem Leitfaden, den du behalten und nutzen kannst"
     ]
   },
+  "finalCta": "Entdecke jetzt deine Gabe",
   "footer": {
-    "privacy": "Privacy Policy",
-    "terms": "Terms",
-    "cookies": "Cookie Policy",
-    "refunds": "Refund Policy",
-    "rights": "All rights reserved."
+    "rights": "Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "terms": "AGB",
+    "cookies": "Cookies",
+    "refunds": "Rückerstattungen"
   }
 }

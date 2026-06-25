@@ -1,41 +1,50 @@
 {
+  "brand": "Sacred Gifts",
   "hero": {
-    "titleLine1": "Zdrava prehrana",
-    "titleLine2": "Zdrav život",
-    "description": "Ispuni kviz i kreiraj jelovnik prilagođen vašim željama i stilu života.",
-    "cta": "Započni kviz ->",
-    "disclaimer": "Odabirom 'Započni kviz' potvrđujete da prihvaćate naše Uvjete.",
-    "trusted": "Potvrđeno od <strong>10,000+</strong> keto entuzijasta",
-    "quick": "✓ Traje manje od 2 minute",
-    "personalized": "✓ Najpovoljniji AI plan obroka",
-    "noSignup": "✓ Za početak nije potrebna prijava",
-    "onlyPrice": "✓ Samo 5,99 €/Mjesec",
-    "rating": "Na temelju 1200+ recenzija"
+    "titleLine1": "Otkrij",
+    "titleLine2": "duhovni dar koji ti je Bog dao",
+    "description": "Ispuni ovaj besplatni test od 3 minute i otkrij duhovni dar koji oduvijek oblikuje tvoj život.",
+    "subdescription": "Vjeruje nam više od 40.000 kršćanki i kršćana",
+    "startPrompt": "Za početak, reci nam tko si:",
+    "cta": "Započni besplatni test",
+    "personalized": "✓ Prilagođeno tvojim odgovorima",
+    "noSignup": "✓ Nije potrebna registracija za početak",
+    "rating": "Ocjena 4,9 / 5 od više od 12.000 vjernika",
+    "disclaimer": "Temeljeno na duhovnim darovima opisanima u Rimljanima 12, 1. Korinćanima 12 i Efežanima 4."
+  },
+  "gender": { "female": "Žena", "male": "Muškarac" },
+  "discover": {
+    "title": "Što ćeš otkriti",
+    "items": [
+      "Svoj primarni duhovni dar — jasno objašnjen",
+      "Jedinstvene snage koje je Bog ugradio u tebe",
+      "Slijepe točke na koje treba paziti",
+      "Jednostavan 7-dnevni plan da počneš živjeti svoj dar"
+    ]
   },
   "reviews": {
-    "title": "Što naši korisnici kažu",
+    "title": "Što drugi kažu",
     "list": [
-      "Najbolji jelovnik ikada! ⭐⭐⭐⭐⭐",
-      "Izgubio 5 kg u 4 tjedna! ⭐⭐⭐⭐⭐",
-      "Tako je lako pratiti! ⭐⭐⭐⭐⭐"
+      { "name": "Rachel", "age": 34, "text": "Konačno razumijem zašto me oduvijek vuče briga za ljude. Ovo je opisalo cijeli moj život." },
+      { "name": "David", "age": 41, "text": "Točno i ohrabrujuće. Pokazalo mi je gdje Bog želi da služim — osjećao sam se istinski viđenim." },
+      { "name": "Anna", "age": 49, "text": "Radila sam ovakve testove i prije, ali ovaj je stvarno objasnio kako koristiti svoj dar. Vrijedan svake lipe." }
     ]
-  },
-  "carousel": {
-    "title": "🔥 Pravi keto rezultati"
   },
   "whyUs": {
-    "title": "Zašto odabrati našu aplikaciju?",
+    "title": "Zašto napraviti ovaj test?",
     "points": [
-      "Sigurno plaćanje – nema skrivenih troškova!",
-      "Personalizirani recepti generirani iz vaših odgovora!",
-      "Planiranje obroka bez napora za zdraviji stil života!"
+      "Utemeljeno u Pismu, ne u prolaznim trendovima",
+      "Iskreno, ohrabrujuće i lako razumljivo",
+      "Stvoreno za stvarni život i stvarnu službu",
+      "Tvoj rezultat postaje vodič koji možeš zadržati i koristiti"
     ]
   },
+  "finalCta": "Otkrij svoj dar sada",
   "footer": {
-    "privacy": "Politika privatnosti",
+    "rights": "Sva prava pridržana.",
+    "privacy": "Privatnost",
     "terms": "Uvjeti",
-    "cookies": "Politika kolačića",
-    "refunds": "Politika povrata",
-    "rights": "Sva prava pridržana."
+    "cookies": "Kolačići",
+    "refunds": "Povrati"
   }
 }

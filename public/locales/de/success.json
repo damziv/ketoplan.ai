@@ -1,43 +1,234 @@
 {
-  "title": "Erfolg",
-  "renewalTitle": "Planverlängerung",
-  "pageTitle": "Ihr personalisierter NaturalFix-Plan",
-  "tagline": "Einfache, ernährungsbasierte Routinen für stabilere Energie, weniger Stress und bessere Verdauung.",
-  "downloadBtn": "PDF herunterladen",
-  "planEmailNote": "Wir haben Ihnen auch eine Kopie per E-Mail gesendet.",
+  "pageTitle": "Deine geistliche Gabe, enthüllt",
+  "tagline": "Basierend auf deinen Antworten — hier ist die Gabe, die Gott in dich gelegt hat, und wie du in ihr lebst.",
+  "primaryHeading": "Deine wichtigste geistliche Gabe",
+  "secondaryHeading": "Deine zweite Gabe",
+  "scoreTitle": "Dein Gaben-Profil",
+  "downloadBtn": "Meinen Leitfaden herunterladen (PDF)",
+  "planEmailNote": "Wir haben dir diesen Leitfaden auch als PDF per E-Mail geschickt — schau in dein Postfach (und sicherheitshalber in den Spam).",
   "backHome": "Zurück zur Startseite",
-  "generating": "Erstellung Ihres personalisierten Plans...",
-  "warning": "Dies kann bis zu einer Minute dauern. Bitte lassen Sie diesen Tab geöffnet.",
-  "error": "Wir konnten Ihre E-Mail-Adresse nicht finden. Bitte gehen Sie zurück und versuchen Sie es erneut.",
+  "generating": "Wir bereiten deinen persönlichen Leitfaden vor…",
+  "warning": "Das dauert nur einen Moment. Bitte lass diesen Tab geöffnet.",
+  "error": "Wir konnten dein Ergebnis nicht finden. Bitte geh zurück und versuche es erneut.",
   "genericError": "Etwas ist schiefgelaufen",
-  "alreadyGenerated": "✅ Sie haben diesen Monat bereits Ihren Plan generiert. Bitte kommen Sie in {{daysLeft}} Tag(en) zurück.",
-  "canGenerateIn": "⏳ Sie können in {{daysLeft}} Tag(en) einen neuen Plan generieren.",
-  "finalizingPayment": "Wir schließen Ihre Zahlung ab. Bitte warten Sie ein paar Sekunden.",
+  "finalizingPayment": "Wir schließen deine Zahlung ab. Bitte warte ein paar Sekunden und aktualisiere die Seite.",
   "steps": [
-    "Analyse Ihrer Antworten",
-    "Festlegung von Ernährung und Routinen",
-    "Hinzufügen von Unterstützung für Stress und Schlaf",
-    "Letzte Feinabstimmungen"
+    "Wir lesen deine Antworten",
+    "Wir wägen deine Gaben ab",
+    "Wir bereiten deinen persönlichen Leitfaden vor",
+    "Letzter Schliff"
   ],
   "sections": {
-    "profile": "Profilzusammenfassung",
-    "nutrition": "Ernährungsziele",
-    "dailyTargets": "Tägliche Ziele",
-    "emphasize": "Empfohlene Lebensmittel",
-    "limit": "Einschränken/Vermeiden",
-    "routine": "Tägliche Routine",
-    "morning": "Morgen",
-    "daytime": "Tagsüber",
-    "evening": "Abend",
-    "supplements": "Nahrungsergänzungsmittel (optional)",
-    "supplementsNote": "Dieser Abschnitt dient der Information; konsultieren Sie Ihren Arzt, bevor Sie Nahrungsergänzungsmittel einnehmen.",
-    "movement": "Bewegungsplan",
-    "weeklyStructure": "Wöchentliche Struktur",
-    "extras": "Einfache Extras",
-    "stressSleep": "Unterstützung für Stress und Schlaf",
-    "stressTools": "Stressbewältigungstools",
-    "sleepHygiene": "Schlafhygiene",
-    "microHabits": "7-Tage-Mikrogewohnheiten",
-    "checklist": "Wöchentliche Checkliste"
+    "scripture": "Dein Ankervers",
+    "summary": "Was das bedeutet",
+    "strengths": "Deine gottgegebenen Stärken",
+    "growthEdges": "Wachstumsfelder, auf die du achten solltest",
+    "howToUse": "Wie du deine Gabe nutzt",
+    "sevenDayPlan": "Dein 7-Tage-Schrittplan",
+    "verses": "Bibelverse zum Nachdenken",
+    "blessing": "Ein Wort über dir",
+    "secondary": "Deine Gabe wird durch eine zweite Berufung gestärkt"
+  },
+  "gifts": {
+    "shepherd": {
+      "name": "Der Hirte",
+      "subtitle": "Du trägst das Herz eines Fürsorgers — sanft, präsent und tief einfühlsam für Menschen im Schmerz.",
+      "scripture": "„Der HERR ist mein Hirte… er erquickt meine Seele.“ — Psalm 23,1.3",
+      "summary": "Du bist darauf angelegt, den Leidenden zu bemerken und nah zu bleiben. Während andere weitergehen, sitzt du mit Menschen in ihren schwersten Momenten. Das ist die Gabe der Seelsorge und Barmherzigkeit — die stille, treue Liebe, die anderen das Gefühl gibt, sicher, gesehen und nie allein zu sein. Die Menschen um dich herum werden still von Herzen wie deinem getragen, auch wenn niemand es sieht.",
+      "strengths": [
+        "Du gibst Menschen genug Sicherheit, um ehrlich zu sein.",
+        "Du bemerkst die Übersehenen und fragst nach, wenn andere vergessen.",
+        "Du bist geduldig mit Menschen in langen, schweren Zeiten.",
+        "Dein Mitgefühl ist beständig, nicht nur ein flüchtiges Gefühl.",
+        "Menschen heilen in deiner Gegenwart."
+      ],
+      "growthEdges": [
+        "Du kannst den Schmerz anderer tragen, bis du leer bist — schütze deine eigene Seele.",
+        "Vielleicht meidest du harte Wahrheiten, um den Frieden zu wahren; Liebe muss manchmal konfrontieren.",
+        "Lerne, Nein zu sagen, sonst wirst du in alle Richtungen zugleich gezogen."
+      ],
+      "howToUse": [
+        "Sei die verlässliche Gegenwart für jemanden, der durch Trauer oder eine schwere Zeit geht.",
+        "Sei derjenige, der nachfragt, nachdem die Menge nach Hause gegangen ist.",
+        "Schütze einen wöchentlichen Ruherhythmus, damit dein Brunnen voll bleibt.",
+        "Verbinde dich mit einem Lehrer oder Leiter, damit Fürsorge zu bleibendem Wachstum wird.",
+        "Frag Gott jeden Morgen: „Wen soll ich heute bemerken?“"
+      ],
+      "sevenDayPlan": [
+        { "day": "Tag 1", "focus": "Bitte Gott, dir einen leidenden Menschen ins Gedächtnis zu bringen. Melde dich heute." },
+        { "day": "Tag 2", "focus": "Schreibe jemandem in schwerer Zeit eine kurze Trostnachricht." },
+        { "day": "Tag 3", "focus": "Verbringe 15 Minuten damit, jemandem einfach zuzuhören — ohne Ratschläge." },
+        { "day": "Tag 4", "focus": "Sorge für dich: ruhe, bete, tanke auf. Aus Leere kannst du nicht ausgießen." },
+        { "day": "Tag 5", "focus": "Melde dich bei jemandem, den der Rest der Welt vergessen hat." },
+        { "day": "Tag 6", "focus": "Biete einer Person praktische Hilfe an — eine Mahlzeit, eine Fahrt, deine Zeit." },
+        { "day": "Tag 7", "focus": "Danke Gott für das Herz, das er dir gab, und bete für die, die du trägst." }
+      ],
+      "verses": [
+        "„Einer trage des anderen Last, so werdet ihr das Gesetz Christi erfüllen.“ — Galater 6,2",
+        "„Seid aber untereinander freundlich und barmherzig.“ — Epheser 4,32",
+        "„Er wird seine Herde weiden wie ein Hirte.“ — Jesaja 40,11"
+      ],
+      "callToAction": "Deine Sanftmut ist keine Schwäche — sie ist das Herz Christi selbst. Geh mutig in ihr."
+    },
+    "teacher": {
+      "name": "Der Lehrer",
+      "subtitle": "Du bist gemacht, Wahrheit tief zu verstehen — und sie so klar zu erklären, dass andere sie endlich „begreifen“.",
+      "scripture": "„Bemühe dich, dich Gott zu erweisen als bewährter… der das Wort der Wahrheit recht austeilt.“ — 2. Timotheus 2,15",
+      "summary": "Du gräbst gern, bis die Dinge Sinn ergeben, und kommst nicht zur Ruhe, bis du sie einfach erklären kannst. Das ist die Gabe der Lehre und Erkenntnis — Verwirrung in Klarheit zu verwandeln und Klarheit in Glauben. Du schützt Menschen vor Verwirrung und gibst ihnen Wurzeln, die kein Sturm erschüttern kann.",
+      "strengths": [
+        "Du machst schwere Wahrheiten einfach und einprägsam.",
+        "Du studierst gern und gibst dich selten mit oberflächlichen Antworten zufrieden.",
+        "Du erkennst Irrtum und korrigierst ihn sanft.",
+        "Du gibst Menschen einen Glauben auf festem Grund.",
+        "Du bringst Ordnung und Tiefe in Gespräche."
+      ],
+      "growthEdges": [
+        "Erkenntnis kann aufblähen — lass die Liebe deine Wahrheit führen.",
+        "Nicht jeder braucht alle Details; lies den Raum.",
+        "Lass das Studium nicht einfachen Gehorsam und Gebet ersetzen."
+      ],
+      "howToUse": [
+        "Starte ein einfaches Gespräch oder eine kleine Lernrunde mit ein paar Menschen, die wachsen wollen.",
+        "Erstelle einfache Erklärungen, Notizen oder Andachten, die andere nutzen können.",
+        "Begleite eine Person durch etwas, das du über Glaube oder Leben verstanden hast.",
+        "Verbinde dich mit einem Ermutiger, damit Wahrheit mit Wärme ankommt.",
+        "Frag dich stets: „Wie hilft das jemandem, tatsächlich zu leben?“"
+      ],
+      "sevenDayPlan": [
+        { "day": "Tag 1", "focus": "Studiere eine Stelle gründlich und schreibe in einem Satz, was sie bedeutet." },
+        { "day": "Tag 2", "focus": "Erkläre diese Wahrheit jemandem in einfachen, alltäglichen Worten." },
+        { "day": "Tag 3", "focus": "Frag jemanden, was ihn verwirrt — und hilf ihm, klar zu sehen." },
+        { "day": "Tag 4", "focus": "Bete, dass deine Erkenntnis immer der Liebe dient, nie dem Stolz." },
+        { "day": "Tag 5", "focus": "Biete an, jemanden durch etwas zu führen, das du gut verstehst." },
+        { "day": "Tag 6", "focus": "Mach aus etwas, das du gelernt hast, eine Notiz, die ein anderer behalten kann." },
+        { "day": "Tag 7", "focus": "Danke Gott für einen Verstand, der ihn sucht, und ruhe in dem, was du weißt." }
+      ],
+      "verses": [
+        "„Die Lehre des Weisen ist eine Quelle des Lebens.“ — Sprüche 13,14",
+        "„Lasst das Wort Christi reichlich unter euch wohnen, indem ihr lehrt.“ — Kolosser 3,16",
+        "„Erkenntnis bläht auf, aber die Liebe baut auf.“ — 1. Korinther 8,1"
+      ],
+      "callToAction": "Du erleuchtest anderen den Weg. Lehre mit Wahrheit — und immer mit Liebe."
+    },
+    "encourager": {
+      "name": "Der Ermutiger",
+      "subtitle": "Du siehst das Gold in Menschen, das sie selbst nicht sehen — und du rufst es hervor.",
+      "scripture": "„Ermahnt euch untereinander und einer erbaue den anderen.“ — 1. Thessalonicher 5,11",
+      "summary": "Du hast die Gabe, entmutigten Herzen neues Leben einzuhauchen. Wo andere eine Sackgasse sehen, siehst du eine Rückkehr. Das ist die Gabe der Ermahnung und des Glaubens — die heilige Fähigkeit, Hoffnung, Mut und Bewegung in Menschen zu wecken, die aufgeben wollten. Deine Worte können den Lauf eines Lebens verändern.",
+      "strengths": [
+        "Du findest die richtigen Worte, wenn andere schweigen.",
+        "Du glaubst an Menschen, bevor sie an sich selbst glauben.",
+        "Du verwandelst Rückschläge in Antrieb und Hoffnung.",
+        "Deine Gegenwart hebt den ganzen Raum.",
+        "Du rufst Potenzial hervor und siehst, wie es lebendig wird."
+      ],
+      "growthEdges": [
+        "Achte darauf, dass deine Ermutigung ehrlich ist, nicht nur nett.",
+        "Eile nicht über den Schmerz hinweg — manchmal heißt Hoffnung, zuerst darin zu sitzen.",
+        "Schütze dein eigenes Herz; Ermutiger gießen oft aus und vergessen aufzutanken."
+      ],
+      "howToUse": [
+        "Begleite jemanden, der entmutigt ist oder gerade erst beginnt.",
+        "Sende jeden Tag eine konkrete, glaubensvolle Nachricht.",
+        "Sprich in Gruppen — deine Hoffnung verändert die Atmosphäre.",
+        "Verbinde dich mit einem Hirten, damit Ermutigung in echter Fürsorge gegründet ist.",
+        "Führe eine Liste von Menschen, die Gott dir aufs Herz legt, um sie aufzubauen."
+      ],
+      "sevenDayPlan": [
+        { "day": "Tag 1", "focus": "Sag einer Person genau, was du Gott in ihr wirken siehst." },
+        { "day": "Tag 2", "focus": "Melde dich bei jemandem, der kurz davor ist aufzugeben." },
+        { "day": "Tag 3", "focus": "Sprich Hoffnung in einen Raum, in dem alle entmutigt sind." },
+        { "day": "Tag 4", "focus": "Lass auch dich von jemandem ermutigen — nimm es an." },
+        { "day": "Tag 5", "focus": "Frag bei jemandem nach, der früher auf seinem Weg ist als du." },
+        { "day": "Tag 6", "focus": "Schreibe drei Menschen auf, die Gott diesen Monat durch dich aufbauen will." },
+        { "day": "Tag 7", "focus": "Danke Gott für deine Gabe der Hoffnung und bitte ihn, sie ehrlich zu halten." }
+      ],
+      "verses": [
+        "„Darum ermahnt euch untereinander und einer erbaue den anderen.“ — 1. Thessalonicher 5,11",
+        "„Ein Wort, geredet zur rechten Zeit, ist wie goldene Äpfel in silbernen Schalen.“ — Sprüche 25,11",
+        "„Lasst uns aufeinander achthaben und uns anspornen zur Liebe und zu guten Werken.“ — Hebräer 10,24"
+      ],
+      "callToAction": "Deine Worte haben Gewicht. Nutze sie, um zu heben, aufzubauen und das Gold in anderen hervorzurufen."
+    },
+    "servantLeader": {
+      "name": "Der Diener-Leiter",
+      "subtitle": "Du bringst die Dinge zum Abschluss — du organisierst Menschen und Mittel, damit Gottes Werk vorankommt.",
+      "scripture": "„Wer unter euch groß sein will, der sei euer Diener.“ — Matthäus 20,26",
+      "summary": "Du siehst, was zu tun ist, und sorgst dafür, dass es geschieht. Du kannst Chaos ordnen, Menschen bewegen und großzügig deine Zeit und Mittel geben — nicht fürs Rampenlicht, sondern um zu dienen. Das verbindet Leitung, Verwaltung und ein Dienerherz. Gute Anliegen brauchen nicht nur Vision; sie brauchen jemanden, der Vision in Tat verwandelt. Das bist du.",
+      "strengths": [
+        "Du verwandelst Ideen in Pläne und Pläne in Taten.",
+        "Du siehst, was nötig ist, und trittst ungefragt vor.",
+        "Menschen folgen dir, weil du zuerst dienst.",
+        "Du bist großzügig mit Zeit, Energie und Mitteln.",
+        "Du bringst Ordnung, Schwung und Durchhaltevermögen."
+      ],
+      "growthEdges": [
+        "Leite wie Jesus — diene, herrsche nicht.",
+        "Miss deinen Wert nicht an dem, was du erreichst.",
+        "Schaffe Raum zum Ruhen und lass andere die Last mittragen."
+      ],
+      "howToUse": [
+        "Übernimm die Verantwortung für ein Projekt oder Anliegen, das Struktur braucht.",
+        "Organisiere ein Team, eine Veranstaltung oder eine Spendenaktion.",
+        "Begleite andere, indem du Verantwortung abgibst, statt sie zu horten.",
+        "Verbinde dich mit einem Fürbitter, damit das Handeln im Gebet verwurzelt bleibt.",
+        "Leite von hinten — befähige Menschen und feiere ihre Erfolge."
+      ],
+      "sevenDayPlan": [
+        { "day": "Tag 1", "focus": "Nenne einen Bedarf in deinem Umfeld, den du organisieren könntest, und biete dich an." },
+        { "day": "Tag 2", "focus": "Tu einen stillen Dienst, den niemand sehen wird." },
+        { "day": "Tag 3", "focus": "Gib jemand anderem eine Verantwortung und feuere ihn an." },
+        { "day": "Tag 4", "focus": "Bete, bevor du planst — lade Gott in deine To-do-Liste ein." },
+        { "day": "Tag 5", "focus": "Gib großzügig deine Zeit oder Mittel an eine Person." },
+        { "day": "Tag 6", "focus": "Baue etwas Kleines, das auch nach dir weiter dient." },
+        { "day": "Tag 7", "focus": "Ruhe. Danke Gott, dass dein Wert nicht deine Leistung ist." }
+      ],
+      "verses": [
+        "„Dient einander, jeder mit der Gabe, die er empfangen hat.“ — 1. Petrus 4,10",
+        "„Alles, was ihr tut, das tut von Herzen als dem Herrn.“ — Kolosser 3,23",
+        "„Der Größte unter euch soll euer Diener sein.“ — Matthäus 23,11"
+      ],
+      "callToAction": "Du bringst Gottes Werk voran. Leite, indem du dienst, und baue, was bleibt."
+    },
+    "intercessor": {
+      "name": "Der Fürbitter",
+      "subtitle": "Du bist geistlich feinfühlig und zum Gebet gezogen — du spürst, was andere übersehen, und trittst in die Bresche.",
+      "scripture": "„Des Gerechten Gebet vermag viel, wenn es ernstlich ist.“ — Jakobus 5,16",
+      "summary": "Du spürst das Unsichtbare. Du merkst, wenn etwas „nicht stimmt“, und dein Instinkt ist zu beten. Das ist die Gabe der Fürbitte, der Unterscheidung und des Glaubens — die verborgene Arbeit, die still alles andere trägt. Die Welt sieht ihn selten, doch der Himmel sieht ihn. Deine Gebete bewegen, was keine menschliche Anstrengung kann.",
+      "strengths": [
+        "Du spürst geistliche Wirklichkeiten, die andere übersehen.",
+        "Gebet kommt dir natürlich — dort fühlst du dich am lebendigsten.",
+        "Du unterscheidest Wahrheit von Irrtum, Frieden von Unruhe.",
+        "Du trägst Menschen und Situationen treu vor Gott.",
+        "Du hast tiefen Glauben, dass Gott hört und handelt."
+      ],
+      "growthEdges": [
+        "Trage nicht jede Last allein — teile weise, was Gott dir zeigt.",
+        "Prüfe deine Eindrücke an der Schrift und an vertrauenswürdigem Rat.",
+        "Lass dein Gebetsleben zum Handeln führen, nicht nur zum Gefühl."
+      ],
+      "howToUse": [
+        "Bilde einen kleinen Gebetskreis — und sei es nur du und ein Freund.",
+        "Führe eine Gebetsliste und halte erhörte Gebete fest.",
+        "Biete an, mit Menschen im Moment zu beten, nicht erst später.",
+        "Verbinde dich mit einem Diener-Leiter, damit Gebet echtes Handeln antreibt.",
+        "Nimm dir regelmäßig ungeeilte Zeit, um einfach auf Gott zu hören."
+      ],
+      "sevenDayPlan": [
+        { "day": "Tag 1", "focus": "Frag Gott, für wen oder was du beten sollst, und beginne." },
+        { "day": "Tag 2", "focus": "Bete mit jemandem laut, in dem Moment, in dem er ein Anliegen teilt." },
+        { "day": "Tag 3", "focus": "Sitze 10 Minuten in Stille und höre einfach zu." },
+        { "day": "Tag 4", "focus": "Schreibe einen Eindruck auf, den du spürst — und prüfe ihn an der Schrift." },
+        { "day": "Tag 5", "focus": "Bete für die Menschen, die führen, und für die Anliegen, die dir am Herzen liegen." },
+        { "day": "Tag 6", "focus": "Halte ein erhörtes Gebet fest und danke Gott dafür." },
+        { "day": "Tag 7", "focus": "Ruhe in seiner Gegenwart. Lass ihn auffüllen, was du ausgegossen hast." }
+      ],
+      "verses": [
+        "„Betet ohne Unterlass.“ — 1. Thessalonicher 5,17",
+        "„Der Geist hilft unserer Schwachheit auf… und tritt für uns ein mit unaussprechlichem Seufzen.“ — Römer 8,26",
+        "„Rufe mich an, so will ich dir antworten und dir Großes und Unfassbares verkünden.“ — Jeremia 33,3"
+      ],
+      "callToAction": "Deine Gebete sind nie umsonst. Steh weiter in der Bresche — der Himmel hört zu."
+    }
   }
 }

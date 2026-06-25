@@ -2,16 +2,18 @@ import '../styles/globals.css';
 import Head from 'next/head';
 import Script from 'next/script';
 import { appWithTranslation } from 'next-i18next';
+import { BRAND } from '../lib/brand';
 
 function MyApp({ Component, pageProps }) {
   return (
     <>
       <Head>
-        <title>NaturalFix</title>
+        <title>{`${BRAND.name} — Spiritual Gifts Test`}</title>
         <link rel="icon" href="/favicon.jpg" />
-        <meta name="theme-color" content="#ffffff" />
-        <meta name="description" content="Your personalized heatlh meal plan App" />
-        <meta property="og:title" content="NaturalFix" />
+        <meta name="theme-color" content="#312e81" />
+        <meta name="description" content="Discover the spiritual gift God gave you with this free Scripture-based test." />
+        <meta property="og:title" content={`${BRAND.name} — Spiritual Gifts Test`} />
+        <meta property="og:description" content="Take the free 3-minute test and discover the spiritual gift God gave you." />
         <meta property="og:image" content="/favicon.jpg" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
       </Head>
@@ -46,7 +48,7 @@ function MyApp({ Component, pageProps }) {
             t.src=v;s=b.getElementsByTagName(e)[0];
             s.parentNode.insertBefore(t,s)}(window, document,'script',
             'https://connect.facebook.net/en_US/fbevents.js');
-            fbq('init', '1185363959699161');
+            fbq('init', '${BRAND.pixelId}');
             fbq('track', 'PageView');
           `,
         }}
@@ -57,7 +59,7 @@ function MyApp({ Component, pageProps }) {
           height="1"
           width="1"
           style={{ display: 'none' }}
-          src="https://www.facebook.com/tr?id=1185363959699161&ev=PageView&noscript=1"
+          src={`https://www.facebook.com/tr?id=${BRAND.pixelId}&ev=PageView&noscript=1`}
         />
       </noscript>
 

@@ -1,30 +1,23 @@
 {
-  "topTitle": "Tradycyjne metody zdrowia",
-  "title": "Badania pokazują, że odżywianie stanowi 80% zdrowia",
-  "tipTitle1": "Co otrzymasz",
-  "tipText1": "✔️ Indywidualny plan zdrowotny, stworzony specjalnie dla Ciebie, ✔️ Darmowy bonus: Poradnik dotyczący zdrowia i stylu życia, ✔️ Pobierz natychmiast w formacie PDF – bez czekania",
-  "tipTitle2": "Magnez na relaks",
-  "tipText2": "Magnez wspomaga relaks i lepszy sen, idealny do radzenia sobie ze stresem. Znajdziesz go w szpinaku, migdałach lub suplementach magnezu.",
-  "tipTitle3": "Witamina B6 na nastrój",
-  "tipText3": "Witamina B6 wspomaga równowagę nastroju i produkcję energii, idealna do łagodzenia stresu. Znajdziesz ją w indyku, wieprzowinie lub suplementach. Poprawia nastrój.",
-  "note": "Przejdź do przewodnika dopasowanego do Twoich odpowiedzi w quizie!",
-  "continueButton": "Kontynuuj ->",
-  "recipeHead": "Zdrowe porady od ekspertów",
-  "recipeTitle1": "Ciemnozielone warzywa liściaste",
-  "recipeIngredients1": "Ciemnozielone warzywa liściaste, takie jak jarmuż, szpinak i boćwina, są bogate w składniki odżywcze, białka i przeciwutleniacze.",
-  "recipeInstructions1": "Niektórym osobom warzywa liściaste mogą być trudne do strawienia na surowo, dlatego rozdrobnienie ich poprzez gotowanie z odrobiną octu lub soku z cytryny może pomóc.",
-  "recipeTitle2": "Herbata z pokrzywy",
-  "recipeIngredients2": "Ceniona za korzyści zdrowotne, od poprawy jasności umysłu po wsparcie zdrowia skóry.",
-  "recipeInstructions2": "Ta zielona roślina jest pełna korzystnych składników odżywczych, takich jak witaminy A, B, C i D.",
-  "recipeTitle3": "Mięso - Wątróbka wołowa",
-  "recipeIngredients3": "Niska zawartość węglowodanów, niski poziom cukru, wysoka zawartość białka. Bogata w witaminę B12, niacynę, witaminę B6 i kwas foliowy.",
-  "recipeInstructions3": "Składniki odżywcze w wątróbce wołowej, w tym witaminy i minerały, wspierają metabolizm i ogólne zdrowie.",
+  "topTitle": "Test darów duchowych",
+  "title": "Analizujemy twoje odpowiedzi…",
   "progress": {
-      "analyzing": "Analiza Twojego profilu",
-      "generating": "Generowanie Twojego planu"
+    "analyzing": "Czytamy twoje odpowiedzi",
+    "generating": "Odsłaniamy twój główny dar"
   },
-  "yChart1": "Teraz",
-  "yChart2": "Cel",
-  "xChart1": "Teraz",
-  "xChart2": "1 miesiąc"
+  "tips": [
+    {
+      "title": "Każdy dar się liczy",
+      "text": "Nie ma większych ani mniejszych darów — tylko ten, który Bóg wybrał dla ciebie. Ciało potrzebuje dokładnie tego, co w tobie złożył."
+    },
+    {
+      "title": "Twój dar jest dla innych",
+      "text": "„Każdy niech służy drugim tym darem, który otrzymał.” — 1 Piotra 4,10"
+    },
+    {
+      "title": "Jasność daje wolność",
+      "text": "Gdy znasz swój dar, przestajesz się porównywać i zaczynasz rozkwitać w miejscu, które przygotował dla ciebie Bóg."
+    }
+  ],
+  "note": "Już prawie — twój osobisty wynik jest przygotowywany."
 }

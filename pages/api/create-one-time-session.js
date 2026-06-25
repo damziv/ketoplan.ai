@@ -3,6 +3,8 @@ export const config = { api: { bodyParser: true } }
 
 import Stripe from 'stripe'
 import { createClient } from '@supabase/supabase-js'
+import { PRICE } from '../../lib/spiritualGifts'
+import { BRAND } from '../../lib/brand'
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY, { apiVersion: '2024-06-20' })
 
@@ -28,9 +30,9 @@ export default async function handler(req, res) {
       line_items: [
         {
           price_data: {
-            currency: 'eur',
-            product_data: { name: '4-Week Hormone Balance Health Guide' },
-            unit_amount: 599, // €5.99
+            currency: PRICE.currency,
+            product_data: { name: BRAND.product },
+            unit_amount: PRICE.amountCents,
           },
           quantity: 1,
         },

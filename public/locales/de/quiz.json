@@ -1,74 +1,197 @@
 {
+  "topTitle": "Test der geistlichen Gaben",
+  "selectYourPreference": "Wähle die Antwort, die dir am meisten entspricht",
+  "scaleHint": "Wie sehr trifft das auf dich zu?",
+  "next": "Weiter",
+  "back": "Zurück",
+  "scaleOptions": ["Das bin ich", "Oft wahr", "Manchmal", "Selten"],
   "questions": [
     {
-      "question": "Was ist Ihr wichtigstes Gesundheitsziel?",
-      "options": ["Energie und Konzentration steigern", "Immunität und Verdauung stärken", "Übergewicht natürlich verlieren", "Stressbedingte Müdigkeit reduzieren"]
+      "question": "Wenn jemand, den du liebst, eine schmerzhafte Zeit durchmacht, was tust du zuerst?",
+      "options": [
+        "Alles stehen lassen und einfach für ihn da sein",
+        "Für ihn beten, und sei es nur still",
+        "Ihn daran erinnern, dass es besser wird, und ihn aufrichten",
+        "Etwas Praktisches regeln, um ihm die Last zu erleichtern"
+      ]
     },
     {
-      "question": "Wie viele Mahlzeiten essen Sie pro Tag?",
-      "options": ["1 Mahlzeit pro Tag", "2 Mahlzeiten pro Tag", "3 Mahlzeiten pro Tag", "Mehr als 3 Mahlzeiten pro Tag"]
+      "question": "Was berührt etwas tief in dir?",
+      "options": [
+        "Endlich zu verstehen, warum das Leben so läuft, wie es läuft",
+        "Zu sehen, wie jemand den Mut findet weiterzumachen",
+        "Für jemanden da zu sein, der leidet",
+        "Ein stiller Moment, der sich größer anfühlt als du selbst"
+      ]
     },
     {
-      "question": "Wie würdest du deinen aktuellen Lebensstil beschreiben?",
-      "options": ["Aktiv", "Ausgeglichen", "Gestresst", "Träge"]
+      "question": "Ich spüre oft Dinge über Menschen oder Situationen, bevor es dafür einen Beweis gibt.",
+      "options": ["Das bin ich", "Oft wahr", "Manchmal", "Selten"]
     },
     {
-      "question": "Wählen Sie das Fleisch, das Sie häufig essen",
-      "options": ["Hähnchen", "Schwein", "Rind", "Speck", "Lachs", "Thunfisch", "Lamm", "Keine"]
+      "question": "Menschen, die dich wirklich kennen, würden sagen, du bist derjenige, der…",
+      "options": [
+        "Immer weiß, was er sagen muss, um jemanden aufzurichten",
+        "Dinge so lange erklärt, bis sie endlich Sinn ergeben",
+        "Im Stillen die Dinge erledigt, ungefragt",
+        "Die Person bemerkt, die alle anderen übersehen"
+      ]
     },
     {
-      "question": "Wählen Sie das Gemüse, das Sie oft essen",
-      "options": ["Brokkoli", "Spinat", "Kopfsalat", "Blumenkohl", "Kohl", "Zucchini", "Spargel", "Aubergine", "Keine"]
+      "question": "Wenn du deine Zeit einer Sache widmest, an die du glaubst, würdest du natürlich…",
+      "options": [
+        "Die Führung übernehmen und es wirklich umsetzen",
+        "Menschen helfen zu lernen und zu verstehen",
+        "Dich um die Menschen kümmern, denen sie helfen soll",
+        "Sie im Gebet tragen"
+      ]
     },
     {
-      "question": "Wann waren Sie das letzte Mal mit Ihrem Körpergewicht zufrieden?",
-      "options": ["Vor weniger als einem Jahr", "Vor 1–3 Jahren", "Vor mehr als 3 Jahren", "Nie"]
+      "question": "Ich liebe es, den großen Fragen über Leben, Glaube und Sinn nachzugehen — und anderen zu helfen, sie zu verstehen.",
+      "options": ["Das bin ich", "Oft wahr", "Manchmal", "Selten"]
     },
     {
-      "question": "Wie würden Sie Ihr aktuelles Energieniveau beschreiben?",
-      "options": ["Ich fühle mich die meiste Zeit müde", "Nachmittags habe ich Energieeinbrüche", "Meine Energie ist okay, könnte aber besser sein"]
+      "question": "Wenn du hörst, dass jemand leidet, fühlst du dich gedrängt, …",
+      "options": [
+        "Bei ihm zu sein, damit er nicht allein ist",
+        "Von Herzen für ihn zu beten",
+        "Menschen und Mittel zu sammeln, um zu helfen",
+        "Hoffnung zuzusprechen und ihn zu erinnern, dass er nicht verlassen ist"
+      ]
     },
     {
-      "question": "Leiden Sie unter Stress oder Stimmungsschwankungen?",
-      "options": ["Hoher Stress oder Angst", "Stimmungsschwankungen oder Reizbarkeit", "Niedergeschlagene Stimmung oder Müdigkeit", "Keine, ich fühle mich ausgeglichen"]
+      "question": "Deine ideale stille Stunde, um dich wieder mit Gott zu verbinden, sieht so aus…",
+      "options": [
+        "Beten und in der Stille hören",
+        "Etwas lesen, das deinen Geist öffnet",
+        "Aufschreiben, wofür du dankbar und worauf du hoffnungsvoll bist",
+        "Eine gute Tat für jemanden tun"
+      ]
     },
     {
-      "question": "Haben Sie Allergien?",
-      "options": ["Nüsse", "Milchprodukte", "Soja", "Keine"]
+      "question": "Menschen kommen niedergeschlagen zu mir und gehen meist leichter und hoffnungsvoller.",
+      "options": ["Das bin ich", "Oft wahr", "Manchmal", "Selten"]
     },
     {
-      "question": "Wie fühlen Sie sich normalerweise nach dem Essen?",
-      "options": ["Aufgebläht nach Kohlenhydraten", "Müde oder energielos", "Zufrieden und klar im Kopf", "Ich achte nicht besonders darauf"]
+      "question": "In jeder Gruppe bist du meist derjenige, der…",
+      "options": [
+        "Alle organisiert und in Bewegung hält",
+        "Darauf achtet, dass sich niemand ausgeschlossen fühlt",
+        "Die Frage stellt, an die sonst niemand gedacht hat",
+        "Spürt, was unter der Oberfläche wirklich vor sich geht"
+      ]
+    },
+    {
+      "question": "Welche Worte würden dir am meisten bedeuten?",
+      "options": [
+        "„Du hast mir geholfen, endlich alles zu begreifen.“",
+        "„Du hast an mich geglaubt, als ich es nicht konnte.“",
+        "„Du warst da, als ich niemanden hatte.“",
+        "„Deine Gebete haben mich getragen.“"
+      ]
+    },
+    {
+      "question": "Ich fühle einen tiefen, beschützenden Drang zu Menschen, die kämpfen.",
+      "options": ["Das bin ich", "Oft wahr", "Manchmal", "Selten"]
+    },
+    {
+      "question": "Wenn um dich herum etwas schiefläuft, ist dein erster Schritt…",
+      "options": [
+        "Einen Plan machen und Menschen in Bewegung bringen",
+        "Um Weisheit und einen Ausweg beten",
+        "Einen Schritt zurücktreten, es verstehen und erklären",
+        "Nach dem sehen, der am meisten leidet"
+      ]
+    },
+    {
+      "question": "Was lässt dich am meisten aufleben?",
+      "options": [
+        "Zu sehen, wie jemand wieder an sich glaubt",
+        "Etwas zu bauen, das bleibt und funktioniert",
+        "Ein Moment, in dem ein Gebet sichtbar erhört wird",
+        "Der Augenblick, in dem bei jemandem etwas endlich „klick“ macht"
+      ]
+    },
+    {
+      "question": "Ich liebe es, Menschen und Mittel zusammenzubringen, damit Gutes geschieht.",
+      "options": ["Das bin ich", "Oft wahr", "Manchmal", "Selten"]
+    },
+    {
+      "question": "Wenn du dich aufmachst, anderen zu helfen, passt diese Rolle am natürlichsten zu dir…",
+      "options": [
+        "Menschen helfen zu verstehen und zu wachsen",
+        "Für jemanden sorgen, der durch Schmerz geht",
+        "Für Menschen beten und sie still tragen",
+        "Menschen begleiten und anfeuern"
+      ]
+    },
+    {
+      "question": "Bei einer großen Entscheidung vertraust du am meisten…",
+      "options": [
+        "Sorgfältigem Nachdenken und dem, was du als wahr weißt",
+        "Einem tiefen inneren Gespür, wohin du geführt wirst",
+        "Dem, was für die betroffenen Menschen am besten ist",
+        "Dem, was die Sache wirklich erledigt"
+      ]
+    },
+    {
+      "question": "Menschen kommen am häufigsten zu dir, um…",
+      "options": [
+        "Dich zu bitten, für sie zu beten",
+        "Mit deiner Hilfe etwas zu verstehen",
+        "In einer harten Phase ermutigt zu werden",
+        "Echte, praktische Hilfe zu bekommen"
+      ]
+    },
+    {
+      "question": "Was bricht dir am meisten das Herz?",
+      "options": [
+        "Jemand, der ganz allein leidet",
+        "Jemand, der kurz davor ist, sich selbst aufzugeben",
+        "Menschen, für die niemand betet",
+        "Etwas Gutes, das zerfällt, weil niemand geführt hat"
+      ]
+    },
+    {
+      "question": "Die Spur, die du am liebsten in der Welt hinterlassen würdest:",
+      "options": [
+        "Menschen, die Wahrheit verstehen und weiser leben",
+        "Menschen, die sich wahrhaft geliebt und umsorgt fühlten",
+        "Menschen, die nie aufgaben, weil du an sie geglaubt hast",
+        "Etwas Gutes, das dich überdauert"
+      ]
     }
   ],
-  "trustBlock1": {
-    "title": "Was ist NaturalFix?",
-    "body1": "NaturalFix ist Ihr persönlicher Leitfaden zur Wiederherstellung von Gleichgewicht, Energie und Vitalität durch bewährte natürliche Strategien. Wir unterstützen Frauen über 40 mit leicht verständlichen Plänen, die auf gesunden Lebensmitteln, natürlichen Nahrungsergänzungsmitteln und ganzheitlichen Routinen basieren.",
-    "body2": "Unsere personalisierten Wellnesspläne basieren auf Ihrem Lebensstil, Ihrer Stimmung und Ihren Gesundheitszielen. Sie kombinieren naturnahe Ernährung, tägliche Gewohnheiten und hormonfreundliche Tipps, damit Sie sich ohne extreme Diäten oder Medikamente optimal fühlen.",
-    "benefitsTitle": "Was Sie mit NaturalFix gewinnen:",
-    "benefit_1": "Mehr Energie und Konzentration den ganzen Tag über",
-    "benefit_2": "Verbesserte Verdauung und weniger Blähungen durch lebensmittelbasierte Lösungen",
-    "benefit_3": "Gesündere Stimmung und weniger stressbedingte Müdigkeit",
-    "benefit_4": "Sanfte Gewichtsabnahme durch unterstützende Lebensstiländerungen",
-    "benefit_5": "Natürliche Unterstützung für die hormonelle Gesundheit nach 40",
-    "linkText": "Klicken Sie hier, um mehr über die Forschung zu den NaturalFix-Methoden zu erfahren"
-  },
-  "preEmailWarmup": {
-    "title": "Du wirst das großartig machen!",
-    "subtitle": "Unser Buch hat bereits mehr als 8000 Menschen geholfen, sich besser zu fühlen und besser zu leben! Lassen Sie uns auch Ihren Traumkörper erreichen!"
-  },
-  "beforeFinalPush": {
-    "title": "Sie sind Ihrem Gleichgewicht und Ihrer Vitalität schon viel näher!",
-    "bodyText1": "Ein hormonelles Gleichgewicht ist entscheidend für die allgemeine Gesundheit und das Wohlbefinden. Es beeinflusst verschiedene Körperfunktionen und beeinflusst den physischen, emotionalen und kognitiven Zustand.",
-    "symptomsTitle": "Symptome eines Hormonungleichgewichts",
-    "symptom_1": "Gewichtszunahme",
-    "symptom_2": "Nachtschweiß, Hitzewallungen oder übermäßiges Schwitzen",
-    "symptom_3": "Angstzustände oder starker Stress",
-    "symptom_4": "Depression",
-    "symptom_5": "Vermindertes sexuelles Verlangen"
+  "info": {
+    "trust": {
+      "title": "Hier gibt es keine falschen Antworten",
+      "body1": "Das ist kein Test, den du nicht bestehen kannst — es ist ein Spiegel. Antworte ehrlich, so wie du wirklich bist, und du wirst die geistliche Gabe entdecken, die dein ganzes Leben still geprägt hat.",
+      "body2": "Mehr als 40.000 Menschen haben damit endlich Worte dafür gefunden, wer sie wirklich sind.",
+      "verseTitle": "Warum das wichtig ist:",
+      "verse": "„Wir haben verschiedene Gaben nach der Gnade, die uns gegeben ist.“ — Römer 12,6",
+      "points": [
+        "Entdecke die geistliche Gabe, die dein Leben schon immer geprägt hat",
+        "Verstehe, warum du fühlst und reagierst, wie du es tust",
+        "Hör auf, dich mit allen anderen zu vergleichen",
+        "Finde endlich Worte dafür, wer du wirklich bist"
+      ]
     },
-  "topTitle": "Quiz - Traditionelle Gesundheit",
-  "selectYourPreference": "Wähle deine Präferenz",
-  "next": "Weiter",
-  "back": "Zurück"
+    "encourage": {
+      "title": "Du machst das wunderbar",
+      "subtitle": "Die meisten Menschen fragen ihr ganzes Leben nicht, wie sie wirklich geschaffen sind. Du bist schon mehr als die Hälfte des Weges zu deiner Antwort — mach weiter.",
+      "verse": "„Dient einander, jeder mit der Gabe, die er empfangen hat.“ — 1. Petrus 4,10"
+    },
+    "finalPush": {
+      "title": "Dein Ergebnis ist fast fertig",
+      "bodyText1": "Nur noch ein paar ehrliche Antworten und deine geistliche Gabe wird enthüllt — zusammen damit, was sie für dein Leben bedeutet und wie du genau in sie hineingehst.",
+      "listTitle": "Gleich entdeckst du:",
+      "points": [
+        "Deine wichtigste geistliche Gabe, endlich benannt",
+        "Die Stärken, mit denen du geboren wurdest",
+        "Die blinden Flecken, die dich zurückhalten",
+        "Einen einfachen 7-Tage-Plan, um sie zu leben",
+        "Die Worte, die für deine Berufung geschrieben sind"
+      ]
+    }
+  }
 }

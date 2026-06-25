@@ -1,58 +1,57 @@
 {
-    "images": {
-      "beforeAfterAlt": "Before and After",
-      "peopleReachedAlt": "People reached"
+  "images": {
+    "beforeAfterAlt": "Spiritual Gifts Guide",
+    "peopleReachedAlt": "People reached"
+  },
+  "left": {
+    "title": "The Complete Spiritual Gifts Guide",
+    "subtitle": "Join thousands of believers discovering how God wired them to serve.",
+    "bullets": [
+      "All 5 spiritual gifts explained, with their biblical foundation.",
+      "Your strengths, blind spots, and how to grow in each gift.",
+      "A simple 7-day plan to start walking in your gift.",
+      "Scriptures to meditate on for your calling."
+    ]
+  },
+  "right": {
+    "reached": {
+      "prefix": "Trusted by",
+      "number": "40,000+",
+      "suffix": "Christian men & women"
     },
-    "left": {
-      "title": "4-Week Hormone Balance Health Guide",
-      "subtitle": "Join thousands balancing energy, mood & weight—naturally.",
+    "get": {
+      "title": "What You'll Get",
       "bullets": [
-        "Step-by-step weekly plan (food, habits, gentle movement).",
-        "Stress & sleep routines for better cortisol rhythm.",
-        "Supplement & grocery pointers for women 35+.",
-        "Quick recipes and easy prep for busy days."
-      ]
+        "A clear, encouraging guide rooted in Scripture.",
+        "Practical steps to use your gift in real life and ministry.",
+        "Yours to keep — download as a PDF.",
+        "Instant access after purchase."
+      ],
+      "note": "Instant access after purchase. Your guide also arrives by email."
     },
-    "right": {
-      "reached": {
-        "prefix": "Trusted by",
-        "number": "120,000+",
-        "suffix": "women worldwide"
-      },
-      "get": {
-        "title": "What You’ll Get",
-        "bullets": [
-          "Clear, weekly structure so you never guess what to do next.",
-          "Food swaps that calm cravings and support hormones.",
-          "Morning-evening routines to steady mood and energy.",
-          "Realistic, sustainable steps—no extreme dieting."
-        ],
-        "note": "Instant access after purchase. Your guide will also arrive by email."
-      },
-      "price": {
-        "headline": "Unlock the complete 4-week guide",
-        "subline": "One-time payment • No subscription",
-        "badge": "Only €5.99"
-      }
-    },
-    "form": {
-      "label": "Enter your email to receive the guide:",
-      "placeholder": "you@example.com",
-      "cta": "Get the Guide for €5.99",
-      "loading": "Starting checkout…",
-      "secureNote": "Secure payment via Stripe. One-time purchase. No subscription."
-    },
-    "guarantee": {
-      "title": "7-Day Money-Back Guarantee",
-      "text": "If it’s not a fit, email us and we’ll refund you.",
-    "footer": {
-      "backHome": "Back to home"
-    },
-    "errors": {
-      "invalidEmail": "Please enter a valid email.",
-      "checkoutStartFailed": "Failed to start checkout.",
-      "generic": "Something went wrong."
+    "price": {
+      "headline": "Unlock the complete guide",
+      "subline": "One-time payment • No subscription",
+      "badge": "Only €6.99"
     }
+  },
+  "form": {
+    "label": "Enter your email to receive the guide:",
+    "placeholder": "you@example.com",
+    "cta": "Get the Guide for €6.99",
+    "loading": "Starting checkout…",
+    "secureNote": "Secure payment via Stripe. One-time purchase. No subscription."
+  },
+  "guarantee": {
+    "title": "7-Day Money-Back Guarantee",
+    "text": "If it's not a fit, email us and we'll refund you."
+  },
+  "footer": {
+    "backHome": "Back to home"
+  },
+  "errors": {
+    "invalidEmail": "Please enter a valid email.",
+    "checkoutStartFailed": "Failed to start checkout.",
+    "generic": "Something went wrong."
+  }
 }
-}
-  

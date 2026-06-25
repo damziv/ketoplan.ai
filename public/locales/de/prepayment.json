@@ -1,70 +1,26 @@
 {
-"types": {
-    "energySeeker": {
-      "name": "Du bist Der Energiesucher",
-      "insights": [
-        "Ihr Ziel besteht darin, Energie und Konzentration zu steigern – Geist und Stimmung wieder mit Energie zu versorgen.",
-        "Sie essen täglich drei Mahlzeiten mit Proteinen, Eiern und Gemüse – eine großartige Grundlage für ausgewogene Energie, aber Zeitpunkt und Kombination sind wichtig.",
-        "Wenn Sie sich müde oder niedergeschlagen fühlen, kann es sein, dass Ihre Mahlzeiten Ihre Energie in die Höhe treiben oder abfallen lassen – Ihr Plan gleicht dies auf natürliche Weise aus.",
-        "Holen Sie sich einfache Rezepte und tägliche Tipps für stetige Energie, einen klaren Geist und eine gehobene Stimmung"
-      ]
-    },
-    "gutHealer": {
-      "name": "Du bist Der Darmheiler",
-      "insights": [
-        "Ihr Fokus liegt auf Darmgesundheit und Verdauung – Ihr Plan fördert Ballaststoffe und unterstützt Ihr Mikrobiom.",
-        "Ihre Antworten zeigen Lebensmittel, die Blähungen und Unwohlsein auf natürliche Weise ausgleichen.",
-        "Einfache tägliche Änderungen helfen, Ihren Darm zu beruhigen und die Nährstoffaufnahme zu verbessern.",
-        "Erhalten Sie darmfreundliche Rezepte, einfache Zubereitungstipps und die besten Lebensmittel für eine ausgeglichene Verdauung."
-      ]
-    },
-    "balancedType": {
-      "name": "Du bist Ausgewogener Typ",
-      "insights": [
-        "Du bist besser aufgestellt als 89 % der anderen.",
-        "Anhand deiner Antworten kannst du mit unserem Plan innerhalb der ersten zwei Wochen bis zu 5 kg abnehmen.",
-        "89 % der Nutzer mit einem sehr ähnlichen Profil haben ihre Gewichtsziele innerhalb der geplanten Zeitspanne erreicht.",
-        "Ihre Antworten bilden eine ausgewogene Grundlage – eine hervorragende Ausgangsbasis!"
-      ]
-    },
-    "fatBurner": {
-      "name": "Du bist Der Fettverbrenner",
-      "insights": [
-        "Ihr Ziel ist es, überschüssiges Gewicht auf natürliche Weise zu verlieren.",
-        "Ihre Antworten zeigen, dass Ihr Körper bereit ist, mit dem richtigen Plan Fett zu verbrennen.",
-        "Sie profitieren am meisten von einfachen, sättigenden Mahlzeiten mit wenig Zucker.",
-        "Ihr Plan nutzt traditionelle Methoden, um den Stoffwechsel anzukurbeln und Fett zu reduzieren."
-      ]
-    },
-    "stressReducer": {
-      "name": "Du bist Der Stressabbauer",
-      "insights": [
-        "Ihre Antworten zeigen Anzeichen von stressbedingter Müdigkeit.",
-        "Ihr Plan enthält natürliche Techniken zur Förderung von Ruhe und besserem Schlaf.",
-        "Bestimmte Lebensmittel können helfen, Stimmungsschwankungen zu stabilisieren.",
-        "Sie erhalten einfache tägliche Routinen zur Reduktion von Stress und zur Förderung von mentaler Ausgeglichenheit."
-      ]
-    }
-    },
-    "goalHeadline": "Erreiche dein Ziel mit einem einfachen und gesunden Leitfaden, der genau auf dich zugeschnitten ist",
-    "unlockButton": "Entdecke deinen Plan",
-    "priceNote": "💡 Die meisten Gesundheits-Apps kosten 15–25 € pro Monat – unsere Mission ist es, Wellness erschwinglich zu machen.",
-    "sectionTitle": "Was du mit deinem Plan erreichen kannst",
-    "socialProof": "Über 8000 Frauen haben es bereits geschafft",
-    "benefits": [
-        "Hormone natürlich ausbalancieren",
-        "Stimmung und Energie steigern",
-        "Nachhaltige Ergebnisse ohne Diätstress erzielen"
-    ],
-    "peopleReached": {
-        "prefix": "Wir haben geholfen",
-        "number": "8735",
-        "suffix": "Menschen mit ähnlichem Körperbau wie Ihrem, ihre Abnehmziele zu erreichen."
-    },
-    "ctaHeadline": "Wir sorgen dafür, dass Sie Ihr Ziel erreichen",
-    "priceAnchor": "💡 Die meisten Gesundheits-Apps kosten 15–25 € pro Monat – wir machen es einfach und erschwinglich.",
-    "buttonCta": "Entsperren Sie Ihren persönlichen Plan",
-    "guarantee": "💡 Kein Risiko: Jederzeit kündbar. Voller Zugriff nach Zahlung.",
-    "title": "Ihr personalisiertes Gesundheitsprofil",
-    "stepInfo": "Basierend auf Ihren Antworten haben wir einen auf Ihre Bedürfnisse zugeschnittenen Plan erstellt."
+  "title": "Deine geistliche Gabe",
+  "primaryLabel": "Deine wichtigste Gabe",
+  "intro": "Basierend auf deinen Antworten haben wir Folgendes darüber entdeckt, wie Gott dich geschaffen hat.",
+  "strengthsTitle": "Einige deiner gottgegebenen Stärken",
+  "lockedTitle": "Schalte deinen vollständigen Leitfaden zur geistlichen Gabe frei",
+  "lockedItems": [
+    "Deine Gabe vollständig erklärt, mit biblischer Grundlage",
+    "Deine größten Stärken und die blinden Flecken, auf die du achten solltest",
+    "Ein praktischer 7-Tage-Plan, um deine Gabe zu leben",
+    "Die für deine Berufung ausgewählten Bibelstellen",
+    "Deine zweite Gabe und wie sie deine wichtigste unterstützt"
+  ],
+  "peopleReached": {
+    "prefix": "Bereits gemacht von",
+    "number": "40.000+",
+    "suffix": "christlichen Frauen & Männern"
+  },
+  "socialProof": "Schließe dich den Gläubigen an, die endlich Klarheit über ihre Berufung fanden.",
+  "ctaHeadline": "Hol dir deinen vollständigen persönlichen Leitfaden",
+  "priceAnchor": "Normalerweise {{anchor}} — heute nur {{price}}",
+  "buttonCta": "Meinen Leitfaden freischalten",
+  "guarantee": "7-Tage-Geld-zurück-Garantie. Wenn er dich nicht segnet, erstatten wir den Betrag — ohne Fragen.",
+  "stepInfo": "Dies ist nur eine Vorschau. Dein vollständiger Leitfaden ist im nächsten Schritt bereit.",
+  "revealNote": "🔒 Schalte deinen Leitfaden frei, um deine Gabe zu enthüllen"
 }

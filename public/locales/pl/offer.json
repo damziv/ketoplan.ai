@@ -1,91 +1,45 @@
 {
-  "countdownMessage": "⏰ Pospiesz się! Oferta wygasa za {{time}}",
-  "getMyPlan": "Pobierz mój plan",
-  "discountHeadline": "Zdobądź",
-  "discountNumber": "50%",
-  "discountText": "rabat!",
-  "discountSubtext": "To jednorazowa oferta! Nie przegap jej!",
-  "visibleChangesFirst": "Widoczne zmiany",
-  "visibleChangesSecond": "po pierwszym tygodniu",
-  "comparisonBefore": "Przed",
-  "comparisonAfter": "Po",
-  "comparisonItems": [
-    {
-      "before": "Przyrost wagi",
-      "after": "Spalanie tłuszczu i zdrowa utrata wagi"
-    },
-    {
-      "before": "Nocne poty lub nadmierne pocenie się",
-      "after": "Zrównoważone hormony i lepszy sen"
-    },
-    {
-      "before": "Lęk lub intensywny stres",
-      "after": "Lepszy nastrój i spokojniejszy umysł"
-    },
-    {
-      "before": "Depresja",
-      "after": "Więcej energii i pewności siebie"
-    },
-    {
-      "before": "Obniżone libido",
-      "after": "Odnowione libido i witalność"
-    }
-  ],
-  "pricingHeadline": "Skorzystaj z korzyści już dziś!",
-  "pricingSubtext": "Odblokuj swój spersonalizowany program, wybierając jedną z naszych elastycznych opcji planu poniżej.",
-  "planTitles": {
-    "oneTime": "Plan jednorazowy",
-    "sixMonth": "Plan 6-miesięczny",
-    "twelveMonth": "⭐ Plan 12-miesięczny"
-  },
-  "planFeatures": {
-    "personalPlan1time": "✅ Plan osobisty",
-    "personalPlan": "✅ Plan osobisty co miesiąc",
-    "ebook": "✅ eBook",
-    "healthGuide": "✅ Tygodniowy przewodnik zdrowotny"
-  },
-  "selectPlan": "Wybierz plan",
-  "whatsIncludedTitle": "Co zawiera?",
-  "whatsIncludedSubtext": "Idealna kombinacja porad i trików dla najszybszych i trwałych rezultatów",
+  "countdownMessage": "⏰ Twoja zniżka wygasa za {{time}}",
+  "getMyGuide": "Zdobądź mój przewodnik",
+  "discountHeadline": "Twój osobisty przewodnik o darze duchowym jest gotowy",
+  "discountSubtext": "Stworzony w całości na podstawie twoich odpowiedzi — odblokuj pełny przewodnik i zacznij żyć swoim powołaniem już dziś.",
+  "whatsIncludedTitle": "Co znajdziesz w przewodniku",
+  "whatsIncludedSubtext": "Wszystko, czego potrzebujesz, by zrozumieć i wykorzystać dar, który dał ci Bóg.",
   "whatsIncludedItems": [
-    "Specjalnie dostosowany plan zdrowotny do Twojego stylu życia",
-    "Przepisy i suplementy do zrównoważenia organizmu",
-    "Przewodnik po jedzeniu, napojach i suplementach",
-    "Obfitość wskazówek i trików",
-    "Wsparcie podczas Twojej podróży, aby zapewnić optymalne rezultaty"
+    "Twój główny dar duchowy, w pełni wyjaśniony",
+    "Biblijny fundament twojego daru",
+    "Twoje najważniejsze mocne strony i jak ich używać",
+    "Słabe punkty i obszary wzrostu, na które warto uważać",
+    "Prosty 7-dniowy plan, by zacząć żyć swoim darem",
+    "Fragmenty Pisma wybrane dla twojego powołania",
+    "Twój drugi dar i jak oba współdziałają"
   ],
-  "testimonialsTitle": "Co mówią nasi użytkownicy",
+  "priceCard": {
+    "title": "Pełny przewodnik o darze duchowym",
+    "tagline": "Twój na zawsze",
+    "perks": [
+      "Natychmiastowy dostęp po płatności",
+      "Dopasowany do twoich dokładnych odpowiedzi",
+      "Do pobrania jako PDF",
+      "Płatność jednorazowa — bez subskrypcji"
+    ],
+    "cta": "Odblokuj mój przewodnik",
+    "secure": "Bezpieczna jednorazowa płatność · Bez subskrypcji"
+  },
+  "testimonialsTitle": "Od ludzi takich jak ty",
   "testimonials": [
-    {
-      "name": "Maria",
-      "age": "52",
-      "text": "“Ten plan pomógł mi schudnąć 10 kg w 3 miesiące! Prosty i skuteczny.”"
-    },
-    {
-      "name": "Anna",
-      "age": "45",
-      "text": "“Czuję się bardziej energiczna, moje zachcianki zniknęły, a przepisy uwielbiam!”"
-    },
-    {
-      "name": "Sandra",
-      "age": "61",
-      "text": "“Plan 12-miesięczny był najlepszą inwestycją w moje zdrowie, jaką zrobiłam.”"
-    }
+    { "name": "Rachel", "age": "34", "text": "„Ten przewodnik wreszcie ujął w słowa to, co czułam całe życie. Płakałam, czytając go.”" },
+    { "name": "David", "age": "41", "text": "„Jasny, biblijny i budujący. Teraz dokładnie wiem, gdzie służyć.”" },
+    { "name": "Anna", "age": "49", "text": "„7-dniowy plan sprawił, że naprawdę zaczęłam używać daru, a nie tylko o nim czytać.”" }
   ],
-  "faqTitle": "Najczęściej zadawane pytania",
+  "faqTitle": "Pytania i odpowiedzi",
   "faqItems": [
-    {
-      "question": "Czy mogę anulować w dowolnym momencie?",
-      "answer": "Tak, wszystkie plany mają gwarancję anulowania w dowolnym momencie. Bez ukrytych opłat."
-    },
-    {
-      "question": "Czy muszę ściśle przestrzegać diety?",
-      "answer": "Nie! Dopasowujemy Twój plan do Twoich preferencji i elastyczności."
-    },
-    {
-      "question": "Co otrzymam po dokonaniu płatności?",
-      "answer": "Otrzymasz spersonalizowany 5-dniowy plan, porady i bonusową książkę z przepisami (w zależności od wybranego planu)."
-    }
+    { "question": "Czy to płatność jednorazowa?", "answer": "Tak. Płacisz raz, a przewodnik jest twój na zawsze. Nie ma subskrypcji." },
+    { "question": "Jak obliczany jest mój wynik?", "answer": "Twój przewodnik powstaje bezpośrednio z twoich odpowiedzi dzięki opartej na Piśmie ocenie pięciu darów — bez zgadywania." },
+    { "question": "Co otrzymuję po płatności?", "answer": "Natychmiastowy dostęp do pełnego, osobistego przewodnika o darze duchowym, który możesz też pobrać jako PDF." },
+    { "question": "A jeśli to nie dla mnie?", "answer": "Oferujemy gwarancję zwrotu pieniędzy w 7 dni. Po prostu napisz, a zwrócimy pieniądze." }
   ],
-  "trustBadgeNote": "Zabezpieczone SSL | Szyfrowanie 256-bitowe | Bezpieczna płatność"
+  "guaranteeTitle": "Gwarancja zwrotu pieniędzy w 7 dni",
+  "guaranteeText": "Jeśli przewodnik cię nie ubłogosławi i nie pomoże, napisz do nas w ciągu 7 dni po pełny zwrot.",
+  "trustBadgeNote": "Bezpieczna płatność · Szyfrowanie 256-bit · Bezpieczna transakcja"
 }

@@ -1,33 +1,23 @@
-
 {
-
-  "topTitle": "Traditionelle Geheimnisse",
-  "title": "Studien zeigen, dass die Ernährung 80 % Ihrer Gesundheit ausmacht",
-  "tipTitle1": "Was Sie heute bekommen:",
-  "tipText1": "✔️ Individueller 5-Tage-Plan, speziell für Sie erstellt, ✔️ Gratis Bonus: 7-Tage-Bio-Lebensmittelliste, ✔️ Sofort als PDF herunterladen – keine Wartezeit",
-  "tipTitle2": "Magnesium zur Entspannung",
-  "tipText2": "Magnesium fördert Entspannung und besseren Schlaf und ist ideal für das Stressmanagement. Es ist in Spinat, Mandeln und Nahrungsergänzungsmitteln (Magnesiumglycinat) enthalten.",
-  "tipTitle3": "Vitamin B6 für die Stimmung",
-  "tipText3": "Vitamin B6 unterstützt die Stimmungsbalance und die Energieproduktion und ist ideal zum Stressabbau. Es ist in Pute, Schweinefleisch oder Nahrungsergänzungsmitteln enthalten. Fördert die Serotoninproduktion.",
-  "note": "Fahren Sie fort, um einen Leitfaden zu erhalten, der auf Ihre Quizantworten zugeschnitten ist!",
-  "continueButton": "Weiter ->",
-  "recipeHead": "Gesundheitstipps von Experten",
-  "recipeTitle1": "Dunkles Blattgemüse",
-  "recipeIngredients1": "Dunkle Blattgemüse wie Grünkohl, Spinat und Blattkohl sind nährstoffreich und enthalten sättigende Proteine ​​sowie Nährstoffe und Antioxidantien.", 
-  "recipeInstructions1": "Rohes Gemüse kann für manche Menschen schwer verdaulich sein. Daher kann es hilfreich sein, es durch Kochen mit etwas Essig oder Zitronensaft aufzulockern.",
-  "recipeTitle2": "Gotu-Kola-Tee",
-  "recipeIngredients2": "Gefeiert für seine vielfältigen gesundheitlichen Vorteile, von der Verbesserung der geistigen Klarheit bis hin zur Unterstützung der Hautgesundheit.", 
-  "recipeInstructions2": "Diese kleine, grüne Pflanze hat fächerförmige Blätter und ist reich an wertvollen Nährstoffen wie den Vitaminen A, B, C und D.",
-  "recipeTitle3": "Fleisch – Rinderleber",
-  "recipeIngredients3": "Wenig Kohlenhydrate, wenig Zucker, viel Protein. Reich an B12, Niacin, Vitamin B6 und Folsäure",
-  "recipeInstructions3": "Die Nährstoffe in der Rinderleber, darunter bestimmte Vitamine und Mineralstoffe, unterstützen die Entgiftung und den Stoffwechsel und fördern so die allgemeine Gesundheit.",
-  "yChart1": "Jetzt",
-  "yChart2": "Ziel",
-  "xChart1": "Jetzt",
-  "xChart2": "1 Monat",
+  "topTitle": "Test der geistlichen Gaben",
+  "title": "Wir analysieren deine Antworten…",
   "progress": {
-    "analyzing": "Analysieren",
-    "generating": "Wir erstellen einen Plan für Sie"
-  }
-
+    "analyzing": "Wir lesen deine Antworten",
+    "generating": "Wir enthüllen deine wichtigste Gabe"
+  },
+  "tips": [
+    {
+      "title": "Jede Gabe zählt",
+      "text": "Es gibt keine größeren oder kleineren Gaben — nur die, die Gott für dich gewählt hat. Der Leib braucht genau das, was er in dich gelegt hat."
+    },
+    {
+      "title": "Deine Gabe ist für andere",
+      "text": "„Dient einander, jeder mit der Gabe, die er empfangen hat.“ — 1. Petrus 4,10"
+    },
+    {
+      "title": "Klarheit schenkt Freiheit",
+      "text": "Wenn du deine Gabe kennst, hörst du auf zu vergleichen und beginnst, an dem Platz aufzublühen, den Gott für dich schuf."
+    }
+  ],
+  "note": "Fast geschafft — dein persönliches Ergebnis wird vorbereitet."
 }

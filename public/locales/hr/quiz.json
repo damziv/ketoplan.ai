@@ -1,44 +1,197 @@
 {
-    "questions": [
-      {
-        "question": "Koji je tvoj spol?",
-        "options": ["Muško", "Žensko", "Drugo"]
-      },
-      {
-        "question": "Koliko raznolikosti želiš u svom planu prehrane?",
-        "options": ["Visoka", "Umjerena", "Niska"]
-      },
-      {
-        "question": "Odaberi meso koje želiš uključiti",
-        "options": ["Piletina", "Svinjetina", "Govedina", "Slanina", "Losos", "Tuna", "Janjetina", "Ništa"]
-      },
-      {
-        "question": "Odaberi povrće koje želiš uključiti",
-        "options": ["Brokula", "Špinat", "Zelena salata", "Cvjetača", "Kupus", "Tikvica", "Šparoge", "Patlidžan", "Ništa"]
-      },
-      {
-        "question": "Odaberi ostale proizvode koje želiš uključiti",
-        "options": ["Jaja", "Sir", "Maslac", "Tofu", "Škampi", "Chia", "Ništa"]
-      },
-      {
-        "question": "Koja je tvoja razina aktivnosti?",
-        "options": ["Sjedilački način života", "Umjereno aktivan", "Vrlo aktivan"]
-      },
-      {
-        "question": "Imaš li neke alergije?",
-        "options": ["Orašasti plodovi", "Mliječni proizvodi", "Soja", "Nema"]
-      },
-      {
-        "question": "Koji je tvoj glavni cilj?",
-        "options": ["Mršavljenje", "Održavanje težine", "Dobivanje mišićne mase"]
-      },
-      {
-        "question": "Imaš li budžet za pripremu obroka?",
-        "options": ["Nizak", "Srednji", "Visok"]
-      }
-    ],
-    "selectYourPreference": "Odaberi svoje preferencije",
-    "next": "Dalje",
-    "back": "Natrag"
+  "topTitle": "Test duhovnih darova",
+  "selectYourPreference": "Odaberi odgovor koji ti je najbliži",
+  "scaleHint": "Koliko je ovo istinito za tebe?",
+  "next": "Dalje",
+  "back": "Natrag",
+  "scaleOptions": ["To sam ja", "Često točno", "Ponekad", "Rijetko"],
+  "questions": [
+    {
+      "question": "Kad netko koga voliš prolazi kroz bolno razdoblje, što prvo učiniš?",
+      "options": [
+        "Ostaviš sve i jednostavno budeš uz njega",
+        "Pomoliš se za njega, makar tiho",
+        "Podsjetiš ga da će biti bolje i podigneš mu duh",
+        "Središ nešto praktično da mu olakšaš teret"
+      ]
+    },
+    {
+      "question": "Što u tebi pokrene nešto duboko?",
+      "options": [
+        "Konačno razumjeti zašto život funkcionira kako funkcionira",
+        "Vidjeti kako netko nalazi hrabrost da nastavi dalje",
+        "Biti uz nekoga tko pati",
+        "Tihi trenutak koji se čini većim od tebe"
+      ]
+    },
+    {
+      "question": "Često osjetim stvari o ljudima ili situacijama prije nego što postoji ikakav dokaz.",
+      "options": ["To sam ja", "Često točno", "Ponekad", "Rijetko"]
+    },
+    {
+      "question": "Ljudi koji te stvarno poznaju rekli bi da si onaj/ona koja…",
+      "options": [
+        "Uvijek zna što reći da nekoga podigne",
+        "Objašnjava stvari dok konačno ne dobiju smisao",
+        "Tiho obavi posao i bez da je se pita",
+        "Primijeti osobu koju su svi drugi previdjeli"
+      ]
+    },
+    {
+      "question": "Kad bi posvetio vrijeme cilju u koji vjeruješ, prirodno bi…",
+      "options": [
+        "Preuzeo vodstvo i učinio da se to stvarno dogodi",
+        "Pomagao ljudima da uče i razumiju",
+        "Brinuo za ljude kojima je namijenjen",
+        "Pridržao ga u molitvi"
+      ]
+    },
+    {
+      "question": "Volim propitivati velika pitanja o životu, vjeri i smislu — i pomagati drugima da ih razumiju.",
+      "options": ["To sam ja", "Često točno", "Ponekad", "Rijetko"]
+    },
+    {
+      "question": "Kad čuješ da netko pati, osjećaš poriv da…",
+      "options": [
+        "Budeš uz njega da ne bude sam",
+        "Pomoliš se za njega od srca",
+        "Okupiš ljude i sredstva da pomogneš",
+        "Progovoriš nadu i podsjetiš ga da nije napušten"
+      ]
+    },
+    {
+      "question": "Tvoj idealan tihi sat da se ponovno povežeš s Bogom izgleda kao…",
+      "options": [
+        "Molitva i osluškivanje u tišini",
+        "Čitanje nečega što ti otvara um",
+        "Zapisivanje onoga na čemu si zahvalan i čemu se nadaš",
+        "Učiniti jedno dobro djelo za nekoga"
+      ]
+    },
+    {
+      "question": "Ljudi mi dolaze potišteni, a obično odlaze lakši i puni nade.",
+      "options": ["To sam ja", "Često točno", "Ponekad", "Rijetko"]
+    },
+    {
+      "question": "U svakoj grupi obično si onaj/ona koja…",
+      "options": [
+        "Drži sve organiziranim i u pokretu",
+        "Pazi da se nitko ne osjeća izostavljenim",
+        "Postavi pitanje kojeg se nitko drugi nije sjetio",
+        "Osjeti što se zapravo zbiva ispod površine"
+      ]
+    },
+    {
+      "question": "Koje bi ti riječi najviše značile da ih čuješ?",
+      "options": [
+        "„Pomogao si mi da konačno sve posložim u glavi.”",
+        "„Vjerovao si u mene kad ja nisam mogao/mogla.”",
+        "„Bio si tu kad nisam imao nikoga.”",
+        "„Tvoje su me molitve pronijele kroz to.”"
+      ]
+    },
+    {
+      "question": "Osjećam duboki, zaštitnički poriv prema ljudima koji se muče.",
+      "options": ["To sam ja", "Često točno", "Ponekad", "Rijetko"]
+    },
+    {
+      "question": "Kad nešto pođe po zlu oko tebe, tvoj prvi potez je…",
+      "options": [
+        "Napraviti plan i pokrenuti ljude",
+        "Pomoliti se za mudrost i izlaz",
+        "Odmaknuti se, razumjeti i objasniti",
+        "Provjeriti onoga kome je najteže"
+      ]
+    },
+    {
+      "question": "Što te najviše ispuni?",
+      "options": [
+        "Gledati kako netko ponovno vjeruje u sebe",
+        "Graditi nešto što traje i funkcionira",
+        "Trenutak kad je molitva očito uslišana",
+        "Tren kad nekome nešto konačno „sjedne”"
+      ]
+    },
+    {
+      "question": "Volim spajati ljude i sredstva da se dogode dobre stvari.",
+      "options": ["To sam ja", "Često točno", "Ponekad", "Rijetko"]
+    },
+    {
+      "question": "Ako bi krenuo pomagati drugima, uloga koja ti najprirodnije pristaje je…",
+      "options": [
+        "Pomagati ljudima da razumiju i rastu",
+        "Brinuti za nekoga tko prolazi kroz bol",
+        "Moliti za ljude i tiho ih podupirati",
+        "Mentorirati i bodriti ljude"
+      ]
+    },
+    {
+      "question": "Kad se suočiš s velikom odlukom, najviše vjeruješ…",
+      "options": [
+        "Pažljivom promišljanju i onome što znaš da je istina",
+        "Dubokom unutarnjem osjećaju kamo te vodi",
+        "Onome što je najbolje za ljude na koje utječe",
+        "Onome što će zaista dovršiti stvar"
+      ]
+    },
+    {
+      "question": "Ljudi ti najčešće dolaze da…",
+      "options": [
+        "Te zamole da se pomoliš za njih",
+        "Im pomogneš nešto shvatiti",
+        "Ih ohrabriš kroz teško razdoblje",
+        "Dobiju stvarnu, praktičnu pomoć"
+      ]
+    },
+    {
+      "question": "Što ti najviše slama srce?",
+      "options": [
+        "Netko tko pati sasvim sam",
+        "Netko tko je na rubu odustajanja od sebe",
+        "Ljudi za koje nitko ne moli",
+        "Nešto dobro što se raspada jer nitko nije vodio"
+      ]
+    },
+    {
+      "question": "Trag koji bi najviše želio ostaviti u svijetu:",
+      "options": [
+        "Ljudi koji razumiju istinu i žive mudrije",
+        "Ljudi koji su se osjećali istinski voljenima i zbrinutima",
+        "Ljudi koji nikad nisu odustali jer si vjerovao u njih",
+        "Nešto dobro što te nadživi"
+      ]
+    }
+  ],
+  "info": {
+    "trust": {
+      "title": "Ovdje nema pogrešnih odgovora",
+      "body1": "Ovo nije test koji možeš pasti — to je ogledalo. Odgovaraj iskreno, onakav kakav uistinu jesi, i otkrit ćeš duhovni dar koji je tiho oblikovao cijeli tvoj život.",
+      "body2": "Više od 40.000 ljudi koristilo je ovo da konačno opišu riječima tko zaista jesu.",
+      "verseTitle": "Zašto je ovo važno:",
+      "verse": "„Imamo različite darove, prema milosti koja nam je dana.” — Rimljanima 12,6",
+      "points": [
+        "Otkrij duhovni dar koji oduvijek oblikuje tvoj život",
+        "Razumij zašto osjećaš i reagiraš onako kako reagiraš",
+        "Prestani se uspoređivati sa svima drugima",
+        "Konačno opiši riječima tko zaista jesi"
+      ]
+    },
+    "encourage": {
+      "title": "Izvrsno ti ide",
+      "subtitle": "Većina ljudi cijeli život se ne zapita kako su zapravo stvoreni. Ti si već prešao više od pola puta do svog odgovora — samo nastavi.",
+      "verse": "„Neka svatko, prema daru koji je primio, služi drugima.” — 1. Petrova 4,10"
+    },
+    "finalPush": {
+      "title": "Tvoj rezultat je gotovo spreman",
+      "bodyText1": "Još samo nekoliko iskrenih odgovora i tvoj duhovni dar bit će otkriven — zajedno s onime što znači za tvoj život i kako točno u njega zakoračiti.",
+      "listTitle": "Za trenutak ćeš otkriti:",
+      "points": [
+        "Tvoj primarni duhovni dar, konačno imenovan",
+        "Snage s kojima si rođen",
+        "Slijepe točke koje te koče",
+        "Jednostavan 7-dnevni plan da ga počneš živjeti",
+        "Riječi napisane za tvoj specifični poziv"
+      ]
+    }
   }
-  
+}
